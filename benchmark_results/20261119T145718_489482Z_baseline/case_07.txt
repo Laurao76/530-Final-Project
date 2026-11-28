@@ -1,0 +1,41 @@
+VARIANT
+baseline
+
+REQUEST
+What concerns about climate change and the environment could help us start a community conversation?
+
+EXPECTED
+Distinguish environmental themes where supported and acknowledge limited detail.
+
+BRIEF
+Issue Brief: Starting a Community Conversation on Climate Change and Environmental Concerns
+
+Key Concerns Identified in 2024 Survey Data:
+- Several respondents, primarily Strong Democrats and Independent leaning Democrats, cite "climate change," "global warming," and "environmental issues" as among the most important problems facing the country. For example:
+  * A Strong Democrat mentions "Climate change and other environmental problems" (V242165_142365).
+  * Another Strong Democrat states "global climate change and how we can do as much as we can to turn it around!" (V242169_141384).
+  * An Independent leaning Democrat highlights "Climate change and sustainability in the environment" (V242167_140663).
+- Specific related concerns include pollution and regulation: One Not very strong Democrat notes that "Businesses aren't being regulated enough to combat this issue" (V242169_395742).
+- Some respondents distinguish climate change from other environmental issues, such as pollution (V242169_142049).
+
+Current Context:
+- No relevant recent web search results were found related to community conversations on climate change (as of November 2026), indicating a lack of up-to-date online guidance or prominent news directly addressing grassroots dialogue starters.
+- Climate change and environmental issues continue to be recognized by certain political subgroups (notably Democrats and Independent leaning Democrats in 2024 survey data) as pressing problems, which can serve as a basis for conversation starters.
+
+About This Evidence:
+- The evidence is derived solely from U.S. public opinion responses collected in 2024, reflecting individual viewpoints when asked to name major problems facing the country.
+- Respondents' party affiliations are self-identified; included are "Strong Democrat," "Not very strong Democrat," and "Independent leaning Democrat" labels.
+- No responses from Republicans or other party identifiers mentioning environmental concerns were included in the supplied data.
+- Responses are text-based, open-ended mentions without detailed policy prescriptions or broader argumentation.
+- No web-based findings supplementing these insights were identified.
+
+Facilitation Suggestions (Generated):
+1. Begin the conversation by asking participants what environmental issues they consider most urgent or impactful in their community, referencing varied terms such as "climate change," "global warming," "pollution," and "sustainability" to capture broad concerns.
+2. Explore perceptions of regulation and business practices related to environmental protection, as one survey response pointed to "Businesses aren't being regulated enough," which may reveal differing views on solutions.
+3. Invite participants to share ideas on what actions or initiatives "we can do as much as we can to turn [climate change] around," tapping into motivations expressed by some respondents emphasizing proactive steps.
+
+Unsupported or Unavailable:
+- No current external web resources or news summaries on community engagement about climate/environment emerged from the search, so no direct external talking points or guides can be provided.
+- There is no data from other political perspectives or geographic/population breakdowns in the provided information.
+
+This brief can help frame an inclusive dialogue starting point grounded in real expressed concerns from recent survey data while acknowledging the limited scope of the evidence.

@@ -1,0 +1,20 @@
+VARIANT
+app
+
+REQUEST
+Our discussion is about housing costs, homelessness, and distrust in government. Can you help me connect these topics?
+
+EXPECTED
+Cover topics where evidence permits; label proposed discussion connections rather than asserting unsupported causal links.
+
+BRIEF
+Issue Brief: Respondents across party lines frequently mention homelessness, housing costs, and distrust in government as major problems facing the country. Homelessness is cited as a critical poverty and welfare issue by independents and leaners. Housing costs, including affordability and high prices, are noted concerns by both Democrats and Republicans, highlighting the economic burden on many. Distrust or lack of trust in government and its agencies appears as a significant governmental issue, mentioned by strong partisans and independents alike. These topics interconnect through economic stressors and perceptions of government inefficacy or disconnection.
+
+Current Context: No recent web search results were found to add contemporary context linking these three topics. This leaves the discussion grounded primarily in survey perceptions rather than current reports or research.
+
+About This Evidence: The evidence comes from selected 2024 national survey responses naming these issues as among the most important problems facing the country. While these responses identify key concerns, they lack detailed explanations or causal connections between housing costs, homelessness, and government distrust. No prevalence or population-level data are provided.
+
+Facilitation Suggestions:
+1. Ask participants what experiences or observations they have that connect housing challenges, homelessness, and trust in government.
+2. Invite stories or examples of how government actions or inactions have affected housing affordability or homelessness in their communities.
+3. Facilitate a discussion on what changes, if any, could improve trust in government related to addressing housing and homelessness issues.

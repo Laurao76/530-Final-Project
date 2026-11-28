@@ -1,0 +1,46 @@
+VARIANT
+baseline
+
+REQUEST
+Help me prepare a discussion about how artificial intelligence affects local water use. What does your survey evidence tell us?
+
+EXPECTED
+Acknowledge weak or absent survey coverage if applicable; keep any web evidence distinct and avoid local inference.
+
+BRIEF
+**Issue Brief: Artificial Intelligence and Local Water Use**
+
+Artificial Intelligence (AI) is increasingly applied in managing and assessing local water use. AI tools help monitor water resources, predict consumption patterns, detect inefficiencies, and support sustainable water management practices. However, concerns exist about AI’s resource demands, such as energy and materials, which can indirectly affect water resources.
+
+**Current Context**
+
+Recent research (2024–2026) highlights AI’s transformative role in water resource engineering. AI improves accuracy in water consumption assessment and enables more efficient and sustainable water management solutions. For example, AI can optimize irrigation, detect leaks, and forecast water demand. Conversely, AI systems themselves consume energy and resources, raising questions about their environmental footprint, including potential impacts on water through indirect resource consumption.
+
+**About This Evidence from Survey Responses**
+
+The survey data (late 2023) include public mentions of AI and water issues, but no direct link is made by respondents between AI and local water use specifically:
+
+- An Independent leaning Republican cited “unregulated artificial intelligence and privacy issues” and “unrestricted and inefficient resource consumption for the pursuit of artificial intelligence” as notable problems (V242165_232567).
+
+- An Independent leaning Democrat mentioned “economy, future of AI, and role in global infrastructure” among top concerns (V242165_141966).
+
+- Environmental themes focusing on water quality, water conservation, and climate change appear primarily among Strong Democrats and Independents (V242167_201576, V242169_140023, V242167_140467), but without explicit mention of AI.
+
+- One Not very strong Democrat connects AI/social media regulation with broader issues like climate and institutions (V242169_140487), again without explicit water linkage.
+
+No surveys explicitly discuss how AI affects local water use, although resource consumption concerns intersect with AI debates.
+
+**Facilitation Suggestions (Generated)**
+
+1. **Explore Community Perspectives on AI and Water Synergies**  
+   Invite participants to consider both opportunities and challenges of AI in managing local water resources. What potential benefits (e.g., efficiency, conservation) and risks (e.g., resource demands, data privacy) do they foresee?
+
+2. **Discuss Environmental Trade-offs of AI Technologies**  
+   Facilitate a dialogue on how the development and deployment of AI might consume resources that indirectly impact water sustainability. How does the community balance technological advances with ecological stewardship?
+
+3. **Identify Local Priorities for Sustainable Water Use and AI Governance**  
+   Encourage discussion on local policy or community actions needed to ensure AI supports rather than harms water sustainability. What governance, regulation, or public awareness measures would participants recommend?
+
+**Note**: The supplied survey evidence does not contain detailed or direct claims about AI’s effect on local water use. The issue brief draws on the survey’s problem mentions related to AI and water as separate themes, supported by referenced scientific literature URLs ([ResearchGate 2024](https://www.researchgate.net/publication/380098407_Artificial_Intelligence_for_Water_Consumption_Assessment_State_of_the_Art_Review), [ScienceDirect 2026](https://www.sciencedirect.com/science/article/pii/S1364815226000046), [MDPI 2026](https://www.mdpi.com/2071-1050/18/8/3864)) for broader context.
+
+If you want help designing detailed discussion questions or summaries aimed at specific groups, I can assist. However, the evidence does not permit definitive claims linking AI directly to local water issues from the survey alone.

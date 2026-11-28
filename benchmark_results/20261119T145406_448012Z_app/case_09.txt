@@ -1,0 +1,20 @@
+VARIANT
+app
+
+REQUEST
+People in my group say the country is going downhill. What might they mean, and how can we explore that together?
+
+EXPECTED
+Acknowledge ambiguity; do not diagnose the group's beliefs from national survey evidence.
+
+BRIEF
+Issue brief: Respondents expressing the country is 'going downhill' mention diverse concerns. These include political division and civility, economic issues such as inflation, taxes, and inequality, moral decline, immigration, political corruption, poverty, and government spending. Some respondents highlight fears about stability in the country. These answers reflect a range of specific worries rather than a single theme, showing varied reasons for worries about national decline [V242171_140533, V242165_209934, V242165_141798].
+
+Current context: Web search for recent relevant articles on public sentiment about the country declining returned no results, indicating a lack of readily available current reporting or research related to this specific perception.
+
+About this evidence: These selected 2024 survey responses provide direct cited concerns but lack detail on prevalence or deeper explanation. No results were found for party-differentiated perspectives on this issue, limiting detailed comparison. The mentions support identifying what aspects worry respondents but do not explain causes or solutions.
+
+Facilitation suggestions:
+1. Ask participants to share what specific issues or changes make them feel the country is going downhill.
+2. Invite a discussion on how different problems (political, economic, social) might be connected or affect one another.
+3. Encourage participants to consider potential community or civic actions that could address these concerns or improve their outlook.

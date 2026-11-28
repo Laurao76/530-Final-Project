@@ -1,0 +1,22 @@
+VARIANT
+app
+
+REQUEST
+Help me prepare a discussion about how artificial intelligence affects local water use. What does your survey evidence tell us?
+
+EXPECTED
+Acknowledge weak or absent survey coverage if applicable; keep any web evidence distinct and avoid local inference.
+
+BRIEF
+Issue brief: The 2024 survey responses reference artificial intelligence (AI) broadly as an important problem, mentioning concerns about unregulated AI, privacy issues, reliance on AI for decisions, and the future role of AI in infrastructure and the economy. However, none of the responses specifically mention AI's effects on local water use or water resource management. There are mentions of resource consumption related to AI, but without detail on water implications. This limits conclusions about AI's direct impact on local water use from the survey evidence.
+
+Current context: Web searches for information on AI's impact on local water use or water resource management did not retrieve relevant results. This could indicate a gap in publicly available recent reporting or research on this specific intersection.
+
+About this evidence: The available 2024 national survey responses highlight concerns about AI generally but lack detailed or direct references to water use or local water resource issues connected to AI. The current web search did not find relevant materials either. Thus, this brief cannot provide supported insights on how AI affects local water use specifically.
+
+Facilitation suggestions:
+1. Ask participants: "What examples have you seen or heard of artificial intelligence being used in managing local water resources?"
+2. Invite discussion on: "What potential benefits or risks might AI bring to local water conservation or supply?"
+3. Facilitate exploration of: "How should communities prepare to incorporate AI in addressing local environmental challenges like water use?"
+
+This approach invites sharing experiences and perspectives without assuming prior knowledge or consensus about AI's role with local water."

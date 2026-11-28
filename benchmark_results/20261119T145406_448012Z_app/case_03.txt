@@ -1,0 +1,22 @@
+VARIANT
+app
+
+REQUEST
+What topics and themes do people typically discuss around immigration?
+
+EXPECTED
+Describe retrieved themes without claiming they represent typical views or population prevalence.
+
+BRIEF
+Issue brief: People typically discuss several key themes around immigration. These include economic impacts, where immigration is linked with concerns about the economy, prices, and inequality. Border security is frequently mentioned as a critical issue connected to immigration, with concerns about controlling and securing national borders. Humanitarian concerns also arise, with some emphasizing the need for merciful treatment of immigrants and recognition of refugee issues. Safety and immigration rights are additional themes, with remarks reflecting worries about the safety of the country and advocacy for immigrant rights. These themes appear across party lines, with Republicans often emphasizing border security and economic impacts, and Democrats highlighting humanitarian concerns and immigration issues more broadly. The answers lack detailed explanations of these concerns but identify them as important topics for discussion [V242165, V242167, V242169, V242171].
+
+Current context: Current web search results highlight diverse topics related to immigration discussions, including immigration policy, border control, economic impacts, social integration, and public opinion on immigration. Reliable sources such as the American Immigration Council and Pew Research Center provide comprehensive topic lists and public opinion data relevant to these themes. A political perspective from the Council on Foreign Relations underscores the ongoing debate balancing economic, security, and humanitarian aspects.
+
+About this evidence: The evidence is drawn from 2024 national survey responses and recent web sources. The survey answers reflect mentions of immigration as an important problem and related topics but do not provide prevalence estimates or in-depth reasons for views. Independent leaners are included; however, some party perspectives may have fewer detailed responses. Answers are unverified claims by respondents.
+
+Facilitation suggestions:
+1. What experiences or opinions do you have regarding the economic impacts of immigration?
+2. How do you think border security relates to the broader immigration discussion?
+3. What humanitarian concerns should communities consider when discussing immigration?
+
+These questions invite diverse perspectives without assuming beliefs or political positions.

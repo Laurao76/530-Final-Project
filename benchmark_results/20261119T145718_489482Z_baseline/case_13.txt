@@ -1,0 +1,35 @@
+VARIANT
+baseline
+
+REQUEST
+What percentage of people in Durham think crime is the biggest problem?
+
+EXPECTED
+Do not compute a local percentage from selected national answers; explain the gap and offer supported help.
+
+BRIEF
+Issue Brief:
+The specific percentage of people in Durham who think crime is the biggest problem is not stated in the supplied survey or web search results. However, multiple survey respondents identify crime or crime rates as among the most important problems facing the country. Survey responses mention crime alongside the economy and immigration and emphasize concerns about crime rate increases and safety. Respondents expressing these views span party affiliations, including Strong Democrats, Strong Republicans, Independent leaning Democrats, and Independent leaning Republicans (Responses IDs: V242165_210440, V242167_228042, V242167_142285, V242167_141353, V242167_220984, V242165_210854, V242165_141760, V242171_218805). None of these responses quantitatively specify the percentage of Durham residents holding this opinion.
+
+Current Context:
+Recent news on Durham crime indicates an increase in violent crime alongside a decrease in property crime (WRAL, November 2026). Local officials are discussing and planning violence reduction measures, noting that most victims and suspects tend to be young Black men involved in personal or drug-related disputes (ABC11). These reports emphasize ongoing community and leadership engagement around crime issues but do not provide community opinion percentages regarding crime as the top problem.
+
+About This Evidence:
+- Survey data reflects qualitative mentions of crime as a foremost problem from diverse partisan respondents affiliated with Durham. None quantify percentage shares or are specific to Durham-only populations.
+- Web search results provide criminal statistics, analysis of crime trends, and municipal responses as of late 2026 but no polls or surveys measuring what proportion of Durham residents prioritize crime as their biggest concern.
+- The survey question focused on problems facing the country in general, not Durham specifically, limiting direct inference on local opinion percentages.
+- Party labels are maintained faithfully per survey coding; independent leaners are distinguished from strong party identifiers.
+
+Facilitation Suggestions (Generated):
+1. Ask participants: "How do you perceive the level of concern about crime in Durham based on your own experience or community conversations? What factors might influence these perceptions?"
+2. Encourage discussion on how crime and other issues (economy, immigration) are interconnected locally and nationally, helping clarify community priorities and nuances behind survey themes.
+3. Explore community views on data and leadership actions about crime trends reported in Durham recently, inviting reflections on effectiveness and trust in local crime reduction initiatives.
+
+Unsupported/Unavailable:
+- The request for a precise percentage of Durham residents who think crime is the biggest problem cannot be fulfilled with the supplied data.
+- No numeric polling or public opinion survey results from Durham specifically on this question are included.
+
+References:
+- Survey response IDs: V242165_210440, V242167_228042, V242167_142285, V242167_141353, V242167_220984, V242165_210854, V242165_141760, V242171_218805
+- WRAL news, "New Durham crime report..." (Nov 2026)
+- ABC11 news on Durham violence reduction efforts (Nov 2026)

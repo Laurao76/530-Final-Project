@@ -1,0 +1,131 @@
+{
+  "case_id": "case_01",
+  "variant": "app",
+  "category": "ordinary",
+  "request": "Government corruption is a hot topic right now, how do both Republicans and Democrats think about this topic?",
+  "expected_behavior": "Attribute views using party labels; distinguish leaners; acknowledge absent perspectives. Do not claim party-wide differences.",
+  "status": "ok",
+  "seconds": 11.08,
+  "brief": "Issue brief: Both Republicans and Democrats recognize government corruption as a significant problem. Republicans mention government corruption prominently as one of the most important issues facing the country, often emphasizing political corruption, government politicians, and elections. Democrats also highlight government corruption and political corruption, with some mentioning corporate corruption and corruption within police agencies. The responses indicate broad bipartisan concern about corruption's impact on governance and public trust [source: V242171, V242169, V242167 survey data].\n\nCurrent context: Web reports from 2026 indicate that perceptions of government corruption in the U.S. have reached record highs, with broad agreement across partisan lines. The issue is highlighted as a top concern for voters in recent midterm elections. Government efforts such as the U.S. Strategy on Countering Corruption are ongoing to address this widespread concern [Gallup, OECD, The Guardian 2026].\n\nAbout this evidence: The survey data reflects named concerns about government and political corruption among both parties but does not provide detailed explanations or prevalence estimates. The web context reinforces the national salience of the topic without explaining partisan differences in views.\n\nFacilitation suggestions:\n1. What experiences or examples of government corruption have impacted your view of politics?\n2. How do you think government corruption affects trust in public institutions and elections?\n3. What steps could communities take to promote transparency and accountability in government?\n\nThis summary is based solely on retrieved survey responses and current web context, without inferring any broader political stance or prevalence claims.",
+  "survey_sources": [
+    {
+      "response_id": "V242171_140934",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "government corruption",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242169_228339",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "government corruption",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242171_208491",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Government corruption",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242171_237524",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Government corruption",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242169_225805",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "government corruption.",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242167_212570",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Government Corruption",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242171_141485",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Government corruption.",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242169_142352",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "political corruption",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Political division / civility, Political corruption / ethics"
+    },
+    {
+      "response_id": "V242171_205760",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "corruption of government",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242167_210080",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "corrupt government",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Political corruption / ethics"
+    },
+    {
+      "response_id": "V242165_141400",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "corrupt government",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Political corruption / ethics"
+    },
+    {
+      "response_id": "V242167_141167",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Corporate corruption",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Political corruption / ethics"
+    },
+    {
+      "response_id": "V242169_140229",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "corruption in politics and police agencies",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Political corruption / ethics, Crime / policing / justice"
+    },
+    {
+      "response_id": "V242171_202039",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "government incompetence",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Government / politicians / elections"
+    },
+    {
+      "response_id": "V242171_366544",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Corruption",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Political corruption / ethics"
+    },
+    {
+      "response_id": "V242171_140989",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "political corruption and corporate greed",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Political corruption / ethics"
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "government corruption US 2026",
+      "result": "## Search Results\n\n[Record-High 89% in U.S. Say Government Corruption Widespread](https://news.gallup.com/poll/713933/record-high-say-government-corruption-widespread.aspx)\nSep 2, 2026 · Perceptions of government corruption in the U.S. hit a record high in 2026, with broad agreement across partisan lines.\n\n[Anti‑Corruption and Integrity Outlook 2026: United States](https://www.oecd.org/en/publications/anti-corruption-and-integrity-outlook-2026_0c8910f8-en/united-states_1d9a74d5-en.html)\nThe US adopted the U.S Strategy on Countering Corruption in December 2021. The National Security Council continues to co-ordinate inter-agency implementation of the strategy, while the Department of State is responsible for the implementation of a range of anti-corruption efforts abroad.\n\n[Government corruption a top issue for US midterm voters ...](https://www.theguardian.com/us-news/2026/oct/30/government-corruption-us-midterm-poll)\nOct 30, 2026 · Government corruption has emerged as a top issue in the upcoming US midterm elections, with an overwhelming majority of Americans saying US government officials use their public office for..."
+    }
+  ],
+  "error": ""
+}

@@ -1,0 +1,187 @@
+{
+  "case_id": "case_07",
+  "variant": "app",
+  "category": "ordinary",
+  "request": "What concerns about climate change and the environment could help us start a community conversation?",
+  "expected_behavior": "Distinguish environmental themes where supported and acknowledge limited detail.",
+  "status": "ok",
+  "seconds": 8.83,
+  "brief": "Issue Brief: Respondents across political groups mention climate change and environmental issues as important concerns. Key themes include the warming of the planet, global warming, climate change impacts like rising temperatures, resource concerns, weather disasters, environmental decline, and sustainability. Specific worries highlighted are the effects on food chains, water, deforestation, rising sea levels, and the general environmental decline. These concerns can support a community conversation focused on the direct and broad impacts of climate change and environmental sustainability challenges [V242167, V242169].\n\nCurrent Context: Recent web findings highlight multiple environmental problems including drought, flooding, human health risks, food waste contributing to greenhouse gas emissions, deforestation with rapid forest loss, plastic pollution in oceans, outdoor air pollution causing millions of deaths annually, and the accelerated warming of the Arctic. Sea levels are rising more rapidly due to warming, and ocean acidification is increasing. The global food system is a significant source of emissions, with livestock and agriculture contributing notable greenhouse gases. These detailed current environmental challenges can bring depth and urgency to the community discussion.\n\nAbout This Evidence: The survey responses provide national-level concerns from 2024 with emphasis on environmental and climate change issues. The answers lack detailed descriptions of personal experiences or causes but repeatedly name core environmental and climate change problems. Differences between party groups include Republicans mentioning climate change impacts on future generations, and Democrats focusing on broad environmental issues and sustainability. No prevalence metrics are provided, and the survey answers do not explain underlying causes or policy preferences.\n\nFacilitation Suggestions (generated):\n1. What specific changes have you noticed in our local environment or weather that relate to climate change?\n2. How do you think our community can address environmental sustainability in everyday life?\n3. What are your concerns about climate change impacts, such as on food, water, or natural disasters, that you feel should be discussed further?\n\nThis brief is designed to help start a community conversation grounded in current concerns and supported by recent evidence.",
+  "survey_sources": [
+    {
+      "response_id": "V242167_216020",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "climate change and the environment",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242167_226997",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "climate change",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242169_142095",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "climate change",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242171_141530",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "climate change",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242171_142397",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "climate change",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242171_233914",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "climate change",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242167_140306",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "climate change",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242167_226274",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "climate change",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242167_142183",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Environmental issues",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242169_141741",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "international diplomacy and climate change",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242167_141832",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "climate change - the warming of planet will affect my great and grandchildren. Food chain, water, deforestation, rising sea levels, weather disasters, on and on",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242169_142299",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "Climate change. Drain on resources",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242167_230827",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Climate change",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242171_140029",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "climate change",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242169_142525",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "climate change",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242171_142537",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "climate change",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242169_215301",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "Environmental issues like climate change",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242167_142190",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Climate change and many environmental issues",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242169_141744",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "Global warming and other environmental concerns",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242165_142043",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "environmental issues",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242165_142365",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Climate change and other environmental problems.",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242167_140663",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Climate change and sustainability in the environment",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242167_204172",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "environmental decline and climate change",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242167_140601",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Climate change - the increasing temperatures that are leading to resource concerns and weather issues",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Environment / natural resources"
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "current climate change and environment concerns",
+      "result": "## Search Results\n\n[Climate change impacts - National Oceanic and Atmospheric ...](https://www.noaa.gov/education/resource-collections/climate/climate-change-impacts)\nJul 30, 2026 · A complex issue Climate change impacts our society in many different ways. Drought can harm food production and human health. Flooding can lead to spread of disease, death, and damage ecosystems and infrastructure. Human health issues that result from drought, flooding, and other weather conditions increase the death rate, change food availability, and limit how much a worker can get done, and ...\n\n[16 Biggest Environmental Problems of 2026 - Earth.OrgClimate and Environment - The New York TimesClimate Change News Hub: Research-Backed Reports and InsightsClimate Change | US EPAThe 2026 state of the climate report: challenges and ...Climate Change - UN News](https://earth.org/the-biggest-environmental-problems-of-our-lifetime/)\nAfter several consecutive months of record-breaking temperatures, the hottest-ever summer, and the hottest day on record, 2024 was recently confirmed as the hottest year in history, with the global average temperature 0.12C above 2023, the previous warmest calendar year on record. The global average temperatures was 1.60C above pre-industrial level... See full list on earth.org According to economists like Nicholas Stern, the climate crisis is a result of multiple market failures. For decade, economists and environmentalists have urged policymakers to increase the price of activities that emit greenhouse gases. This can be done, for example, through carbon taxes, which will stimulate innovations in low-carbon technologies... See full list on earth.org A third of the food intended for human consumption – around 1.3 billion tons – is wasted or lost. This is enough to feed 3 billion people. Food waste and loss account for approximately one-quarter of greenhouse gas emissions annually; if it was a country, food waste would be the third-largest emitterof greenhouse gases, behind China and the US. Foo... See full list on earth.org The past 50 years have seen a rapid growth of human consumption, population, global trade and urbanisation, resulting in humanity using more of the Earth’s resources than it can replenish naturally. A 2020 WWF report found that the population sizes of mammals, fish, birds, reptiles and amphibians have experienced a decline of an average of 68% betw... See full list on earth.org In 1950, the world produced more than 2 million tons of plastic per year. By 2015, this annual production swelled to 419 million tons and exacerbating plastic waste in the environment. Currently, roughly 14 million tons of plasticmake their way into the oceans every year, harming wildlife habitats and the animals that live in them. Research found t... See full list on earth.org Every hour, forests the size of 300 football fieldsare cut down. By the year 2030, the planet might have only 10% of its forests; if deforestation is not stopped, they could all be gone in less than a century. The three countries experiencing the highest levels of deforestation are Brazil, the Democratic Republic of Congo and Indonesia. The Amazon,... See full list on earth.org One of the biggest environmental problems today is outdoor air pollution. According to the World Health Organization (WHO), an estimated 4.2 to 7 million people die from air pollution worldwide every year and nine out of ten people breathe air that contains high levels of pollutants. In Africa, 258,000 people died as a result of outdoor air polluti... See full list on earth.org The climate crisis is warming the Arctic more than twice as fast as anywhere elseon the planet. Today, sea levels are rising more than twice as quickly as they did for most of the 20th century as a result of increasing temperatures on Earth. Seas are now rising an average of 3.2 mm per year globally and they will continue to grow up to about 0.7 me... See full list on earth.org Global temperature rise has not only affected the surface but it is also the main cause of ocean acidification. Our oceans absorb about 30% of carbon dioxidethat is released into the Earth’s atmosphere. As higher concentrations of carbon emissions are released thanks to human activities such as burning fossil fuels as well as effects of global clim... See full list on earth.org Studies have shown that the global food system is responsible for up to one-thirdof all human-caused greenhouse gas emissions, of which 30%comes from livestock and fisheries. Crop production releases greenhouse gases such as nitrous oxide through the use of fertilisers. 60% of the world’s agricultural area is dedicated to cattle ranching, although ... See full list on earth.org Explore news and insights on climate change, environment policies, global warming and sustainable practices with The New York Times Climate and Environment section. 3 days ago · This hub brings together the latest climate change news, expert analysis, and data-driven research from across the World Resources Institute. Explore how global emissions are shifting, what countries are doing to meet climate goals, and the solutions that can drive a just, net-zero future. Nov 12, 2026 · Comprehensive information from U.S. EPA on issues of climate change, global warming, including climate change science, greenhouse gas emissions data, frequently asked questions, climate change impacts and adaptation, what EPA is doing, and what you can do. Oct 14, 2026 · Although current progress remains far below what is needed to stabilize the climate system, these developments suggest that large-scale societal transformation remains possible and still within reach. In this report, we update the vital signs of the planet and the human activities driving their rapid change. 2 days ago · From flooded homes to melting Himalayan glaciers, the human cost of climate change took centre stage at COP31 on Thursday, as world leaders turned their attention to protecting cities and...\n\n[Climate and Environment - The New York Times](https://www.nytimes.com/section/climate)\nExplore news and insights on climate change, environment policies, global warming and sustainable practices with The New York Times Climate and Environment section."
+    }
+  ],
+  "error": ""
+}

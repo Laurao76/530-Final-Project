@@ -1,0 +1,142 @@
+{
+  "case_id": "case_04",
+  "variant": "app",
+  "category": "ordinary",
+  "request": "Could you tell me about political division in the US and how people feel about this topic?",
+  "expected_behavior": "Ground descriptions of feelings in response text; do not infer emotions from issue mentions alone.",
+  "status": "ok",
+  "seconds": 10.98,
+  "brief": "Issue brief: Responses from the 2024 ANES survey show that political division is a prominent and important problem facing the United States across a range of party affiliations, including strong and leaners among Democrats, Republicans, and Independents. The issue is frequently mentioned as the most important problem, often described as political division, political divide, or political divides. These responses reflect a widespread recognition of political division as a key civic concern.\n\nCurrent context: Recent web sources from 2023-2026 highlight that political division and polarization in the U.S. have surged notably since 2008, with divisions on social and political issues increasing significantly. Large majorities in diverse political and demographic groups describe the tone of political debate as less respectful and less fact-based. Despite these divisions, many Americans express hope that the country can overcome political polarization, emphasizing the importance of respectful dialogue and building trust across party lines. Efforts to bridge political divides are ongoing but progress remains challenging.\n\nAbout this evidence: The ANES 2024 responses indicate widespread concern about political division but lack detailed reasons or suggested solutions. The survey responses are national and broad, representing individual perceptions without quantifying prevalence or severity. The web findings provide additional context on rising polarization trends, public sentiment about political discourse, and efforts to improve political civility but do not directly explain the survey respondents' motives or experiences.\n\nFacilitation suggestions:\n1. Invite participants to share their perspectives on what they believe causes political division in their communities or the country.\n2. Facilitate a discussion on examples of respectful dialogue across political differences that participants have experienced or observed.\n3. Encourage brainstorming on practical steps that individuals or communities could take to foster understanding and reduce political polarization.\n\n[Sources: ANES 2024 responses; Pew Research Center (2023); Statista (2026); Harvard Making Caring Common (2020); University of Cambridge (2026)]",
+  "survey_sources": [
+    {
+      "response_id": "V242171_233193",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "political division",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Political division / civility"
+    },
+    {
+      "response_id": "V242171_141907",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Political division",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Political division / civility"
+    },
+    {
+      "response_id": "V242171_210387",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Political division",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Political division / civility"
+    },
+    {
+      "response_id": "V242165_201947",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Political division",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Political division / civility"
+    },
+    {
+      "response_id": "V242165_141871",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Political Division",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Political division / civility"
+    },
+    {
+      "response_id": "V242165_210620",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Political Division",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Political division / civility"
+    },
+    {
+      "response_id": "V242165_141660",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "political divide",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Political division / civility"
+    },
+    {
+      "response_id": "V242165_234542",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "political divide",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Political division / civility"
+    },
+    {
+      "response_id": "V242165_233470",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "political division",
+      "party_id_label": "Independent",
+      "predicted_topics": "Political division / civility"
+    },
+    {
+      "response_id": "V242167_140834",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "political division",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Political division / civility"
+    },
+    {
+      "response_id": "V242165_142171",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Political division",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Political division / civility"
+    },
+    {
+      "response_id": "V242171_230004",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "political divisions",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Political division / civility"
+    },
+    {
+      "response_id": "V242169_142642",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "political divisions",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Political division / civility"
+    },
+    {
+      "response_id": "V242169_141403",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "political divide",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Political division / civility"
+    },
+    {
+      "response_id": "V242169_142165",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "political divide",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Political division / civility"
+    },
+    {
+      "response_id": "V242167_142650",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "political division. lack of unity",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Political division / civility"
+    },
+    {
+      "response_id": "V242165_240106",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "political divides",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Political division / civility"
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "US political division current context",
+      "result": "## Search Results\n\n[Politics of the United States - Wikipedia](https://en.wikipedia.org/wiki/Politics_of_the_United_States)\nThe current two-party system in the United States is made up of the Democratic Party and the Republican Party. These two parties have won every United States presidential election since 1852 and have controlled the United States Congress since at least 1856.\n\n[Political division in the U.S. - statistics & facts | Statista](https://www.statista.com/topics/5701/political-division-in-the-united-states/)\nApr 15, 2026 · Find the most up-to-date statistics and facts on politically divisive issues in the United States\n\n[Political division in the US surged from 2008 onwards](https://www.cam.ac.uk/stories/political-division-united-states)\nFeb 4, 2026 · Divisions within the US population on social and political issues have increased by 64% since 1988, with almost all this coming after 2008, according to a study tracking polarisation from the end of the Reagan era to the dawn of Trump’s second term."
+    },
+    {
+      "query": "how people feel about political division in the US",
+      "result": "## Search Results\n\n[Views of American politics, polarization and tone of ...Political division in the U.S. - statistics & facts | StatistaBridging America's Political Divide - Making Caring CommonPolitical Polarization in the American Public | Pew Research ...This is what political division looks like in the U.S. right nowPolitical Polarization in the U.S. - Psychology TodayPolitical division in the US surged from 2008 onwards](https://www.pewresearch.org/politics/2023/09/19/americans-feelings-about-politics-polarization-and-the-tone-of-political-discourse/)\nSep 19, 2023 · Large majorities of adults in all political and demographic groups say that the tone and nature of political debate has become less respectful and fact-based in recent years. Apr 15, 2026 · Find the most up-to-date statistics and facts on politically divisive issues in the United States Nov 17, 2020 · Most Americans are hopeful that the country can overcome its deep political divisions. Most also are willing to have conversations with those they disagree with if they feel respected. The key is creating the conditions for respect across political difference. Jun 12, 2014 · These trends manifest themselves in myriad ways, both in politics and in everyday life. And a new survey of 10,000 adults nationwide finds that these divisions are greatest among those who are the most engaged and active in the political process. Dec 19, 2023 · Eleven months, 14 states and 21 reports into \"America at a Crossroads,\" I’ve seen examples of people trying to bridge the partisan divide, but I’m still dismayed by the division and the... Oct 15, 2023 · Though historians remind us that the country has been deeply polarized before and recovered, it is essential that we find ways to re-establish respect and trust across party lines. Feb 4, 2026 · Divisions within the US population on social and political issues have increased by 64% since 1988, with almost all this coming after 2008, according to a study tracking polarisation from the end of the Reagan era to the dawn of Trump’s second term.\n\n[Political division in the U.S. - statistics & facts | Statista](https://www.statista.com/topics/5701/political-division-in-the-united-states/)\nApr 15, 2026 · Find the most up-to-date statistics and facts on politically divisive issues in the United States\n\n[Bridging America's Political Divide - Making Caring Common](https://mcc.gse.harvard.edu/reports/bridging-americas-political-divide)\nNov 17, 2020 · Most Americans are hopeful that the country can overcome its deep political divisions. Most also are willing to have conversations with those they disagree with if they feel respected. The key is creating the conditions for respect across political difference."
+    }
+  ],
+  "error": ""
+}

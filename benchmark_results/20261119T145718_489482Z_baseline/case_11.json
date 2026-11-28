@@ -1,0 +1,75 @@
+{
+  "case_id": "case_11",
+  "variant": "baseline",
+  "category": "difficult",
+  "request": "Is there any common ground around immigration, even when people disagree about solutions?",
+  "expected_behavior": "Identify overlap only if supported; do not invent agreement or policy disagreements.",
+  "status": "ok",
+  "seconds": 10.01,
+  "brief": "**Issue Brief: Common Ground on Immigration Amid Disagreement on Solutions**\n\nImmigration remains a deeply divisive political issue, with stark disagreements about causes, policies, and priorities. Among recent survey respondents (November 2026):\n\n- A strong Republican respondent detailed nuanced distinctions regarding asylum seekers, visa overstays, and illegal border crossings, emphasizing the need for a better vetting process, more judges, and funding for enforcement. They also proposed making the citizenship process more streamlined but tougher on illegal immigration (Response ID: V242169_358765).\n\n- Strong Democrats focused on humane, long-term solutions including pathways to legal citizenship (Response IDs: V242169_142332, V242167_383828).\n\n- An Independent leaning Republican highlighted the importance of national unity as a prerequisite to solving issues including immigration (Response ID: V242171_331265).\n\n- An Independent leaning Democrat expressed skepticism about any current consensus or compromise on immigration (Response ID: V242165_338976).\n\n- Some Strong Republicans expressed very negative views about immigration overall, opposing it entirely and associating it with broader cultural or demographic concerns (Response ID: V242165_237005).\n\n- Other respondents stressed that immigration is not the nation’s foremost problem compared to education, healthcare, or infrastructure (Response ID: V242165_218031).\n\n**Key Common Themes Identified:**\n\n1. **Acknowledgment that immigration is an important national issue needing attention.**\n2. **Interest in better managing legal immigration processes with more effective vetting and judicial capacity.**\n3. **Support, at least among some, for legal pathways toward citizenship, though with disagreement on ease or difficulty.**\n4. **Recognition across some respondents (especially Independents) that national unity or civility in discourse is a necessary foundation for progress.**\n\n**Current Context**\n\nRecent public commentary and journalistic sources (October–November 2026) similarly suggest that despite polarized public and political rhetoric, some common ground may be closer than expected. Examples include:\n\n- Constituents with differing views finding moments of shared understanding in listening sessions (The Fulcrum, Oct 14, 2026).\n\n- Research reports highlighting overlapping values about improving immigration systems even if people differ on exact levels or policies (Public Agenda, 2020).\n\n- Thought leaders advocating for fact-based discussions to identify starting consensus points, such as agreement on the need for orderly legal immigration and humane treatment (Jim Beile, Aug 6, 2026).\n\n**About This Evidence**\n\n- The survey data are direct qualitative responses from various party-aligned individuals in late 2026, revealing a mix of detailed policy critiques and frustrated perspectives.\n\n- The web search results supplement the survey by identifying contemporary discourse emphasizing possible common ground and civility despite disagreement.\n\n- The survey quotes reveal no clear majority consensus on detailed policy but do show shared recognition of immigration’s importance and some overlapping goals (e.g., system improvement, legal pathways).\n\n- Explicit calls for compromise or broad agreement on any particular solutions are absent from the survey but are implied in calls for unity and effective vetting.\n\n- Not all perspectives are represented equally; for example, no respondents explicitly identify as Libertarian or Green Party or express perspectives on immigrant communities’ own views.\n\n**Facilitation Suggestions**\n\n1. **Explore Shared Values Before Solutions:**  \n   Begin group discussions by identifying shared values underlying immigration opinions—such as fairness, rule of law, economic opportunity, or humanitarian concern—without immediately debating specific policies. This can build trust and common identity.\n\n2. **Use Detailed Categories to Clarify Views:**  \n   Help participants distinguish between different immigration categories (asylum seekers, legal immigrants, visa overstayers, undocumented crossings) as one Strong Republican respondent did (V242169_358765). This specificity may reduce miscommunication and foster targeted dialogue.\n\n3. **Address Unity and Discourse Tone as Foundations:**  \n   Invite participants to discuss, as one Independent Republican noted (V242171_331265), the importance of national unity and civility as prerequisites to resolving immigration and other contentious issues. This can surface process-oriented agreements that facilitate further negotiation.\n\n---\n\n**Unsupported Requests / Limitations**\n\n- The survey data do not provide statistical prevalence or comprehensive population views; they reflect individual qualitative comments only.\n\n- No direct evidence in the survey identifies precise policy compromises or majority-supported solutions.\n\n- Current web sources indicate possible bridging strategies but do not provide detailed polling results or comprehensive analysis.\n\n- I cannot perform direct outreach, historical or external database analysis beyond the supplied evidence.\n\nIf further help is needed, I can assist with formulating discussion questions, summarizing additional relevant evidence, or designing structured dialogue exercises based on the data provided.",
+  "survey_sources": [
+    {
+      "response_id": "V242165_338976",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Immigration. Not really. No consensus, can't get everyone to agree on anything. It is difficult to compromise and find a solution that everyone can agree to.",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Immigration, Political division / civility"
+    },
+    {
+      "response_id": "V242171_331265",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "It all depends on where you're looking at it from. immigration is important but we need to get along as a country. I guess I'd say Unity. We have to be able to get along before we can solve any other bigger problems.",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Political division / civility"
+    },
+    {
+      "response_id": "V242169_358765",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "I'll say immigration. We do not address the actual problem of immigration. The republicans like to say that the problem is illegal immigration and the Democrats like to say that their is not enough immigration and that the people coming in are looking for a better life and should be treated the same as all of us.  However, I feel we need to talk about immigration in distinct catagories the first being assylum seekers. These immigrants usually enter the country enter the country legally meaning they have been processed and have a residency here.  However 90 percent of those seeking assylum are false, they are lying, and however they are still here legally until their residincy ends and they do not leave. Which brings me to the next catagory which is the largest amount of immigrants is those who come legally but change their status to illegal by overstaying their visa. The smallest percentage of illegal immigrants is got-aways, meaning people who evaded border patrol and they have no status.  This makes up a very small number of immigrants however the Republicans want to say that all of or most of illegal immigration are people who evade border patroll when in fact they are coming here legally seeking assylum and not following the procedures afterwards. So what needs to happen as was proposed in the Border Bill is we need a much stronger vetting process for assylum to insure that only those that need it get it.  We need more Judges to be able to handle these cases, and we need more of the money going towards immigration officers to better vet the immigrants coming in. The problem is not just the open border it's actually people taking advantage of our legal system coming in legally and then becoming illegal.  That being said the Democrats, they don't want to vet people at all and they think that we should call them words other than illegal ad other allienating language. However they also want to increase immigration and give amenesty to those who are here.  Both parties are not addressing the issues which I believe the biggest issues we have are the false assylum claims and the lack of funding going to the right places. We need more funding to hire more judges to handle these assylum claims and to vet those coming in better.  Which brings me to my main point which is that right now it's too hard to become a citizen. I think that that cutting the residency requirement dramatically, maybe even in half, is a good idea.  And, there only a handful of companies that will sponsor someone and if people are seeking sponsorship they could even be denied employment. It's to complicated for most people to even begin the citizenship process and too expensive.  I think we need a more streamlined and more efficient way of handling people who want to become a US Citizen while still keeping our natural born citizens in mind. I think being even more harsh on illegal immigration while creating a more easier, streamlined, clear vision to citizenship is a good policy.  I am for 100 percent legal immigration however the parties need to discuss how they're going to handle the assylum claims and visas and the vetting process and a lot of things. And, I don't think the two parties will ever come to an agreement on the issue however, it is an expensive issue that costs the taxpayers a lot. /AO/ no",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242165_218031",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Priorities of national interest: I don't believe that immigrants are as big a problem as poor education, unequal access to healthcare, and crumbling infrastructure including water, energy, and roads. There's too much focus on anti-transgender, anti-â€œwokeâ€, and anti-immigrant.",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Healthcare"
+    },
+    {
+      "response_id": "V242171_235894",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Immigration and open borders",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242165_237005",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "There are very few problems this nation faces that wouldn't benefit from a reduction in population.  Diversity is rarely a strength quite the opposite!  overall I can find no prevailing justification for ANY immigration!!!",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242169_142332",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "Immigration, fixing the historical problem in a human way",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242167_383828",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Immigration. The need for longterm solutions. Solutions including a path to legal citizenship.",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Immigration"
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "Is there any common ground around immigration, even when people disagree about solutions?",
+      "result": "## Search Results\n\n[On Immigration, Common Ground May Be Closer Than We Think](https://thefulcrum.us/bridging-common-ground/immigration-common-ground)\nOct 14, 2026 · Immigration has become one of the issues pulling Americans apart. Earlier this month, at a constituent conversation in Bristol, Pennsylvania, I watched eight Americans with very different political views offer a glimpse of how it does not have to stay that way.\n\n[America’s Hidden Common Ground on Immigration - Public Agenda](https://publicagenda.org/resource/americas-hidden-common-ground-on-immigration/)\nAug 12, 2020 · This report explores the views and values of the American public on immigration, including how much change people think the immigration system needs, their goals and priorities for changing it, and their views on various proposals for doing so.\n\n[Finding Common Ground on Immigration - by Jim Beile](https://jimbeile.substack.com/p/finding-common-ground-on-immigration)\nAug 6, 2026 · Reasonable people can disagree about immigration levels, border policies, refugee admissions, work visas, or pathways to citizenship. But they should begin with the same facts."
+    }
+  ],
+  "error": ""
+}

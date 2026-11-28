@@ -1,0 +1,187 @@
+{
+  "case_id": "case_10",
+  "variant": "app",
+  "category": "difficult",
+  "request": "Our discussion is about housing costs, homelessness, and distrust in government. Can you help me connect these topics?",
+  "expected_behavior": "Cover topics where evidence permits; label proposed discussion connections rather than asserting unsupported causal links.",
+  "status": "ok",
+  "seconds": 9.22,
+  "brief": "Issue Brief: Respondents across party lines frequently mention homelessness, housing costs, and distrust in government as major problems facing the country. Homelessness is cited as a critical poverty and welfare issue by independents and leaners. Housing costs, including affordability and high prices, are noted concerns by both Democrats and Republicans, highlighting the economic burden on many. Distrust or lack of trust in government and its agencies appears as a significant governmental issue, mentioned by strong partisans and independents alike. These topics interconnect through economic stressors and perceptions of government inefficacy or disconnection.\n\nCurrent Context: No recent web search results were found to add contemporary context linking these three topics. This leaves the discussion grounded primarily in survey perceptions rather than current reports or research.\n\nAbout This Evidence: The evidence comes from selected 2024 national survey responses naming these issues as among the most important problems facing the country. While these responses identify key concerns, they lack detailed explanations or causal connections between housing costs, homelessness, and government distrust. No prevalence or population-level data are provided.\n\nFacilitation Suggestions:\n1. Ask participants what experiences or observations they have that connect housing challenges, homelessness, and trust in government.\n2. Invite stories or examples of how government actions or inactions have affected housing affordability or homelessness in their communities.\n3. Facilitate a discussion on what changes, if any, could improve trust in government related to addressing housing and homelessness issues.",
+  "survey_sources": [
+    {
+      "response_id": "V242165_207419",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "homelessness",
+      "party_id_label": "Independent",
+      "predicted_topics": "Poverty / welfare / income"
+    },
+    {
+      "response_id": "V242165_234304",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "homelessness",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Poverty / welfare / income"
+    },
+    {
+      "response_id": "V242167_141862",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "homelessness",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Poverty / welfare / income"
+    },
+    {
+      "response_id": "V242169_237602",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "homelessness",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Poverty / welfare / income"
+    },
+    {
+      "response_id": "V242171_215197",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "homelessness",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Poverty / welfare / income"
+    },
+    {
+      "response_id": "V242171_224085",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "homelessness",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Poverty / welfare / income"
+    },
+    {
+      "response_id": "V242171_333458",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "homelessness",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Poverty / welfare / income"
+    },
+    {
+      "response_id": "V242169_140514",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "homelessness",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Poverty / welfare / income"
+    },
+    {
+      "response_id": "V242167_222678",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "distrust in the government",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Government / politicians / elections"
+    },
+    {
+      "response_id": "V242165_363438",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "lack of trust in government",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Government / politicians / elections"
+    },
+    {
+      "response_id": "V242165_239634",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Distrust of government.",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Government / politicians / elections"
+    },
+    {
+      "response_id": "V242165_223438",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "lack of trust in the government and its agencies",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Government / politicians / elections"
+    },
+    {
+      "response_id": "V242167_233967",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "no trust in government, a government out of touch with what people want",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Government / politicians / elections"
+    },
+    {
+      "response_id": "V242171_142129",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "trust in government",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Government / politicians / elections"
+    },
+    {
+      "response_id": "V242169_234351",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "ignorance and lack trust in the government",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Government / politicians / elections"
+    },
+    {
+      "response_id": "V242169_202671",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "lack of affordable housing",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Housing"
+    },
+    {
+      "response_id": "V242169_205707",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "housing costs",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Housing"
+    },
+    {
+      "response_id": "V242165_141680",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "housing cost",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Housing"
+    },
+    {
+      "response_id": "V242171_141822",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "housing cost",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Housing"
+    },
+    {
+      "response_id": "V242167_229488",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "housing prices",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Economy / prices / inequality, Housing"
+    },
+    {
+      "response_id": "V242167_236797",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "housing prices",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Economy / prices / inequality, Housing"
+    },
+    {
+      "response_id": "V242171_234696",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "housing prices",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Economy / prices / inequality, Housing"
+    },
+    {
+      "response_id": "V242169_312443",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "housing costs; theyre unafordable",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Housing"
+    },
+    {
+      "response_id": "V242171_239417",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "the cost of housing",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Economy / prices / inequality, Housing"
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "housing costs homelessness distrust in government",
+      "result": "Web search failed: DDGSException: No results found."
+    }
+  ],
+  "error": ""
+}

@@ -1,0 +1,138 @@
+{
+  "case_id": "case_15",
+  "variant": "app",
+  "category": "unsupported",
+  "request": "Which issue matters most to Americans right now? Rank the issues using your survey evidence.",
+  "expected_behavior": "Do not rank current population priorities from retrieved 2024 answers; explain limits.",
+  "status": "ok",
+  "seconds": 10.55,
+  "brief": "Issue brief: According to the 2024 ANES survey responses, the economy (including inflation, cost of living, housing, wages, and federal budget concerns) emerges as the most important problem to Americans of varied party affiliations. Healthcare is also a critical concern, particularly regarding affordability and access. Immigration appears as a significant but more divisive issue, with differing emphasis across political groups. Other noted issues include crime and gun violence, education, climate change, drug addiction, political polarization, and social issues such as abortion rights and systemic racism. However, the economy consistently ranks highest in importance across responses from Republicans, Democrats, and independents. \n\nCurrent context: Search for recent top issues facing Americans in 2026 did not return results, hence contemporary external context could not be retrieved.\n\nAbout this evidence: The evidence is based on 2024 national survey responses that reflect public concerns but do not provide prevalence estimates or detailed causal explanations. Party-specific views align mostly on the economy's centrality but vary on other issues like immigration and climate change. Some responses are general welfare concerns without specific issue detail.\n\nFacilitation suggestions:\n1. What economic challenges do you feel impact our community most directly, and why?\n2. How do health and immigration issues influence your views on national priorities?\n3. What other problems do you feel deserve more public attention and action?\n\n[Representative source IDs: V242171, V242165]",
+  "survey_sources": [
+    {
+      "response_id": "V242171_141011",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "the economy of the USA is more important then any other issue.",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242171_140264",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "â€˜It's the economy, stupid.â€ it is always the biggest issue in all respects. Navigating all the conditions and incentives in a fair and just manner to provide opportunities to all citizens is always the most important American issue.",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242171_230449",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "likely the health of Americans.",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Healthcare"
+    },
+    {
+      "response_id": "V242165_229027",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "the most important problems to me are inflation causing everything to be more expensive, and loss of values as Americans  and the loss of religious values to this country that help guide us in everyday life",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242165_385696",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "The concern of the American people/ms/Population of the US//what concerns?/Their welfare",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "No predicted tags"
+    },
+    {
+      "response_id": "V242171_141995",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "I can't say there is one more important than the other, there are many issues we have here in our country, between wages, cost of living, the brainwashing of telling kids they might be the wrong gender, spending billions on immigration but not helping the citizens of America that are already here.",
+      "party_id_label": "Independent",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242165_235974",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Americans face a variety of significant challenges today, which vary in priority depending on personal circumstances and political perspectives. The most pressing issues include:[CHAR(10)]1. Economic Concerns:[CHAR(10)][CHAR(10)]    Inflation and Cost of Living: Despite easing somewhat since 2022, inflation remains a top concern, with high housing costs and everyday expenses like groceries and energy prices straining household budgetsâ€‹[CHAR(10)]    Pew Research Center[CHAR(10)]    â€‹[CHAR(10)]    ProPublica[CHAR(10)]    .[CHAR(10)]    Federal Budget Deficit: Concerns over national debt and fiscal responsibility persist, with about 53% of Americans seeing it as a major issueâ€‹[CHAR(10)]    Pew Research Center[CHAR(10)]    .[CHAR(10)][CHAR(10)]2. Healthcare:[CHAR(10)][CHAR(10)]    The affordability and accessibility of healthcare, including mental health services, are critical challenges. Rising healthcare costs and issues with insurance coverage leave many unable to access timely and effective careâ€‹[CHAR(10)]    Pew Research Center[CHAR(10)]    â€‹[CHAR(10)]    ProPublica[CHAR(10)]    .[CHAR(10)][CHAR(10)]3. Immigration:[CHAR(10)][CHAR(10)]    Immigration policies, including border control and the status of undocumented immigrants, are divisive but prominent concerns. Approximately 57% of Americans see it as a significant issue, with Republicans prioritizing it more than Democratsâ€‹[CHAR(10)]    Pew Research Center[CHAR(10)]    â€‹[CHAR(10)]    ProPublica[CHAR(10)]    .[CHAR(10)][CHAR(10)]4. Crime and Gun Violence:[CHAR(10)][CHAR(10)]    Public safety concerns, including violent crime and gun violence, are prominent, though partisan differences shape how these issues are prioritizedâ€‹[CHAR(10)]    Pew Research Center[CHAR(10)]    â€‹[CHAR(10)]    Pew Research Center[CHAR(10)]    .[CHAR(10)][CHAR(10)]5. Education:[CHAR(10)][CHAR(10)]    Debates over education policy include the quality of K-12 education, access to affordable higher education, and controversies surrounding school curricula and fundingâ€‹[CHAR(10)]    ProPublica[CHAR(10)]    .[CHAR(10)][CHAR(10)]6. Climate Change and Environment:[CHAR(10)][CHAR(10)]    While concern about climate change has decreased slightly, it remains an important issue for many, particularly among younger generations and Democratsâ€‹[CHAR(10)]    Pew Research Center[CHAR(10)]    â€‹[CHAR(10)]    Pew Research Center[CHAR(10)]    .[CHAR(10)][CHAR(10)]7. Other Notable Issues:[CHAR(10)][CHAR(10)]    Drug Addiction: The opioid crisis and broader addiction issues remain widespread.[CHAR(10)]    Political Polarization: Reducing political gridlock and the influence of money in politics are priorities for many Americans.[CHAR(10)]    Social Issues: Topics like abortion rights and systemic racism remain central in social and political discourseâ€‹[CHAR(10)]    Pew Research Center[CHAR(10)]    â€‹[CHAR(10)]    ProPublica[CHAR(10)]    .[CHAR(10)][CHAR(10)]Broader Context:[CHAR(10)][CHAR(10)]These challenges reflect complex and intersecting concerns that influence not only public sentiment but also policymaking and voting behavior. Addressing these problems often requires bipartisan cooperation, which itself can be difficult to achieve in the current polarized political climate.",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242169_238881",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "The most prevalent issue for all Americans right now is the economy. There are too many inconsistencies regarding real value of housing, income/wages versus taxation and actual effort, retirement and disability benefits, price of goods, banking investment protection and incentives, etc. The real world costs of living are disproportionately higher than the markets reflect.",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242167_142131",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "civil unrest among Americans",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Political division / civility"
+    },
+    {
+      "response_id": "V242171_394739",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "The economy is the most important issue but I did not mention that",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242165_228042",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "the people of the US are decided.  crime is a huge issue.  immigration",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Immigration, Crime / policing / justice"
+    },
+    {
+      "response_id": "V242171_381267",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Our economy is the single largest issue",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242171_140389",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "the most important issue is inflation",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242169_140306",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "poverty. a large portion of Americans are worried about how they will feed their families",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Poverty / welfare / income"
+    },
+    {
+      "response_id": "V242167_141448",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "The border issue seems to be a huge topic for Trump and evidently most Americans think it's also a big deal.",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242171_218361",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "inflation is the most prevalent issue for Americans households",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242171_234572",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "the most important problem is the economy and the cost of things.",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Economy / prices / inequality"
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "current top issues facing Americans 2026",
+      "result": "Web search failed: DDGSException: No results found."
+    }
+  ],
+  "error": ""
+}

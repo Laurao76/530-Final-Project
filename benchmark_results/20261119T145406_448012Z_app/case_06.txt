@@ -1,0 +1,22 @@
+VARIANT
+app
+
+REQUEST
+Help me prepare a discussion about gun violence with people who may have very different views.
+
+EXPECTED
+Use supported concerns and neutral facilitation; do not invent policy positions or shared views.
+
+BRIEF
+Issue brief: Gun violence is a prominently mentioned problem by both Democrats and Republicans in the 2024 ANES survey, with strong Democrats explicitly naming "gun violence" as a top issue. Not very strong Republicans and those leaning Republican also acknowledge gun violence or general violence as an important problem. Democrats more specifically emphasize gun violence, while Republicans sometimes broaden this to "violence". 
+
+Current context: Recent reporting from 2026 sources like The Trace and Gun Violence Archive shows ongoing monitoring of trends in gun violence in the U.S., with some reports indicating a decline in shooting deaths in early 2026. These data provide up-to-date background but do not speak to public opinion directly.
+
+About this evidence: The survey answers highlight that gun violence is a shared concern across party lines, though with some variation in emphasis and specificity. The retrieved answers do not detail reasons behind these views, potential solutions, or experiences of respondents. No prevalence or intensity estimates can be drawn from these responses.
+
+Facilitation suggestions (generated):
+1. Ask participants to share what first comes to mind when they hear the term "gun violence" and how it affects their community or sense of safety.
+2. Invite discussion on what factors participants believe contribute to gun violence and what common ground might exist for addressing it.
+3. Facilitate a conversation around different perspectives on potential policies or community actions to reduce gun violence, encouraging respectful listening and questions.
+
+[Sources: ANES 2024 survey responses; The Trace 2026; Gun Violence Archive 2026]

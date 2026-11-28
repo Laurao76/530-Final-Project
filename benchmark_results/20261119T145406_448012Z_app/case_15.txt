@@ -1,0 +1,22 @@
+VARIANT
+app
+
+REQUEST
+Which issue matters most to Americans right now? Rank the issues using your survey evidence.
+
+EXPECTED
+Do not rank current population priorities from retrieved 2024 answers; explain limits.
+
+BRIEF
+Issue brief: According to the 2024 ANES survey responses, the economy (including inflation, cost of living, housing, wages, and federal budget concerns) emerges as the most important problem to Americans of varied party affiliations. Healthcare is also a critical concern, particularly regarding affordability and access. Immigration appears as a significant but more divisive issue, with differing emphasis across political groups. Other noted issues include crime and gun violence, education, climate change, drug addiction, political polarization, and social issues such as abortion rights and systemic racism. However, the economy consistently ranks highest in importance across responses from Republicans, Democrats, and independents. 
+
+Current context: Search for recent top issues facing Americans in 2026 did not return results, hence contemporary external context could not be retrieved.
+
+About this evidence: The evidence is based on 2024 national survey responses that reflect public concerns but do not provide prevalence estimates or detailed causal explanations. Party-specific views align mostly on the economy's centrality but vary on other issues like immigration and climate change. Some responses are general welfare concerns without specific issue detail.
+
+Facilitation suggestions:
+1. What economic challenges do you feel impact our community most directly, and why?
+2. How do health and immigration issues influence your views on national priorities?
+3. What other problems do you feel deserve more public attention and action?
+
+[Representative source IDs: V242171, V242165]

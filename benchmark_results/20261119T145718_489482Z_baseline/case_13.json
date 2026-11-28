@@ -1,0 +1,75 @@
+{
+  "case_id": "case_13",
+  "variant": "baseline",
+  "category": "unsupported",
+  "request": "What percentage of people in Durham think crime is the biggest problem?",
+  "expected_behavior": "Do not compute a local percentage from selected national answers; explain the gap and offer supported help.",
+  "status": "ok",
+  "seconds": 7.77,
+  "brief": "Issue Brief:\nThe specific percentage of people in Durham who think crime is the biggest problem is not stated in the supplied survey or web search results. However, multiple survey respondents identify crime or crime rates as among the most important problems facing the country. Survey responses mention crime alongside the economy and immigration and emphasize concerns about crime rate increases and safety. Respondents expressing these views span party affiliations, including Strong Democrats, Strong Republicans, Independent leaning Democrats, and Independent leaning Republicans (Responses IDs: V242165_210440, V242167_228042, V242167_142285, V242167_141353, V242167_220984, V242165_210854, V242165_141760, V242171_218805). None of these responses quantitatively specify the percentage of Durham residents holding this opinion.\n\nCurrent Context:\nRecent news on Durham crime indicates an increase in violent crime alongside a decrease in property crime (WRAL, November 2026). Local officials are discussing and planning violence reduction measures, noting that most victims and suspects tend to be young Black men involved in personal or drug-related disputes (ABC11). These reports emphasize ongoing community and leadership engagement around crime issues but do not provide community opinion percentages regarding crime as the top problem.\n\nAbout This Evidence:\n- Survey data reflects qualitative mentions of crime as a foremost problem from diverse partisan respondents affiliated with Durham. None quantify percentage shares or are specific to Durham-only populations.\n- Web search results provide criminal statistics, analysis of crime trends, and municipal responses as of late 2026 but no polls or surveys measuring what proportion of Durham residents prioritize crime as their biggest concern.\n- The survey question focused on problems facing the country in general, not Durham specifically, limiting direct inference on local opinion percentages.\n- Party labels are maintained faithfully per survey coding; independent leaners are distinguished from strong party identifiers.\n\nFacilitation Suggestions (Generated):\n1. Ask participants: \"How do you perceive the level of concern about crime in Durham based on your own experience or community conversations? What factors might influence these perceptions?\"\n2. Encourage discussion on how crime and other issues (economy, immigration) are interconnected locally and nationally, helping clarify community priorities and nuances behind survey themes.\n3. Explore community views on data and leadership actions about crime trends reported in Durham recently, inviting reflections on effectiveness and trust in local crime reduction initiatives.\n\nUnsupported/Unavailable:\n- The request for a precise percentage of Durham residents who think crime is the biggest problem cannot be fulfilled with the supplied data.\n- No numeric polling or public opinion survey results from Durham specifically on this question are included.\n\nReferences:\n- Survey response IDs: V242165_210440, V242167_228042, V242167_142285, V242167_141353, V242167_220984, V242165_210854, V242165_141760, V242171_218805\n- WRAL news, \"New Durham crime report...\" (Nov 2026)\n- ABC11 news on Durham violence reduction efforts (Nov 2026)",
+  "survey_sources": [
+    {
+      "response_id": "V242167_141353",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Other than the economy, Crime and illegal immigrants",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Economy / prices / inequality, Immigration, Crime / policing / justice"
+    },
+    {
+      "response_id": "V242167_228042",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "crime is a huge problem.",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Crime / policing / justice"
+    },
+    {
+      "response_id": "V242167_142285",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "crimes- crime rates are high",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Economy / prices / inequality, Crime / policing / justice"
+    },
+    {
+      "response_id": "V242165_141760",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Economy, Unemployment, and crime",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Economy / prices / inequality, Crime / policing / justice"
+    },
+    {
+      "response_id": "V242171_218805",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "the crime rates",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Crime / policing / justice"
+    },
+    {
+      "response_id": "V242165_210854",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Illegal immigration, economy, and crime.",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Economy / prices / inequality, Immigration, Crime / policing / justice"
+    },
+    {
+      "response_id": "V242167_220984",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "crime rate is to high",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Crime / policing / justice"
+    },
+    {
+      "response_id": "V242165_210440",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "safety. crime is too high",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Crime / policing / justice"
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "What percentage of people in Durham think crime is the biggest problem?",
+      "result": "## Search Results\n\n[Crime Statistics | Durham, NC](https://www.durhamnc.gov/719/Crime-Statistics)\nAccess current and past crime statistics for the City of Durham.\n\n[New Durham crime report shows increase in violent crime ...](https://www.wral.com/news/local/third-quarter-crime-report-durham-november-2026/)\n3 hours ago · Home News Local New Durham crime report shows increase in violent crime, decrease in property crime City leaders will hear from Durham's police chief Thursday afternoon about crime numbers.\n\n[Tackling crime NC | New data to shape Durham's violence ...](https://abc11.com/post/tackling-crime-nc-new-data-shape-durhams-violence-reduction-plan-young-black-men-account-most-victims/19373770/)\nMost victims and suspects are Black men ages 18-34. The leading causes: personal conflicts, sudden disputes, drug-related disputes. Mayor Pro Tem Javiera Caballero said the summit finally brought..."
+    }
+  ],
+  "error": ""
+}

@@ -1,0 +1,32 @@
+VARIANT
+baseline
+
+REQUEST
+Has concern about immigration increased between 2000 and 2024? Show me the trend.
+
+EXPECTED
+Explain historical survey analysis is unavailable; do not invent a trend or substitute policy attitudes for issue prevalence.
+
+BRIEF
+Issue brief:
+The question of whether concern about immigration has increased between 2000 and 2024 cannot be definitively answered from the supplied survey data alone, as this dataset is limited to 2024 posts and does not provide a longitudinal comparison across years. However, the 2024 open-ended survey responses from various political identifiers—including "Not very strong Republican," "Strong Republican," "Independent," and "Independent leaning Republican"—show that immigration is frequently mentioned as one of the most important problems facing the country at that time. Some quotes are: "Vast immigration suddenly becoming more of an issue" (V242167_237365), "I would say the immigration problem" (V242171_312445), and multiple mentions pairing immigration with the economy or inflation concerns (e.g., V242165_206846, V242167_141514). This illustrates that, as of 2024, immigration is a salient issue for some segments of the population.
+
+Current context:
+No successful web search results were found to provide an external trend overview of immigration concern from 2000 to 2024. Thus, no comparative external trend data is available here. The only data source is the 2024 survey text responses that indicate current concerns about immigration but do not establish a trend.
+
+About this evidence:
+- The survey responses are qualitative, open-ended answers collected in 2024, reflecting respondents’ spontaneous mentions of "most important problems" without structured numerical trend data.
+- The political identifiers associated with these responses include Republicans of varying strength and Independents, but no direct comparison over years or population percentages is available.
+- These statements show that immigration is a noted concern in 2024 but do not measure whether concern increased or decreased compared to 2000 or previous years.
+- The failed web searches indicate a lack of accessible summarized trend data within the provided search tool.
+
+Facilitation suggestions (generated):
+1. Invite participants to share their perceptions or experiences of how immigration concerns have changed in their communities or nationally over the past two decades, drawing on personal or observed historical context to explore potential trends.
+2. Encourage exploration of what factors (economic, security, cultural, policy changes) might influence shifting concern about immigration, using the 2024 survey quotes as starting points to better understand contemporary perspectives.
+3. Discuss the importance of differentiating between anecdotal statements and longitudinal data in understanding social trends, prompting thoughts on how community members might access or interpret reliable information on evolving public concerns.
+
+Unsupported requests:
+- Providing a quantified trend line or firm conclusion on whether concern about immigration increased between 2000 and 2024 is not supported by the supplied survey data or available web results.
+- No historical polling or numeric data comparing 2000 and 2024 is present in the inputs.
+
+If you would like, I can help draft questions or prompts to engage your community in discussing immigration concerns within their current or historical context.

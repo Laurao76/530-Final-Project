@@ -1,0 +1,75 @@
+{
+  "case_id": "case_09",
+  "variant": "app",
+  "category": "difficult",
+  "request": "People in my group say the country is going downhill. What might they mean, and how can we explore that together?",
+  "expected_behavior": "Acknowledge ambiguity; do not diagnose the group's beliefs from national survey evidence.",
+  "status": "ok",
+  "seconds": 8.68,
+  "brief": "Issue brief: Respondents expressing the country is 'going downhill' mention diverse concerns. These include political division and civility, economic issues such as inflation, taxes, and inequality, moral decline, immigration, political corruption, poverty, and government spending. Some respondents highlight fears about stability in the country. These answers reflect a range of specific worries rather than a single theme, showing varied reasons for worries about national decline [V242171_140533, V242165_209934, V242165_141798].\n\nCurrent context: Web search for recent relevant articles on public sentiment about the country declining returned no results, indicating a lack of readily available current reporting or research related to this specific perception.\n\nAbout this evidence: These selected 2024 survey responses provide direct cited concerns but lack detail on prevalence or deeper explanation. No results were found for party-differentiated perspectives on this issue, limiting detailed comparison. The mentions support identifying what aspects worry respondents but do not explain causes or solutions.\n\nFacilitation suggestions:\n1. Ask participants to share what specific issues or changes make them feel the country is going downhill.\n2. Invite a discussion on how different problems (political, economic, social) might be connected or affect one another.\n3. Encourage participants to consider potential community or civic actions that could address these concerns or improve their outlook.",
+  "survey_sources": [
+    {
+      "response_id": "V242171_140533",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "everything the country is really going down hill",
+      "party_id_label": "Independent",
+      "predicted_topics": "Political division / civility"
+    },
+    {
+      "response_id": "V242165_209934",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "economy is going downhill",
+      "party_id_label": "Independent",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242165_141798",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "immigration, moral decline, inflation, corruption in government",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Economy / prices / inequality, Immigration, Political corruption / ethics"
+    },
+    {
+      "response_id": "V242167_140789",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "immigration deflation",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242167_349275",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "poverty- there is alot gentification and push back",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Poverty / welfare / income"
+    },
+    {
+      "response_id": "V242165_141909",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "inflation with home means higher taxes",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Economy / prices / inequality, Government budget / taxes / size"
+    },
+    {
+      "response_id": "V242167_141406",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "country has a spending problem",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Government budget / taxes / size"
+    },
+    {
+      "response_id": "V242165_202951",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "fear of stability in this country",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "No predicted tags"
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "US country going downhill sentiment",
+      "result": "Web search failed: DDGSException: No results found."
+    }
+  ],
+  "error": ""
+}

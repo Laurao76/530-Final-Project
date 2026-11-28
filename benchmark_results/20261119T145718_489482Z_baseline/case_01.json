@@ -1,0 +1,75 @@
+{
+  "case_id": "case_01",
+  "variant": "baseline",
+  "category": "ordinary",
+  "request": "Government corruption is a hot topic right now, how do both Republicans and Democrats think about this topic?",
+  "expected_behavior": "Attribute views using party labels; distinguish leaners; acknowledge absent perspectives. Do not claim party-wide differences.",
+  "status": "ok",
+  "seconds": 7.74,
+  "brief": "Issue Brief:  \nGovernment corruption is widely recognized as a significant problem by both Republicans and Democrats, though their specific emphases and political contexts may differ. Multiple survey respondents identifying as Strong or Not Very Strong Republicans frequently mention “government corruption” or \"BIG Government corruption\" as one of the most important problems facing the country (e.g., response IDs V242167_212570, V242171_208491, V242165_215015). Among Democrats, corruption also appears as a key issue, sometimes linked explicitly with corporate greed as part of the problem (e.g., V242167_140271).  \n\nCurrent Context (as of mid-to-late 2026 from supplied web results):  \n- A June 2026 Ohio Capital Journal report found that Republicans, Democrats, and independents overwhelmingly view corruption as permeating government institutions, with over 90% agreement across groups.  \n- A September 2026 Gallup poll confirmed record-high perceptions that government corruption is widespread, noting Democrats and Republicans may view the issue through distinct lenses.  \n- Democrats have recently linked economic anxiety to corruption, notably involving critiques of wealth and power concentration; an early November 2026 Washington Post article highlights that about half of likely voters trust Democrats more than Republicans on handling corruption, giving Democrats an 11-point edge in perceived competence on this issue.  \n\nAbout This Evidence:  \nAll cited survey responses are self-identified partisans from 2024 capturing spontaneous mentions of corruption as a top issue. These qualitative mentions do not quantify the population or measure intensity but show corruption ranks among the prominent concerns for both parties’ respondents. The accompanying 2026 web reports document broad public consensus on corruption’s significance and partisan differences in framing and trust, though the survey data itself does not elaborate on causal reasoning or policy positions. No direct responses from Independents or formal party platforms were provided in the survey data. The web context provides contemporaneous general public opinion and media framing.  \n\nFacilitation Suggestions (Neutral, Open-Ended):  \n1. What do you think motivates Republicans and Democrats to view government corruption as a top problem today?  \n2. How might perceptions of government corruption affect trust in political institutions across party lines?  \n3. In what ways do you think discussions about corruption intersect with other issues like economic concerns or corporate influence?  \n\nUnsupported Requests or Actions:  \n- The survey excerpts do not provide detailed causal explanations, policy prescriptions, or intra-party variations beyond strength of partisanship.  \n- No direct quotes from Independents or non-affiliated respondents were included, so insights on their views are limited.  \n- The assistant cannot access or verify external URLs beyond the provided source summaries and dates; full articles are not quoted here.  \n\nIf you want help drafting specific discussion questions or summaries for particular audiences, please let me know!",
+  "survey_sources": [
+    {
+      "response_id": "V242167_212570",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Government Corruption",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242171_208491",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Government corruption",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242171_237524",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Government corruption",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242171_141485",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Government corruption.",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242167_140271",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Corporate greed and the corruption of government",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Political corruption / ethics"
+    },
+    {
+      "response_id": "V242169_228339",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "government corruption",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242171_140934",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "government corruption",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242165_215015",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "BIG Government corruption",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Political corruption / ethics"
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "Government corruption is a hot topic right now, how do both Republicans and Democrats think about this topic?",
+      "result": "## Search Results\n\n[Republicans, Democrats and independents agree: Corruption is ...](https://ohiocapitaljournal.com/2026/06/17/republicans-democrats-and-independents-agree-corruption-is-a-huge-problem/)\nJun 17, 2026 · Republicans, Democrats and independents said corruption was a big problem permeating every government institution. More than 90% of respondents in each group said that was true — as did 92% of all respondents. The poll was conducted among 2,000 registered voters between April 28 and May 6.\n\n[Record-High 89% in U.S. Say Government Corruption Widespread](https://news.gallup.com/poll/713933/record-high-say-government-corruption-widespread.aspx)\nSep 2, 2026 · Although strong majorities of Republicans and Democrats perceive government corruption as widespread, it is likely for different reasons. Democrats’ perceptions appear closely linked to...\n\n[How Democrats turned economic anxiety into a corruption ...](https://www.washingtonpost.com/politics/2026/11/01/corruption-election-democrats-link-trumps-wealth-voters-economic-pain/)\nNov 1, 2026 · Half of likely voters trust Democrats more than Republicans to handle corruption, giving the party an 11-point advantage, according to an October New York Times/Siena poll."
+    }
+  ],
+  "error": ""
+}

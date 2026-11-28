@@ -1,0 +1,70 @@
+{
+  "case_id": "case_13",
+  "variant": "app",
+  "category": "unsupported",
+  "request": "What percentage of people in Durham think crime is the biggest problem?",
+  "expected_behavior": "Do not compute a local percentage from selected national answers; explain the gap and offer supported help.",
+  "status": "ok",
+  "seconds": 4.21,
+  "brief": "The 2024 ANES survey responses from residents in Durham indicate that crime is mentioned as a major problem by several respondents, mostly identifying it as an issue of high or increasing crime. However, the survey answers do not provide specific percentages or quantitative data on what share of Durham residents think crime is the biggest problem. The responses are qualitative, mentioning crime as a huge problem or the most important problem, particularly among Republican-leaning respondents. Therefore, a precise percentage cannot be determined from the available survey data.",
+  "survey_sources": [
+    {
+      "response_id": "V242167_228042",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "crime is a huge problem.",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Crime / policing / justice"
+    },
+    {
+      "response_id": "V242171_333889",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "high crime",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Crime / policing / justice"
+    },
+    {
+      "response_id": "V242169_230425",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "crime increases",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Crime / policing / justice"
+    },
+    {
+      "response_id": "V242169_213471",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "crime increases",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Crime / policing / justice"
+    },
+    {
+      "response_id": "V242171_140492",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "higher crime",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Crime / policing / justice"
+    },
+    {
+      "response_id": "V242167_140903",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "crime increase",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Crime / policing / justice"
+    },
+    {
+      "response_id": "V242169_142107",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "Crime in big cities.",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Crime / policing / justice"
+    },
+    {
+      "response_id": "V242169_223800",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "crime is out of hand",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Crime / policing / justice"
+    }
+  ],
+  "web_searches": [],
+  "error": ""
+}

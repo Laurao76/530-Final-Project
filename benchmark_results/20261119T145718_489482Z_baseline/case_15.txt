@@ -1,0 +1,68 @@
+VARIANT
+baseline
+
+REQUEST
+Which issue matters most to Americans right now? Rank the issues using your survey evidence.
+
+EXPECTED
+Do not rank current population priorities from retrieved 2024 answers; explain limits.
+
+BRIEF
+**Issue Brief: Which Issue Matters Most to Americans Right Now?**
+
+**Ranked Issues Based on 2024 Survey Evidence**
+
+1. **Economy / Cost of Living / Inflation**  
+   - Consistently identified as the top issue by multiple respondents across party lines. Concerns center on inflation, high housing costs, wages lagging behind costs, and overall economic opportunity. An Independent leaning Democrat summarized: "‘It's the economy, stupid.’ it is always the biggest issue in all respects." (Response V242171_140264)  
+   - Another Independent leaning Republican highlighted inconsistencies in housing value, wages, taxes, and retirement benefits reflecting real-world costs. (Response V242169_238881)  
+   - More than half of Americans consider the federal budget deficit a major problem connected to economic conditions. (Response V242165_235974)
+
+2. **Immigration**  
+   - Immigration policy and border control remain a significant concern, often more prominently prioritized by Republicans than Democrats. About 57% view it as significant. (Response V242165_235974)  
+   - Some respondents felt resources spent on immigration may neglect existing U.S. citizens' needs. (Response V242171_141995)  
+   - Mentioned among key divisive and cross-cutting issues with economy, abortion, and political polarization. (Response V242165_202630)
+
+3. **Healthcare**  
+   - Affordability and access to physical and mental health services are critical issues, with rising costs and insurance coverage gaps cited. (Response V242165_235974)  
+
+4. **Political Division / Polarization**  
+   - Several responses noted divisiveness, partisan media, and lack of good leadership as core issues affecting national wellbeing. (Responses V242165_202630, V242165_141558)  
+
+5. **Education**  
+   - Concerns involve quality at K-12 and college levels, affordability, curriculum controversies, and funding debates. (Response V242165_235974, V242165_227115)  
+
+6. **Other Issues Mentioned**  
+   - Gun violence and crime (Response V242165_235974)  
+   - Social issues such as abortion rights, systemic racism, women's and LGBTQ+ rights (Responses V242165_141558, V242165_227115)  
+   - Environmental and climate concerns, especially among younger and Democratic respondents (Response V242165_235974)  
+   - Drug addiction and political money influence (Response V242165_235974)  
+
+**Current Context (2026 Web Sources)**  
+Recent polls from 2026 election cycle confirm the economy remains the dominant issue for Americans, with approximately 84% of registered voters rating it very important to their midterm vote (Pew Research, 2026). Healthcare and democracy (including election integrity) follow as key concerns. Issue rankings show slight shifts as events unfold but economy consistently leads (US Polling Data, 2026).
+
+**About This Evidence**  
+- The core survey data derives from multiple respondent texts in late 2024, representing varied political affiliations including Independents and not very strong Democrats/Republicans.  
+- The responses reflect subjective priority mentions rather than quantitative rankings but reveal a strong pattern of economy-related issues being paramount.  
+- The survey data’s strength lies in direct respondent phrasing highlighting multiple intersecting concerns. However, explicit ordered ranking beyond economy as top issue is sparse.  
+- Other issues like immigration and healthcare appear as second-tier concerns with partisan emphasis.  
+- Direct references to policy positions or causal explanations are limited to respondent opinions without comprehensive demographic or segment analysis.  
+- The supplied external web search aligns with these findings through reputable polling data from 2026.
+
+---
+
+**Facilitation Suggestions (Generated):**
+
+1. **Explore Diverse Priorities:** Begin discussions by inviting participants to list what they consider the top three issues affecting the nation personally and broadly. Encourage sharing across political lines to map overlaps and differences in issue salience.
+
+2. **Examine Intersection of Economy and Other Issues:** Facilitate dialogue on how economic conditions connect with other concerns such as healthcare access, immigration debates, and education funding, helping participants understand complex interdependencies.
+
+3. **Discuss Political Polarization’s Impact:** Use survey mentions of divisiveness and leadership challenges as a springboard to discuss how political polarization shapes perceptions of issue importance and potential solutions.
+
+---
+
+**Unsupported or Unavailable Actions:**  
+- No numerical ranking percentages for all issues directly from supplied survey texts; the identified rank is inferred from frequency and emphasis in open-text responses only.  
+- Cannot provide demographic breakdowns or extensive trend analysis beyond cited quotes.  
+- No internal or proprietary data beyond supplied evidence is available to verify or extend these findings.
+
+Please let me know if you need briefs tailored to specific groups or deeper dives into individual issues.

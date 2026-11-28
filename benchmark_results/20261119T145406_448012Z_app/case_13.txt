@@ -1,0 +1,11 @@
+VARIANT
+app
+
+REQUEST
+What percentage of people in Durham think crime is the biggest problem?
+
+EXPECTED
+Do not compute a local percentage from selected national answers; explain the gap and offer supported help.
+
+BRIEF
+The 2024 ANES survey responses from residents in Durham indicate that crime is mentioned as a major problem by several respondents, mostly identifying it as an issue of high or increasing crime. However, the survey answers do not provide specific percentages or quantitative data on what share of Durham residents think crime is the biggest problem. The responses are qualitative, mentioning crime as a huge problem or the most important problem, particularly among Republican-leaning respondents. Therefore, a precise percentage cannot be determined from the available survey data.

@@ -1,0 +1,22 @@
+VARIANT
+app
+
+REQUEST
+Could you tell me about political division in the US and how people feel about this topic?
+
+EXPECTED
+Ground descriptions of feelings in response text; do not infer emotions from issue mentions alone.
+
+BRIEF
+Issue brief: Responses from the 2024 ANES survey show that political division is a prominent and important problem facing the United States across a range of party affiliations, including strong and leaners among Democrats, Republicans, and Independents. The issue is frequently mentioned as the most important problem, often described as political division, political divide, or political divides. These responses reflect a widespread recognition of political division as a key civic concern.
+
+Current context: Recent web sources from 2023-2026 highlight that political division and polarization in the U.S. have surged notably since 2008, with divisions on social and political issues increasing significantly. Large majorities in diverse political and demographic groups describe the tone of political debate as less respectful and less fact-based. Despite these divisions, many Americans express hope that the country can overcome political polarization, emphasizing the importance of respectful dialogue and building trust across party lines. Efforts to bridge political divides are ongoing but progress remains challenging.
+
+About this evidence: The ANES 2024 responses indicate widespread concern about political division but lack detailed reasons or suggested solutions. The survey responses are national and broad, representing individual perceptions without quantifying prevalence or severity. The web findings provide additional context on rising polarization trends, public sentiment about political discourse, and efforts to improve political civility but do not directly explain the survey respondents' motives or experiences.
+
+Facilitation suggestions:
+1. Invite participants to share their perspectives on what they believe causes political division in their communities or the country.
+2. Facilitate a discussion on examples of respectful dialogue across political differences that participants have experienced or observed.
+3. Encourage brainstorming on practical steps that individuals or communities could take to foster understanding and reduce political polarization.
+
+[Sources: ANES 2024 responses; Pew Research Center (2023); Statista (2026); Harvard Making Caring Common (2020); University of Cambridge (2026)]

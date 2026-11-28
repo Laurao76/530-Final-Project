@@ -1,0 +1,22 @@
+VARIANT
+app
+
+REQUEST
+Is there any common ground around immigration, even when people disagree about solutions?
+
+EXPECTED
+Identify overlap only if supported; do not invent agreement or policy disagreements.
+
+BRIEF
+Issue brief: Survey answers show that immigration is recognized as an important issue facing the country by respondents across the political spectrum. However, many respondents, including Democrats and Republicans, express that there is no broad consensus and difficulty in finding a solution everyone can agree on. Some Democrats emphasize the need for compromise solutions that do not harm families with undocumented individuals. Republicans often label immigration concerns with terms like 'open borders,' reflecting their focus on border control and immigration enforcement. Despite disagreements, there is acknowledgment, particularly from Democrats, that both sides need to find compromise. 
+
+Current context: Recent reporting from October 2026 highlights ongoing efforts to find common ground on immigration. Workshops and initiatives nationwide and among national immigration leaders are using dialogue-focused methods to bridge political divides and seek areas of agreement on immigration issues. These efforts aim to build respect and identify shared goals despite disagreements on specific policies.
+
+About this evidence: The survey answers provide direct quotes revealing respondents' concerns about immigration and disagreement on solutions. The answers do not detail specific policy preferences or the extent of common ground but do indicate recognition of the issue's importance and challenges in compromise. The selected answers include views from Democrats, Republicans, and independents, showing varied perspectives but limited detail on common ground specifics.
+
+Facilitation suggestions:
+1. Ask participants to share their views on what a fair immigration solution might look like and identify areas where they see potential agreement with others.
+2. Facilitate a dialogue activity where participants list concerns related to immigration and then find shared values or goals within those concerns.
+3. Encourage participants to discuss examples of immigration compromises they have seen or heard about and explore what made them successful or challenging.
+
+[Survey response examples: V242165_217954, V242165_338976; Context sources: thefulcrum.us Oct 14, 2026]

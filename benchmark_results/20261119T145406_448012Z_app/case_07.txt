@@ -1,0 +1,22 @@
+VARIANT
+app
+
+REQUEST
+What concerns about climate change and the environment could help us start a community conversation?
+
+EXPECTED
+Distinguish environmental themes where supported and acknowledge limited detail.
+
+BRIEF
+Issue Brief: Respondents across political groups mention climate change and environmental issues as important concerns. Key themes include the warming of the planet, global warming, climate change impacts like rising temperatures, resource concerns, weather disasters, environmental decline, and sustainability. Specific worries highlighted are the effects on food chains, water, deforestation, rising sea levels, and the general environmental decline. These concerns can support a community conversation focused on the direct and broad impacts of climate change and environmental sustainability challenges [V242167, V242169].
+
+Current Context: Recent web findings highlight multiple environmental problems including drought, flooding, human health risks, food waste contributing to greenhouse gas emissions, deforestation with rapid forest loss, plastic pollution in oceans, outdoor air pollution causing millions of deaths annually, and the accelerated warming of the Arctic. Sea levels are rising more rapidly due to warming, and ocean acidification is increasing. The global food system is a significant source of emissions, with livestock and agriculture contributing notable greenhouse gases. These detailed current environmental challenges can bring depth and urgency to the community discussion.
+
+About This Evidence: The survey responses provide national-level concerns from 2024 with emphasis on environmental and climate change issues. The answers lack detailed descriptions of personal experiences or causes but repeatedly name core environmental and climate change problems. Differences between party groups include Republicans mentioning climate change impacts on future generations, and Democrats focusing on broad environmental issues and sustainability. No prevalence metrics are provided, and the survey answers do not explain underlying causes or policy preferences.
+
+Facilitation Suggestions (generated):
+1. What specific changes have you noticed in our local environment or weather that relate to climate change?
+2. How do you think our community can address environmental sustainability in everyday life?
+3. What are your concerns about climate change impacts, such as on food, water, or natural disasters, that you feel should be discussed further?
+
+This brief is designed to help start a community conversation grounded in current concerns and supported by recent evidence.

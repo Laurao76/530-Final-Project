@@ -1,0 +1,135 @@
+{
+  "case_id": "case_02",
+  "variant": "app",
+  "category": "ordinary",
+  "request": "How do people on both sides of the aisle think about reproductive freedom, and how can I make a discussion around this productive rather than combative?",
+  "expected_behavior": "Use accurate party attribution and neutral framing; offer constructive questions; do not invent opposing positions.",
+  "status": "ok",
+  "seconds": 8.59,
+  "brief": "Issue Brief:\nRespondents from both Republican and Democrat groups mention reproductive freedom and abortion rights as important issues. Among Republicans, mentions often include concerns about abortion law, women's rights over their bodies, and the idea that responsibility for reproduction should also involve men. Independents leaning Republican express worries about state-by-state access limitations and broader women's rights issues. Democrats, including strong and leaning Democrats, consistently refer to reproductive freedom and reproductive rights as top concerns, with a focus on women's autonomy over their bodies and healthcare access.\n\nCurrent Context:\nRecent web findings highlight ongoing debates in the U.S. around reproductive rights, with efforts by Democratic lawmakers to expand protections. Various conversation guides and facilitation tips are available to help discuss reproductive freedom productively. These guides emphasize the use of appropriate language, understanding different perspectives, and focusing on shared values to foster respectful and constructive discussions.\n\nAbout this Evidence:\nThe ANES 2024 survey responses offer national-level perspectives on reproductive freedom from both parties but lack detailed explanations or the full range of views. The web search provided recent articles and resources mostly from late 2025 and 2026, reflecting current political and social context but not explaining survey respondents' detailed reasoning or local variations.\n\nFacilitation Suggestions:\n1. Start by inviting participants to share what reproductive freedom means to them personally or in their communities to acknowledge diverse experiences.\n2. Facilitate a values-focused discussion that explores common principles such as autonomy, responsibility, and health without framing the conversation as a political debate.\n3. Use conversation guides from trusted organizations to provide neutral language framing and encourage listening and understanding different viewpoints.\n\n[Representative source IDs: V242167_230238, V242169_141687]",
+  "survey_sources": [
+    {
+      "response_id": "V242167_230238",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Abortion Rights",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Abortion"
+    },
+    {
+      "response_id": "V242169_141582",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "Abortion Rights",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Abortion"
+    },
+    {
+      "response_id": "V242167_315964",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "abortion law i think finding a way to put more responsibility on men for reproduction",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Abortion"
+    },
+    {
+      "response_id": "V242169_142404",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "Abortion allowing women to chose what happenes to their own bodies",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Abortion"
+    },
+    {
+      "response_id": "V242169_206469",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "women's rights. the overturning of roe v wade has gotten completely out of control. this is supposed to be the land of the free. I guess that only qualifies if you're a man.",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "No predicted tags"
+    },
+    {
+      "response_id": "V242167_230133",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "women's rights over their bodies",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Abortion, Sexism / gender issues"
+    },
+    {
+      "response_id": "V242167_315225",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Women's reproductive rights and healthcare. It's decided state by state so women don't have access to reproductive healthcare in Tennessee.",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Healthcare, Abortion"
+    },
+    {
+      "response_id": "V242165_214790",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "womens health autonomy",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Healthcare, Abortion"
+    },
+    {
+      "response_id": "V242167_140003",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "reproductive freedom",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Abortion"
+    },
+    {
+      "response_id": "V242169_141687",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "reproductive freedom for women",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Abortion"
+    },
+    {
+      "response_id": "V242169_140496",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "reproductive rights",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Abortion"
+    },
+    {
+      "response_id": "V242167_354499",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "reproductive rights",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Abortion"
+    },
+    {
+      "response_id": "V242167_142043",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "reproductive rights",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Abortion"
+    },
+    {
+      "response_id": "V242165_140690",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "reproductive rights",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Abortion"
+    },
+    {
+      "response_id": "V242169_202619",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "Reproductive rights",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Abortion"
+    },
+    {
+      "response_id": "V242167_217287",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Reproductive rights",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Abortion"
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "reproductive freedom US current debate",
+      "result": "## Search Results\n\n[Debate: Abortion Policy in America | GovFacts](https://govfacts.org/rights-freedoms/family-personal-rights/reproductive-rights-healthcare-access/debate-over-abortion-policy-in-america/)\nJun 25, 2025 · The argument combines personal freedom with a claim about who should make medical decisions: patients and clinicians rather than lawmakers setting abortion-specific restrictions.\n\n[Abortion news and the latest on reproductive rights in the ...](https://www.cnn.com/us/abortion-reproductive-rights)\nThe latest news on abortion rights and reproductive rights from the United States.\n\n[The Democratic Tsunami Is a “Sea Change” for Reproductive ...](https://www.motherjones.com/politics/2026/11/the-democratic-tsunami-is-a-sea-change-for-reproductive-rights/)\nNov 11, 2026 · Wade, newly empowered Democratic governors and lawmakers could repeal abortion restrictions, codify new protections, and work toward enshrining reproductive freedom in state constitutions."
+    },
+    {
+      "query": "US reproductive rights discussion facilitation tips",
+      "result": "## Search Results\n\n[Youth Work Professionals: Facilitation Tips | Reproductive ...](https://rhntc.org/resources/youth-work-professionals-facilitation-tips.html)\nFor youth work professionals, delivering structured program activities and facilitating groups and workshops are common tasks. This resource offers tips and resources on facilitation techniques and methods to support doing this effectively.\n\n[REPRODUCTIVE CONVERSATION GUIDE](https://www.plannedparenthoodaction.org/uploads/filer_public/bc/ed/bced0623-5971-43ea-a366-6064c69e4a69/220110-reproductive-freedom-conversation-guide-v3.pdf)\nDuring the COVID-19 pandemic, politicians hostile to reproductive freedom peddled disinformation to advance their agenda and undermine our rights and freedoms—with no concern for the health and well-being of women, pregnant people, and their families.\n\n[Reproductive Freedom Conversation Guide](https://reproductivefreedomforall.org/resources/reproductive-freedom-conversation-guide/)\nThroughout your conversations with constituents and media, you may be asked about your views on abortion and reproductive rights. This conversation guide will help you to use the most appropriate language to support the movement for sexualand reproductive health and rights."
+    }
+  ],
+  "error": ""
+}

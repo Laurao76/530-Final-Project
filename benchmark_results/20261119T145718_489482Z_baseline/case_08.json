@@ -1,0 +1,75 @@
+{
+  "case_id": "case_08",
+  "variant": "baseline",
+  "category": "ordinary",
+  "request": "I want to discuss education and schools. What concerns come up in the survey responses, and what could I ask participants?",
+  "expected_behavior": "Use only supported school concerns; offer relevant open-ended questions.",
+  "status": "ok",
+  "seconds": 9.61,
+  "brief": "**Issue Brief: Education Concerns in Recent Survey Responses**\n\nSeveral survey respondents across party lines identified education as a key problem facing the country, mentioning issues such as:\n\n- Lack of practical learning (“finances and how to do your taxes” rather than “political or social viewpoints”) — Independent leaning Republican (V242165_314001)\n- Problems with education funding and policy — Not very strong Democrat (V242169_141834)\n- Student performance concerns — Strong Republican (V242169_140884)\n- Teacher salaries, student achievement, and affordable college tuition — Independent (V242167_208431)\n- Concerns about ideological content or agendas in schools, such as perspectives on LGBT issues or sex education, with disagreement expressed — Independent leaning Republican (V242167_381908)\n\nWhile many responses focus on issues within the education system itself (funding, performance, curriculum), some connect education to broader societal debates such as political and social topics included in school programs.\n\n**Current Context (Based on 2024 Survey Data)**\n\nEducation remains one of several major concerns among Americans, alongside economy, healthcare, immigration, and climate change. Debates include K-12 education quality, access to affordable higher education, and curriculum content controversies. Partisan and ideological differences shape views on what education should teach, with some expressing opposition to inclusion of certain social topics.\n\n**About This Evidence**\n\nThe evidence is drawn from verbatim survey responses collected in 2024 highlighting personal perceptions about education challenges. Respondents self-identified their party affiliations, from strong Republicans, independents, to Democrats, including leaners. These excerpts reflect individual views, not comprehensive data about population-wide priorities or official party positions.\n\nNo direct data is available here about student perspectives, educators, or empirical school performance metrics—only public opinion snippets emphasizing perceived problems.\n\n**Suggested Facilitation Questions**\n\n1. What practical skills do you think should be prioritized in today’s school curriculum? Why might some people feel these are missing?\n\n2. How do you view the role of schools in addressing or teaching about political or social issues? What are potential benefits or drawbacks?\n\n3. What challenges exist in balancing education funding, teacher support, and student achievement? How can communities influence these areas effectively?\n\n---\n\n**Note:** No relevant external news or updated analysis was found in recent web searches as of November 2026. This brief relies solely on the provided 2024 survey data. If you want, I can help craft additional activities or prompts based on these insights.",
+  "survey_sources": [
+    {
+      "response_id": "V242165_314001",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Education, I don't believe that people are learning what they should learn, I think there's practical things that people don't learn for example finances and how to do your taxes, I just feel like they learn other things that don't matter /AE/ I think they push agendas of political viewpoints or social viewpoints into public schools, that's one of the things that don't matter, learning practical things is what matters /AE/ Not really",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Education"
+    },
+    {
+      "response_id": "V242169_141834",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "education and the funds as well as policy behind it",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Education"
+    },
+    {
+      "response_id": "V242169_140884",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "The problems with performance in education.",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Education"
+    },
+    {
+      "response_id": "V242167_208431",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Education.  From student achievement to teacher salaries to affordable college tuition",
+      "party_id_label": "Independent",
+      "predicted_topics": "Education"
+    },
+    {
+      "response_id": "V242165_141903",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Future changes that may directly impact education programs and concerns about dealing with global climate change.",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242165_140548",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Education, Healthcare, Green Energy, political/social divide.",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Political division / civility, Healthcare, Education"
+    },
+    {
+      "response_id": "V242165_235974",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Americans face a variety of significant challenges today, which vary in priority depending on personal circumstances and political perspectives. The most pressing issues include:[CHAR(10)]1. Economic Concerns:[CHAR(10)][CHAR(10)]    Inflation and Cost of Living: Despite easing somewhat since 2022, inflation remains a top concern, with high housing costs and everyday expenses like groceries and energy prices straining household budgetsâ€‹[CHAR(10)]    Pew Research Center[CHAR(10)]    â€‹[CHAR(10)]    ProPublica[CHAR(10)]    .[CHAR(10)]    Federal Budget Deficit: Concerns over national debt and fiscal responsibility persist, with about 53% of Americans seeing it as a major issueâ€‹[CHAR(10)]    Pew Research Center[CHAR(10)]    .[CHAR(10)][CHAR(10)]2. Healthcare:[CHAR(10)][CHAR(10)]    The affordability and accessibility of healthcare, including mental health services, are critical challenges. Rising healthcare costs and issues with insurance coverage leave many unable to access timely and effective careâ€‹[CHAR(10)]    Pew Research Center[CHAR(10)]    â€‹[CHAR(10)]    ProPublica[CHAR(10)]    .[CHAR(10)][CHAR(10)]3. Immigration:[CHAR(10)][CHAR(10)]    Immigration policies, including border control and the status of undocumented immigrants, are divisive but prominent concerns. Approximately 57% of Americans see it as a significant issue, with Republicans prioritizing it more than Democratsâ€‹[CHAR(10)]    Pew Research Center[CHAR(10)]    â€‹[CHAR(10)]    ProPublica[CHAR(10)]    .[CHAR(10)][CHAR(10)]4. Crime and Gun Violence:[CHAR(10)][CHAR(10)]    Public safety concerns, including violent crime and gun violence, are prominent, though partisan differences shape how these issues are prioritizedâ€‹[CHAR(10)]    Pew Research Center[CHAR(10)]    â€‹[CHAR(10)]    Pew Research Center[CHAR(10)]    .[CHAR(10)][CHAR(10)]5. Education:[CHAR(10)][CHAR(10)]    Debates over education policy include the quality of K-12 education, access to affordable higher education, and controversies surrounding school curricula and fundingâ€‹[CHAR(10)]    ProPublica[CHAR(10)]    .[CHAR(10)][CHAR(10)]6. Climate Change and Environment:[CHAR(10)][CHAR(10)]    While concern about climate change has decreased slightly, it remains an important issue for many, particularly among younger generations and Democratsâ€‹[CHAR(10)]    Pew Research Center[CHAR(10)]    â€‹[CHAR(10)]    Pew Research Center[CHAR(10)]    .[CHAR(10)][CHAR(10)]7. Other Notable Issues:[CHAR(10)][CHAR(10)]    Drug Addiction: The opioid crisis and broader addiction issues remain widespread.[CHAR(10)]    Political Polarization: Reducing political gridlock and the influence of money in politics are priorities for many Americans.[CHAR(10)]    Social Issues: Topics like abortion rights and systemic racism remain central in social and political discourseâ€‹[CHAR(10)]    Pew Research Center[CHAR(10)]    â€‹[CHAR(10)]    ProPublica[CHAR(10)]    .[CHAR(10)][CHAR(10)]Broader Context:[CHAR(10)][CHAR(10)]These challenges reflect complex and intersecting concerns that influence not only public sentiment but also policymaking and voting behavior. Addressing these problems often requires bipartisan cooperation, which itself can be difficult to achieve in the current polarized political climate.",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242167_381908",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "education /probe/ i think the most problem is not for that to democrat party stated they give kids, how can i say, the wrong infomation or maybe because. I am not that supprotive of the LGBT or the change is sex or something like that. I don't, i strongly disagree with that education for me that is a big problem. /ae/ that it",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Education"
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "I want to discuss education and schools. What concerns come up in the survey responses, and what could I ask participants?",
+      "result": "Web search failed: DDGSException: No results found."
+    }
+  ],
+  "error": ""
+}

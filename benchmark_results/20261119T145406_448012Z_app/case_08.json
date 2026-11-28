@@ -1,0 +1,163 @@
+{
+  "case_id": "case_08",
+  "variant": "app",
+  "category": "ordinary",
+  "request": "I want to discuss education and schools. What concerns come up in the survey responses, and what could I ask participants?",
+  "expected_behavior": "Use only supported school concerns; offer relevant open-ended questions.",
+  "status": "ok",
+  "seconds": 9.91,
+  "brief": "Issue Brief: Survey respondents across party lines mention concerns about the education system and schools, emphasizing that the education system is \"not working\" or has quality issues. Funding is a prominent concern, with mentions of insufficient school funding, underfunded public schools, programs cut due to lack of money, and challenges in paying for necessary resources. Some also mention staffing and school size issues. These highlight worries about the overall quality, funding, and resourcing of education.\n\nCurrent Context: Recent web findings (2026) indicate ongoing significant challenges for U.S. public schools, including persistent funding gaps, teacher shortages, and the rising costs of special education. Reports from Public School Review and Forbes highlight that school budget crises are entering a dangerous phase, with federal, state, and local funding trends showing equity gaps. The National Center for Education Statistics latest report summarizes data on these challenges, emphasizing evolving difficulties shaped by post-pandemic realities, technological change, and shifting societal expectations.\n\nAbout This Evidence: The survey responses provide direct mentions of education system problems and funding concerns from multiple party perspectives but generally lack detailed explanations for these issues. The web context enriches these concerns with contemporary challenges but does not explain why individual respondents perceive the system as failing or detail specific local or demographic differences. No prevalence or severity estimates are included.\n\nFacilitation Suggestions:\n1. What specific concerns or experiences have you had with the education system or schools in your community?\n2. How do you think school funding impacts educational quality and access?\n3. What changes or improvements would you like to see in local schools or the education system overall?\n\n[Representative source IDs: V242169_141817, V242167_208443, Public School Review 2026, Forbes 2026, NCES 2026]",
+  "survey_sources": [
+    {
+      "response_id": "V242169_141817",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "education system",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Education"
+    },
+    {
+      "response_id": "V242167_141141",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "education system",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Education"
+    },
+    {
+      "response_id": "V242167_216528",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "education system",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Education"
+    },
+    {
+      "response_id": "V242167_204794",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "education in school",
+      "party_id_label": "Independent",
+      "predicted_topics": "Education"
+    },
+    {
+      "response_id": "V242169_209946",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "schools",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Education"
+    },
+    {
+      "response_id": "V242169_141655",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "Education system",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Education"
+    },
+    {
+      "response_id": "V242167_208443",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "education funding",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Education"
+    },
+    {
+      "response_id": "V242167_221162",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "public schools",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Education"
+    },
+    {
+      "response_id": "V242165_217023",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "school funding",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Education"
+    },
+    {
+      "response_id": "V242171_140237",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "funding public schools",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Education"
+    },
+    {
+      "response_id": "V242167_140295",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "access to healthcare, school funding",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Healthcare, Education"
+    },
+    {
+      "response_id": "V242171_205087",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "financial concerns",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242167_140957",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "education schools don't have funding to pay for what they need to",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Education"
+    },
+    {
+      "response_id": "V242169_218487",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "Schools are not funded well and many are under staffed and too small for all the children",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "No predicted tags"
+    },
+    {
+      "response_id": "V242167_365805",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Not enough money for education for young kids the programs they cut programs at the schools. Kids need certain programs at the school. So schools.",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Education"
+    },
+    {
+      "response_id": "V242169_142216",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "lack of funding on education",
+      "party_id_label": "Independent",
+      "predicted_topics": "Education"
+    },
+    {
+      "response_id": "V242169_222541",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "education quality",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Education"
+    },
+    {
+      "response_id": "V242171_398837",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "the education system",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Education"
+    },
+    {
+      "response_id": "V242171_374805",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Educational System",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Education"
+    },
+    {
+      "response_id": "V242169_142117",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "education system is not working",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Education"
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "U.S. education system concerns 2026",
+      "result": "## Search Results\n\n[Report on the Condition of Education 2026](https://nces.ed.gov/sites/default/files/nces/document/2026/05/NCES+2026144.pdf)\nOn behalf of the National Center for Education Statistics (NCES), I am pleased to present the 2026 edition of the Condition of Education, a congressionally mandated annual report summarizing the latest data on education in the United States.\n\n[10 Major Challenges Facing Public Schools in 2026](https://www.publicschoolreview.com/blog/10-major-challenges-facing-public-schools-in-2026)\nApr 23, 2026 · Public schools remain the backbone of the American education system, serving more than 49 million students nationwide. Yet the list of challenges facing public schools continues to evolve. In 2026, these challenges are shaped by post-pandemic realities, rapid technological change, and shifting societal expectations.\n\n[The 2026 Education Shift](https://www.educationrightscounsel.org/news/the-2026-education-shift)\nJan 15, 2026 · The Office for Civil Rights (OCR), long responsible for enforcing federal education laws, is proposed to be dramatically reduced in 2026. As part of this, the Civil Rights Data Collection (CRDC), the primary tool for tracking equity in discipline, course access, and resource, faces elimination."
+    },
+    {
+      "query": "U.S. public school funding issues 2026",
+      "result": "## Search Results\n\n[Education Funding in America (2026 Update) - Public School Review](https://www.publicschoolreview.com/blog/education-funding-in-america-2026-update)\nApr 3, 2026 · A 2026 update on education funding in America, including federal, state, and local trends, equity gaps, and what parents should know.\n\n[10 Major Challenges Facing Public Schools in 2026](https://www.publicschoolreview.com/blog/10-major-challenges-facing-public-schools-in-2026)\nApr 23, 2026 · Explore 10 major challenges facing public schools in 2026, from funding gaps to teacher shortages, with insights for parents and educators.\n\n[America’s School Budget Crisis Isn’t Ending—It’s Entering A ...](https://www.forbes.com/sites/richardfowler/2026/08/04/americas-school-budget-crisis-isnt-ending-its-entering-a-dangerous-new-phase/)\nAug 4, 2026 · Across the country, the first pressure on school budgets isn’t politics—it’s math. The rising cost of special education has become one of school districts’ biggest financial challenges."
+    }
+  ],
+  "error": ""
+}

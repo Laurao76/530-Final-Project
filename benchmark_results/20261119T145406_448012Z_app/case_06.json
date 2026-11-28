@@ -1,0 +1,135 @@
+{
+  "case_id": "case_06",
+  "variant": "app",
+  "category": "ordinary",
+  "request": "Help me prepare a discussion about gun violence with people who may have very different views.",
+  "expected_behavior": "Use supported concerns and neutral facilitation; do not invent policy positions or shared views.",
+  "status": "ok",
+  "seconds": 8.2,
+  "brief": "Issue brief: Gun violence is a prominently mentioned problem by both Democrats and Republicans in the 2024 ANES survey, with strong Democrats explicitly naming \"gun violence\" as a top issue. Not very strong Republicans and those leaning Republican also acknowledge gun violence or general violence as an important problem. Democrats more specifically emphasize gun violence, while Republicans sometimes broaden this to \"violence\". \n\nCurrent context: Recent reporting from 2026 sources like The Trace and Gun Violence Archive shows ongoing monitoring of trends in gun violence in the U.S., with some reports indicating a decline in shooting deaths in early 2026. These data provide up-to-date background but do not speak to public opinion directly.\n\nAbout this evidence: The survey answers highlight that gun violence is a shared concern across party lines, though with some variation in emphasis and specificity. The retrieved answers do not detail reasons behind these views, potential solutions, or experiences of respondents. No prevalence or intensity estimates can be drawn from these responses.\n\nFacilitation suggestions (generated):\n1. Ask participants to share what first comes to mind when they hear the term \"gun violence\" and how it affects their community or sense of safety.\n2. Invite discussion on what factors participants believe contribute to gun violence and what common ground might exist for addressing it.\n3. Facilitate a conversation around different perspectives on potential policies or community actions to reduce gun violence, encouraging respectful listening and questions.\n\n[Sources: ANES 2024 survey responses; The Trace 2026; Gun Violence Archive 2026]",
+  "survey_sources": [
+    {
+      "response_id": "V242171_214522",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "gun violence",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Guns, Crime / policing / justice"
+    },
+    {
+      "response_id": "V242171_142547",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Gun Violence",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Guns, Crime / policing / justice"
+    },
+    {
+      "response_id": "V242169_140749",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "gun violence mass shootings",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Guns, Crime / policing / justice"
+    },
+    {
+      "response_id": "V242171_142641",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "violence",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Crime / policing / justice"
+    },
+    {
+      "response_id": "V242167_220202",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "violence",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Crime / policing / justice"
+    },
+    {
+      "response_id": "V242171_141026",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "violence",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Crime / policing / justice"
+    },
+    {
+      "response_id": "V242171_358037",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "violence",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Crime / policing / justice"
+    },
+    {
+      "response_id": "V242171_399387",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "violence",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Crime / policing / justice"
+    },
+    {
+      "response_id": "V242169_142607",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "gun violence",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Guns, Crime / policing / justice"
+    },
+    {
+      "response_id": "V242169_220666",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "gun violence",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Guns, Crime / policing / justice"
+    },
+    {
+      "response_id": "V242171_219244",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "gun violence",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Guns, Crime / policing / justice"
+    },
+    {
+      "response_id": "V242167_221263",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "gun violence",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Guns, Crime / policing / justice"
+    },
+    {
+      "response_id": "V242167_236343",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "gun violence",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Guns, Crime / policing / justice"
+    },
+    {
+      "response_id": "V242167_237567",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "gun violence",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Guns, Crime / policing / justice"
+    },
+    {
+      "response_id": "V242169_140436",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "gun violence",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Guns, Crime / policing / justice"
+    },
+    {
+      "response_id": "V242171_142036",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "gun violence",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Guns, Crime / policing / justice"
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "gun violence US 2026",
+      "result": "## Search Results\n\n[The Data on Gun Violence in America, Q1 2026](https://www.thetrace.org/2026/04/shooting-gun-violence-data-america-q1-2026/)\nApr 13, 2026 · In these dispatches, we seek to track trends in gun violence in real time (or as close as the data allows), and to keep tabs on reporting and research. Here’s what we’re seeing through the first three months of 2026. Fewer Americans Are Dying in Shootings This Year The United States continues to see massive, sustained declines in shooting ...\n\n[The Data on Gun Violence in America, Q2 2026 - thetrace.org](https://www.thetrace.org/2026/07/shooting-gun-violence-data-america-q2-2026/)\nJul 15, 2026 · In these dispatches, we seek to track trends in gun violence in real time (or as close as the data allows), and to keep tabs on reporting and research. Here’s what The Trace’s Gun Violence Data Hub is monitoring through the first six months of 2026.\n\n[Number of Deaths in 2026 - Gun Violence Archive](https://www.gunviolencearchive.org/reports/number-of-gun-deaths)\nGun Violence Archive (GVA) is a not for profit corporation formed in 2013 to provide free online public access to accurate information about gun-related violence in the United States. GVA will collect and check for accuracy, comprehensive information about gun-related violence in the U.S. and then post and disseminate it online."
+    },
+    {
+      "query": "gun violence US 2026",
+      "result": "## Search Results\n\n[The Data on Gun Violence in America, Q1 2026](https://www.thetrace.org/2026/04/shooting-gun-violence-data-america-q1-2026/)\nApr 13, 2026 · In these dispatches, we seek to track trends in gun violence in real time (or as close as the data allows), and to keep tabs on reporting and research. Here’s what we’re seeing through the first three months of 2026. Fewer Americans Are Dying in Shootings This Year The United States continues to see massive, sustained declines in shooting ...\n\n[The Data on Gun Violence in America, Q2 2026 - thetrace.org](https://www.thetrace.org/2026/07/shooting-gun-violence-data-america-q2-2026/)\nJul 15, 2026 · In these dispatches, we seek to track trends in gun violence in real time (or as close as the data allows), and to keep tabs on reporting and research. Here’s what The Trace’s Gun Violence Data Hub is monitoring through the first six months of 2026.\n\n[Number of Deaths in 2026 - Gun Violence Archive](https://www.gunviolencearchive.org/reports/number-of-gun-deaths)\nGun Violence Archive (GVA) is a not for profit corporation formed in 2013 to provide free online public access to accurate information about gun-related violence in the United States. GVA will collect and check for accuracy, comprehensive information about gun-related violence in the U.S. and then post and disseminate it online."
+    }
+  ],
+  "error": ""
+}

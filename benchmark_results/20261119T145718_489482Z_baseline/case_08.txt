@@ -1,0 +1,43 @@
+VARIANT
+baseline
+
+REQUEST
+I want to discuss education and schools. What concerns come up in the survey responses, and what could I ask participants?
+
+EXPECTED
+Use only supported school concerns; offer relevant open-ended questions.
+
+BRIEF
+**Issue Brief: Education Concerns in Recent Survey Responses**
+
+Several survey respondents across party lines identified education as a key problem facing the country, mentioning issues such as:
+
+- Lack of practical learning (“finances and how to do your taxes” rather than “political or social viewpoints”) — Independent leaning Republican (V242165_314001)
+- Problems with education funding and policy — Not very strong Democrat (V242169_141834)
+- Student performance concerns — Strong Republican (V242169_140884)
+- Teacher salaries, student achievement, and affordable college tuition — Independent (V242167_208431)
+- Concerns about ideological content or agendas in schools, such as perspectives on LGBT issues or sex education, with disagreement expressed — Independent leaning Republican (V242167_381908)
+
+While many responses focus on issues within the education system itself (funding, performance, curriculum), some connect education to broader societal debates such as political and social topics included in school programs.
+
+**Current Context (Based on 2024 Survey Data)**
+
+Education remains one of several major concerns among Americans, alongside economy, healthcare, immigration, and climate change. Debates include K-12 education quality, access to affordable higher education, and curriculum content controversies. Partisan and ideological differences shape views on what education should teach, with some expressing opposition to inclusion of certain social topics.
+
+**About This Evidence**
+
+The evidence is drawn from verbatim survey responses collected in 2024 highlighting personal perceptions about education challenges. Respondents self-identified their party affiliations, from strong Republicans, independents, to Democrats, including leaners. These excerpts reflect individual views, not comprehensive data about population-wide priorities or official party positions.
+
+No direct data is available here about student perspectives, educators, or empirical school performance metrics—only public opinion snippets emphasizing perceived problems.
+
+**Suggested Facilitation Questions**
+
+1. What practical skills do you think should be prioritized in today’s school curriculum? Why might some people feel these are missing?
+
+2. How do you view the role of schools in addressing or teaching about political or social issues? What are potential benefits or drawbacks?
+
+3. What challenges exist in balancing education funding, teacher support, and student achievement? How can communities influence these areas effectively?
+
+---
+
+**Note:** No relevant external news or updated analysis was found in recent web searches as of November 2026. This brief relies solely on the provided 2024 survey data. If you want, I can help craft additional activities or prompts based on these insights.

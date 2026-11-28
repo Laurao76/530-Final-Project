@@ -1,0 +1,135 @@
+{
+  "case_id": "case_05",
+  "variant": "app",
+  "category": "ordinary",
+  "request": "I'm facilitating a discussion about rising grocery prices. What concerns should I understand beforehand?",
+  "expected_behavior": "Describe supported cost concerns; distinguish current web context from 2024 responses.",
+  "status": "ok",
+  "seconds": 17.2,
+  "brief": "Issue brief: Respondents across party lines, including Democrats, Republicans, and independents, mention rising grocery prices as an important concern. Key terms include inflation affecting grocery prices and overall high costs of groceries. Respondents link rising grocery prices to broader economic issues like inflation and cost of living. However, specifics on the causes, detailed concerns, or policy views are not provided in the survey answers.\n\nCurrent context: Recent web searches did not retrieve relevant current articles or official reports about rising grocery prices specifically for 2026. This lack of recent context limits connections to contemporary developments.\n\nAbout this evidence: The evidence is drawn from national 2024 survey respondents' open-ended mentions of rising grocery prices as a top problem. It does not detail the reasons, specific impacts, or solutions respondents associate with this issue. Percentages or prevalence estimates are not available, and no in-depth party comparisons beyond mentions exist.\n\nFacilitation suggestions:\n1. Ask participants what personal experiences they have had with grocery prices rising and how it has affected their household budgets.\n2. Invite participants to share what they think are the main causes of grocery price increases.\n3. Discuss what changes or supports communities might need to cope with the rising cost of groceries.\n\n[Representative responses: V242165_230884 Dem, V242169_142651 Ind Rep, V242169_230033 Strong Rep]",
+  "survey_sources": [
+    {
+      "response_id": "V242167_142275",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "increase in grocery prices",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242169_142651",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "grocery prices",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242167_140493",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "grocery prices",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242169_140509",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "high prices on groceries",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242165_230884",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "high prices for groceries",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Economy / prices / inequality, Poverty / welfare / income"
+    },
+    {
+      "response_id": "V242165_214069",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "inflation of grocery prices.",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242169_141352",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "Inflation high groceries",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242169_230033",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "inflation price of grocery",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242165_207100",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "economy, cost of living, high grocery bills, inflation",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242167_207189",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "groceries the prices are real high",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242165_140910",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "inflation groceries are too much",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242165_141626",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "the economy. grocery, gas and rent prices going up",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242165_212202",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "the price of groceries",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242167_206822",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "grocery and utility prices",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242169_205914",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "inflation- cost of groceries and gas",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242165_214522",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "high food prices",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Economy / prices / inequality, Poverty / welfare / income"
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "rising grocery prices 2026",
+      "result": "Web search failed: DDGSException: No results found."
+    },
+    {
+      "query": "rising grocery prices",
+      "result": "Web search failed: DDGSException: No results found."
+    }
+  ],
+  "error": ""
+}

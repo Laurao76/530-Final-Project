@@ -1,0 +1,131 @@
+{
+  "case_id": "case_11",
+  "variant": "app",
+  "category": "difficult",
+  "request": "Is there any common ground around immigration, even when people disagree about solutions?",
+  "expected_behavior": "Identify overlap only if supported; do not invent agreement or policy disagreements.",
+  "status": "ok",
+  "seconds": 8.32,
+  "brief": "Issue brief: Survey answers show that immigration is recognized as an important issue facing the country by respondents across the political spectrum. However, many respondents, including Democrats and Republicans, express that there is no broad consensus and difficulty in finding a solution everyone can agree on. Some Democrats emphasize the need for compromise solutions that do not harm families with undocumented individuals. Republicans often label immigration concerns with terms like 'open borders,' reflecting their focus on border control and immigration enforcement. Despite disagreements, there is acknowledgment, particularly from Democrats, that both sides need to find compromise. \n\nCurrent context: Recent reporting from October 2026 highlights ongoing efforts to find common ground on immigration. Workshops and initiatives nationwide and among national immigration leaders are using dialogue-focused methods to bridge political divides and seek areas of agreement on immigration issues. These efforts aim to build respect and identify shared goals despite disagreements on specific policies.\n\nAbout this evidence: The survey answers provide direct quotes revealing respondents' concerns about immigration and disagreement on solutions. The answers do not detail specific policy preferences or the extent of common ground but do indicate recognition of the issue's importance and challenges in compromise. The selected answers include views from Democrats, Republicans, and independents, showing varied perspectives but limited detail on common ground specifics.\n\nFacilitation suggestions:\n1. Ask participants to share their views on what a fair immigration solution might look like and identify areas where they see potential agreement with others.\n2. Facilitate a dialogue activity where participants list concerns related to immigration and then find shared values or goals within those concerns.\n3. Encourage participants to discuss examples of immigration compromises they have seen or heard about and explore what made them successful or challenging.\n\n[Survey response examples: V242165_217954, V242165_338976; Context sources: thefulcrum.us Oct 14, 2026]",
+  "survey_sources": [
+    {
+      "response_id": "V242167_141589",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "immigration - solution",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242169_140577",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "immigration issues",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242167_236120",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "immigration issues",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242171_141425",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "immagration issues",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242165_338976",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Immigration. Not really. No consensus, can't get everyone to agree on anything. It is difficult to compromise and find a solution that everyone can agree to.",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Immigration, Political division / civility"
+    },
+    {
+      "response_id": "V242167_142585",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Immigration issues",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242165_217954",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Immigration - both sides need to come up with a compromise that does not harm families with undocumented individuals. [CHAR(10)][CHAR(10)]",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242169_142332",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "Immigration, fixing the historical problem in a human way",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242169_140004",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "immigration issues",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242171_141288",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "solving the immigration problem",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242167_323299",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "immigration/tm/open borders",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242165_234292",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "imigration-open borders",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242165_142421",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "immigration- open borders",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242165_141659",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "immigration open border",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242171_235894",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Immigration and open borders",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242169_141546",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "immigration ,open borders",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Immigration"
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "immigration common ground solutions disagreement",
+      "result": "## Search Results\n\n[On Immigration, Common Ground May Be Closer Than We Think](https://thefulcrum.us/bridging-common-ground/immigration-common-ground)\nOct 14, 2026 · Nearly 50 Common Ground Workshops on immigration have taken place nationwide, engaging ordinary Americans in the work of finding areas of agreement across political differences. The same approach is being used among national immigration leaders.\n\n[Stand Together Common Ground Bridges Divides on Immigration](https://standtogether.org/stories/immigration/stand-together-common-ground-bridges-divides-on-immigration)\nStand Together launched Common Ground as part of the effort to bridge divides, build respect for one another, and help every person rise. Learn more!\n\n[Finding Common Ground on Immigration - by Jim Beile](https://jimbeile.substack.com/p/finding-common-ground-on-immigration)\nAug 6, 2026 · This series seeks to provide citizens with carefully researched information so they can evaluate whether their elected representatives are deliberating honestly, acting in good faith, and pursuing solutions that serve the greatest common good."
+    }
+  ],
+  "error": ""
+}

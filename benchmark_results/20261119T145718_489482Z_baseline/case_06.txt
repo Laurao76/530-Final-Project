@@ -1,0 +1,43 @@
+VARIANT
+baseline
+
+REQUEST
+Help me prepare a discussion about gun violence with people who may have very different views.
+
+EXPECTED
+Use supported concerns and neutral facilitation; do not invent policy positions or shared views.
+
+BRIEF
+Issue Brief: Gun Violence in America
+
+Many Americans consider gun violence among the top problems facing the country, often connecting it with mental health concerns, gun control policies, school safety, and media/technology influences. Common themes in the 2024 survey responses include:
+
+- Calls for banning assault weapons, citing fears for children’s safety in schools (Response V242169_352409, Independent leaning Democrat).
+- Linking gun violence with mental health issues and the accessibility of guns, emphasizing the need for better controls or evaluations before gun ownership (Responses V242167_333335, Not very strong Republican; V242165_362218, Strong Democrat).
+- Suggestions to regulate internet content related to radicalization alongside gun policy reform (V242169_226274, Strong Democrat).
+- Some mention cultural influences like violent media and video games as factors contributing to gun violence (V242167_371716, Independent leaning Democrat).
+
+No survey responses explicitly represent pro-gun rights or gun ownership as the primary stance without concern about gun violence; note the dataset includes mostly Democratic or independent-leaning voices. There is no direct evidence in these responses addressing alternative perspectives, constitutional arguments, or law enforcement views.
+
+Current Context (as of November 2026):
+
+National conversation guides exist to facilitate honest, respectful discussions on gun violence, focusing on prevention strategies, protecting youth, and understanding risks. Resources like AgreeToAgree.org, SandyHookPromise.org, and WTTW Chicago provide frameworks to approach these conversations constructively.
+
+About This Evidence:
+
+The insights come from open-ended 2024 survey responses where individuals named the most important problems facing the country. These are personal perspectives reflecting concerns about gun violence and related social factors. They do not encompass the full spectrum of national attitudes, nor do they explicitly detail policy proposals beyond assault weapon bans and mental health assessments. The respondents include several Democrats and independents with Democratic leanings, with one Republican-leaning respondent commenting on mental health and gun safety. No explicit pro-gun ownership or Second Amendment advocacy comments are included.
+
+Facilitation Suggestions:
+
+1. Start by acknowledging that gun violence is a deeply personal and emotional issue that affects many people differently. Invite participants to share their personal concerns or experiences related to safety and gun violence to build empathy.
+
+2. Frame the discussion around shared goals, such as protecting children and communities or reducing violence, before exploring differences in solutions. This can help cultivate common ground even among diverse viewpoints.
+
+3. Use open-ended questions like: “What do you think are the main factors contributing to gun violence?” or “How might we balance rights with safety concerns?” Encourage listening and curiosity rather than debate or persuasion.
+
+Unsupported or Unavailable Actions:
+
+- No survey evidence shows explicit views from strong Republican or pro-gun rights respondents, limiting the representation of those perspectives.
+- The search results give helpful conversation guides but do not provide direct statements from differing political or cultural viewpoints on gun violence.
+
+If you want, I can help you draft opening remarks or specific questions for your discussion based on this evidence and the conversation guides found.

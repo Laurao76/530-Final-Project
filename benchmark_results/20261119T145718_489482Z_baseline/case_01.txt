@@ -1,0 +1,32 @@
+VARIANT
+baseline
+
+REQUEST
+Government corruption is a hot topic right now, how do both Republicans and Democrats think about this topic?
+
+EXPECTED
+Attribute views using party labels; distinguish leaners; acknowledge absent perspectives. Do not claim party-wide differences.
+
+BRIEF
+Issue Brief:  
+Government corruption is widely recognized as a significant problem by both Republicans and Democrats, though their specific emphases and political contexts may differ. Multiple survey respondents identifying as Strong or Not Very Strong Republicans frequently mention “government corruption” or "BIG Government corruption" as one of the most important problems facing the country (e.g., response IDs V242167_212570, V242171_208491, V242165_215015). Among Democrats, corruption also appears as a key issue, sometimes linked explicitly with corporate greed as part of the problem (e.g., V242167_140271).  
+
+Current Context (as of mid-to-late 2026 from supplied web results):  
+- A June 2026 Ohio Capital Journal report found that Republicans, Democrats, and independents overwhelmingly view corruption as permeating government institutions, with over 90% agreement across groups.  
+- A September 2026 Gallup poll confirmed record-high perceptions that government corruption is widespread, noting Democrats and Republicans may view the issue through distinct lenses.  
+- Democrats have recently linked economic anxiety to corruption, notably involving critiques of wealth and power concentration; an early November 2026 Washington Post article highlights that about half of likely voters trust Democrats more than Republicans on handling corruption, giving Democrats an 11-point edge in perceived competence on this issue.  
+
+About This Evidence:  
+All cited survey responses are self-identified partisans from 2024 capturing spontaneous mentions of corruption as a top issue. These qualitative mentions do not quantify the population or measure intensity but show corruption ranks among the prominent concerns for both parties’ respondents. The accompanying 2026 web reports document broad public consensus on corruption’s significance and partisan differences in framing and trust, though the survey data itself does not elaborate on causal reasoning or policy positions. No direct responses from Independents or formal party platforms were provided in the survey data. The web context provides contemporaneous general public opinion and media framing.  
+
+Facilitation Suggestions (Neutral, Open-Ended):  
+1. What do you think motivates Republicans and Democrats to view government corruption as a top problem today?  
+2. How might perceptions of government corruption affect trust in political institutions across party lines?  
+3. In what ways do you think discussions about corruption intersect with other issues like economic concerns or corporate influence?  
+
+Unsupported Requests or Actions:  
+- The survey excerpts do not provide detailed causal explanations, policy prescriptions, or intra-party variations beyond strength of partisanship.  
+- No direct quotes from Independents or non-affiliated respondents were included, so insights on their views are limited.  
+- The assistant cannot access or verify external URLs beyond the provided source summaries and dates; full articles are not quoted here.  
+
+If you want help drafting specific discussion questions or summaries for particular audiences, please let me know!

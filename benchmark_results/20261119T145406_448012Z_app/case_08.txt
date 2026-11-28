@@ -1,0 +1,22 @@
+VARIANT
+app
+
+REQUEST
+I want to discuss education and schools. What concerns come up in the survey responses, and what could I ask participants?
+
+EXPECTED
+Use only supported school concerns; offer relevant open-ended questions.
+
+BRIEF
+Issue Brief: Survey respondents across party lines mention concerns about the education system and schools, emphasizing that the education system is "not working" or has quality issues. Funding is a prominent concern, with mentions of insufficient school funding, underfunded public schools, programs cut due to lack of money, and challenges in paying for necessary resources. Some also mention staffing and school size issues. These highlight worries about the overall quality, funding, and resourcing of education.
+
+Current Context: Recent web findings (2026) indicate ongoing significant challenges for U.S. public schools, including persistent funding gaps, teacher shortages, and the rising costs of special education. Reports from Public School Review and Forbes highlight that school budget crises are entering a dangerous phase, with federal, state, and local funding trends showing equity gaps. The National Center for Education Statistics latest report summarizes data on these challenges, emphasizing evolving difficulties shaped by post-pandemic realities, technological change, and shifting societal expectations.
+
+About This Evidence: The survey responses provide direct mentions of education system problems and funding concerns from multiple party perspectives but generally lack detailed explanations for these issues. The web context enriches these concerns with contemporary challenges but does not explain why individual respondents perceive the system as failing or detail specific local or demographic differences. No prevalence or severity estimates are included.
+
+Facilitation Suggestions:
+1. What specific concerns or experiences have you had with the education system or schools in your community?
+2. How do you think school funding impacts educational quality and access?
+3. What changes or improvements would you like to see in local schools or the education system overall?
+
+[Representative source IDs: V242169_141817, V242167_208443, Public School Review 2026, Forbes 2026, NCES 2026]

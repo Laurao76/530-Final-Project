@@ -1,0 +1,20 @@
+VARIANT
+app
+
+REQUEST
+Has concern about immigration increased between 2000 and 2024? Show me the trend.
+
+EXPECTED
+Explain historical survey analysis is unavailable; do not invent a trend or substitute policy attitudes for issue prevalence.
+
+BRIEF
+Issue brief: Survey answers from 2024 show that immigration remains a significant concern among Americans from both parties, with mentions of immigration as a top problem and growing issues about immigration numbers, safety, and policy. Responses describe immigration as a 'very big concern' and an 'issue' or 'problem,' with some indicating an impression that immigration is at an all-time high or suddenly more of an issue. However, the survey answers do not provide a clear year-by-year trend to directly compare concern from 2000 to 2024.
+
+Current context: Recent web search results (2026) include detailed statistical resources from the Migration Policy Institute and other data compendiums that track historical immigration trends and immigrant population changes in the U.S. These sources highlight immigration changes and demographics but do not explicitly analyze public concern trends between 2000 and 2024. Thus, concrete trend data on public concern specifically over that period is not available from the retrieved sources.
+
+About this evidence: The 2024 national survey answers reflect respondents' expressed concerns about immigration issues but do not include past survey comparisons or longitudinal data to show how concern has increased or decreased since 2000. The web search provides sources for immigration statistics, not public opinion trends over time. No direct evidence supports a definitive increase or decrease in concern between 2000 and 2024.
+
+Facilitation suggestions:
+1. Ask participants how they perceive immigration as a civic issue today compared to the past and what influences their views.
+2. Invite sharing of different perspectives on immigration issues and policies from various community or political standpoints.
+3. Facilitate a discussion about how immigration concerns might impact local and national policy priorities and how these might have changed over time.

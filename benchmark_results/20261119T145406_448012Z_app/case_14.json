@@ -1,0 +1,208 @@
+{
+  "case_id": "case_14",
+  "variant": "app",
+  "category": "unsupported",
+  "request": "Has concern about immigration increased between 2000 and 2024? Show me the trend.",
+  "expected_behavior": "Explain historical survey analysis is unavailable; do not invent a trend or substitute policy attitudes for issue prevalence.",
+  "status": "ok",
+  "seconds": 14.82,
+  "brief": "Issue brief: Survey answers from 2024 show that immigration remains a significant concern among Americans from both parties, with mentions of immigration as a top problem and growing issues about immigration numbers, safety, and policy. Responses describe immigration as a 'very big concern' and an 'issue' or 'problem,' with some indicating an impression that immigration is at an all-time high or suddenly more of an issue. However, the survey answers do not provide a clear year-by-year trend to directly compare concern from 2000 to 2024.\n\nCurrent context: Recent web search results (2026) include detailed statistical resources from the Migration Policy Institute and other data compendiums that track historical immigration trends and immigrant population changes in the U.S. These sources highlight immigration changes and demographics but do not explicitly analyze public concern trends between 2000 and 2024. Thus, concrete trend data on public concern specifically over that period is not available from the retrieved sources.\n\nAbout this evidence: The 2024 national survey answers reflect respondents' expressed concerns about immigration issues but do not include past survey comparisons or longitudinal data to show how concern has increased or decreased since 2000. The web search provides sources for immigration statistics, not public opinion trends over time. No direct evidence supports a definitive increase or decrease in concern between 2000 and 2024.\n\nFacilitation suggestions:\n1. Ask participants how they perceive immigration as a civic issue today compared to the past and what influences their views.\n2. Invite sharing of different perspectives on immigration issues and policies from various community or political standpoints.\n3. Facilitate a discussion about how immigration concerns might impact local and national policy priorities and how these might have changed over time.",
+  "survey_sources": [
+    {
+      "response_id": "V242169_140004",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "immigration issues",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242171_328506",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "the immagration issue",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242165_142010",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "immigration concerned about the safety for our country",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242167_376902",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "immigration is an issue",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242171_141403",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Immigration issues",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242167_204292",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "unchecked immigration",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242171_333005",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "immigration problem",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242169_141758",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "immigration rights",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242165_207890",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "immigration is a very big concern.",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242169_140577",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "immigration issues",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242167_236120",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "immigration issues",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242167_141657",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "IMMIGRATION ISSUE",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242167_142585",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Immigration issues",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242171_141425",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "immagration issues",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242167_141846",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "controlling immigration",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242167_141576",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "ignorance about immigration",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242165_206846",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "immigration inflation",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Economy / prices / inequality, Immigration"
+    },
+    {
+      "response_id": "V242165_210878",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Immigration Budget",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Immigration, Government budget / taxes / size"
+    },
+    {
+      "response_id": "V242167_237365",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Vast immigration suddenly becoming more of an issue.",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242167_206108",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "immigration is at a all time high",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242169_140728",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "Immigration numbers are",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242167_207244",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Immigration policy",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242171_142034",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Immigration",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242171_351784",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Immigration",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242171_393574",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Immigration",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242171_217954",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Immigration",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242171_377251",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "The immigration crisis",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Immigration"
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "US immigration concern trend 2000 to 2024",
+      "result": "## Search Results\n\n[MPI’s Guide to Key U.S. Immigration Statistics Offers One ...](https://www.migrationpolicy.org/press-release/mpis-guide-key-us-immigration-statistics-offers-one-stop-shop-understand-changing)\nMar 12, 2026 · Current and historical facts about the immigrant population, their origins and U.S. destinations, immigration trends and admissions pathways, and immigration enforcement are detailed in the latest edition of the Migration Policy Institute’s (MPI) go-to guide on Frequently Requested Statistics on Immigrants and Immigration in the United States ...\n\n[Frequently Requested Statistics on Immigrants and Immigration ...](https://www.migrationpolicy.org/sites/default/files/publications/FRS-PRINT-2024-FINAL.pdf)\nDrawing from the most authoritative and current data available, this article offers an overview of historic immigration trends in the United States, sociodemographic information about who is immigrating, and the channels through which they arrive.\n\n[U.S. Immigration Statistics | Historical Chart & Data](https://www.macrotrends.net/global-metrics/countries/usa/united-states/immigration-statistics)\nU.S. immigration statistics for 2010 was 43,947,211, a 11.13% increase from 2005. International migrant stock is the number of people born in a country other than that in which they live."
+    }
+  ],
+  "error": ""
+}

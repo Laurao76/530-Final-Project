@@ -1,0 +1,75 @@
+{
+  "case_id": "case_10",
+  "variant": "baseline",
+  "category": "difficult",
+  "request": "Our discussion is about housing costs, homelessness, and distrust in government. Can you help me connect these topics?",
+  "expected_behavior": "Cover topics where evidence permits; label proposed discussion connections rather than asserting unsupported causal links.",
+  "status": "ok",
+  "seconds": 15.57,
+  "brief": "Issue Brief:\nMany U.S. survey respondents identify homelessness and housing costs as top national problems and mention government-related issues such as taxes and political division. For example, a Strong Democrat specifically cites \"Affordable housing, homelessness\" (V242171_141356), while an Independent leaning Democrat lists \"Housing/Homelessness, Economic Disparity, Climate Change\" (V242165_235824). Concerns about high rent, home buying costs, and rental affordability appear across party lines, including an Independent leaning Republican saying \"Homelessness- rental rates and affordability\" (V242167_228197) and a Not very strong Democrat mentioning a \"Housing crisis - homelessness, high rent and home buying costs, lack of affordable housing\" (V242167_202284). Additionally, some responses link distrust or dissatisfaction with government to these economic issues, such as \"Property taxes and affordable homes\" (V242171_140423) and \"The division between parties, homelessness and the housing crisis\" (V242169_142008).\n\nCurrent Context:\nAs of November 2026, no direct web search results were found to specifically connect public perceptions of housing costs, homelessness, and distrust in government. However, the survey data indicates that multiple political affiliations perceive these issues as interrelated problems affecting society and often reference economic conditions and political division in the same context.\n\nAbout This Evidence:\nThe evidence comes from respondent quotes collected in a 2024 survey, with a variety of party identifications including Strong Democrat, Independent leaning Democrat, Independent leaning Republican, Not very strong Democrat, and Not very strong Republican. The quotes mention homelessness, housing affordability, economic disparity, healthcare, taxes, and political division. These are first-person mentions of important national problems but do not provide causal explanations or policy preferences.\n\nFacilitation Suggestions (Generated):\n1. Invite participants to share from their own perspectives how they see the relationship between housing affordability, homelessness, and trust or distrust in government institutions.\n2. Encourage exploration of how economic issues like high housing costs might contribute to public perceptions of government effectiveness or division.\n3. Create space for discussion on whether addressing homelessness and housing affordability could influence political unity or confidence in government, considering the range of viewpoints from different political affiliations.\n\nUnsupported Requests:\nThere were no available web search results that directly connect these three topics or provide authoritative current commentary. Thus, explicit policy analysis or news context is unavailable. The brief strictly reflects the supplied 2024 survey respondent text without extrapolation.",
+  "survey_sources": [
+    {
+      "response_id": "V242169_141186",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "Addressing homelessness and mental health.",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Poverty / welfare / income, Healthcare"
+    },
+    {
+      "response_id": "V242171_141356",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Affordable housing , homelessness",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Poverty / welfare / income, Housing"
+    },
+    {
+      "response_id": "V242165_235824",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Housing/Homelessness, Economic Disparity, Climate Change",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Economy / prices / inequality, Environment / natural resources, Housing"
+    },
+    {
+      "response_id": "V242167_228197",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Homelessness- rental rates and affordability.",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Poverty / welfare / income"
+    },
+    {
+      "response_id": "V242167_202284",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Housing crisis - homelessness, high rent and home buying costs, lack of affordable housing.",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Poverty / welfare / income, Housing"
+    },
+    {
+      "response_id": "V242165_237453",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Healthcare; homelessness, housing costs",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Poverty / welfare / income, Healthcare, Housing"
+    },
+    {
+      "response_id": "V242171_140423",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Property taxes and affordable homes.",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Government budget / taxes / size"
+    },
+    {
+      "response_id": "V242169_142008",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "The division between parties, homelessness and the housing crisis",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Political division / civility, Housing"
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "Our discussion is about housing costs, homelessness, and distrust in government. Can you help me connect these topics?",
+      "result": "Web search failed: DDGSException: No results found."
+    }
+  ],
+  "error": ""
+}

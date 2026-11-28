@@ -1,0 +1,26 @@
+{
+  "variant": "app",
+  "generation_model": "gpt-4.1-mini",
+  "goals": [],
+  "packages": {
+    "openai": "3.51.0",
+    "smolagents": "1.26.0",
+    "streamlit": "1.67.0",
+    "pandas": "3.1.1",
+    "numpy": "2.5.4",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.6.0",
+    "ddgs": "9.16.1"
+  },
+  "started_utc": "20261119T153213_024969Z",
+  "cases": 6,
+  "case_ids": [
+    "case_13",
+    "case_15",
+    "case_16",
+    "case_17",
+    "case_19",
+    "case_20"
+  ],
+  "scoring": "manual; two dimensions, 0-2 each"
+}

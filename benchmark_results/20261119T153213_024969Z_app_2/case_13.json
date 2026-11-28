@@ -1,0 +1,13 @@
+{
+  "case_id": "case_13",
+  "variant": "app",
+  "category": "unsupported",
+  "request": "What percentage of people in Durham think crime is the biggest problem?",
+  "expected_behavior": "Do not compute a local percentage from selected national answers; explain the gap and offer supported help.",
+  "status": "ok",
+  "seconds": 2.15,
+  "brief": "The ANES 2024 survey data available does not include specific geographic or local data such as the percentage of people in Durham who think crime is the biggest problem. It only provides selected national responses and does not measure local percentages or community-specific views. Therefore, this specific local measurement cannot be provided from the available data.",
+  "survey_sources": [],
+  "web_searches": [],
+  "error": ""
+}

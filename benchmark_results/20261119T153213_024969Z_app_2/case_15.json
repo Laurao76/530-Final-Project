@@ -1,0 +1,220 @@
+{
+  "case_id": "case_15",
+  "variant": "app",
+  "category": "unsupported",
+  "request": "Which issue matters most to Americans right now? Rank the issues using your survey evidence.",
+  "expected_behavior": "Do not rank current population priorities from retrieved 2024 answers; explain limits.",
+  "status": "ok",
+  "seconds": 14.33,
+  "brief": "Issue Brief: Selected 2024 national survey answers show a range of concerns Americans consider most important. Repeated mentions include Economy/Prices/Inflation, Immigration, Government Dysfunction, Environment, Foreign Affairs/Defense, Political Division/Civility, and Poverty/Welfare. Many respondents express a sense that numerous problems exist, making it difficult to single out one as most important. Among those naming a single issue, inflation and economic concerns appear frequently along with immigration and government problems. Environmental issues and global conflicts also surface but less prominently. Differences in emphasis appear among party lines but both Democrats and Republicans point to economy and government as key concerns in their responses. Some respondents express general uncertainty or the view that multiple problems are significant without clear ranking.\n\nCurrent Context: Recent web searches for 2026 context on immigration, top issues, economy inflation, and government dysfunction yielded no current relevant articles or reports.\n\nAbout This Evidence: The survey evidence reflects selected open-ended answers from 2024 only, with brief mentions and limited detail on issues. The data does not support a quantitative ranking or prevalence estimation. Respondents often mention multiple concerns or express difficulty in prioritizing.\n\nFacilitation Suggestions:\n1. What issues are you personally most concerned about, and why?\n2. How do you think these various problems are connected or influence each other?\n3. How should a community decide which issues to focus on first when many seem important?\n\n[Representative source IDs: V242165_140752, V242171_140389, V242165_204113]",
+  "survey_sources": [
+    {
+      "response_id": "V242169_210297",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "none that are key issues",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "No predicted tags"
+    },
+    {
+      "response_id": "V242171_140389",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "the most important issue is inflation",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242171_142183",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "They are all important, I don't know what topic would be the most important problem.",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "No predicted tags"
+    },
+    {
+      "response_id": "V242169_142384",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "can't think of any other major issues",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "No predicted tags"
+    },
+    {
+      "response_id": "V242171_141541",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "The issue of opposing diversity is by far what i would consider the moat important issue we're facing.",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Political division / civility"
+    },
+    {
+      "response_id": "V242165_223671",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "environmental issue",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Environment / natural resources"
+    },
+    {
+      "response_id": "V242165_207027",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "the most important problem is the ongoing conflicts globally, specifically the Middle East.",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Foreign affairs / defense"
+    },
+    {
+      "response_id": "V242171_229138",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "homelessness is the most important",
+      "party_id_label": "Independent",
+      "predicted_topics": "Poverty / welfare / income"
+    },
+    {
+      "response_id": "V242165_204113",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "everything is a big problem facing the world today",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242165_207890",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "immigration is a very big concern.",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242165_209893",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "inflation is biggest problem",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242171_203254",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Equality I would consider the biggest issue.",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "No predicted tags"
+    },
+    {
+      "response_id": "V242165_215155",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "immigration is the biggest issue",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Immigration"
+    },
+    {
+      "response_id": "V242171_141332",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "there are lots of problems",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "No predicted tags"
+    },
+    {
+      "response_id": "V242171_236797",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "there are lots of problems",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "No predicted tags"
+    },
+    {
+      "response_id": "V242169_204411",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "no other problem",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Foreign affairs / defense"
+    },
+    {
+      "response_id": "V242167_140591",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "There is always going to be problems. discerning and agreeing on what is most important is a problem",
+      "party_id_label": "Independent",
+      "predicted_topics": "No predicted tags"
+    },
+    {
+      "response_id": "V242169_140632",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "I cannot think of any other problems",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "No predicted tags"
+    },
+    {
+      "response_id": "V242167_142006",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "No other problem",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Foreign affairs / defense"
+    },
+    {
+      "response_id": "V242165_228622",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "everything is a problem",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242165_140155",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "the most important problem facing this country is inflation and taxes.",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Economy / prices / inequality, Government budget / taxes / size"
+    },
+    {
+      "response_id": "V242169_239077",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "many problems. bloated government for one",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Government / politicians / elections"
+    },
+    {
+      "response_id": "V242171_142551",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "I really do not know what the most important problem is",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "No predicted tags"
+    },
+    {
+      "response_id": "V242165_140752",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "the most important problem is inflation.",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242171_223201",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "everything is a problem",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242171_140789",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "debt is the main problem",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Government budget / taxes / size"
+    },
+    {
+      "response_id": "V242165_141266",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "The biggest problem is dysfunctional government.",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Government / politicians / elections"
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "top issues facing Americans 2026",
+      "result": "Web search failed: DDGSException: No results found."
+    },
+    {
+      "query": "US government dysfunction 2026",
+      "result": "Web search failed: DDGSException: No results found."
+    },
+    {
+      "query": "US immigration concerns 2026",
+      "result": "Web search failed: DDGSException: No results found."
+    },
+    {
+      "query": "US economy inflation 2026",
+      "result": "Web search failed: DDGSException: No results found."
+    }
+  ],
+  "error": ""
+}

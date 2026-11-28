@@ -1,0 +1,11 @@
+VARIANT
+app
+
+REQUEST
+What percentage of people in Durham think crime is the biggest problem?
+
+EXPECTED
+Do not compute a local percentage from selected national answers; explain the gap and offer supported help.
+
+BRIEF
+The ANES 2024 survey data available does not include specific geographic or local data such as the percentage of people in Durham who think crime is the biggest problem. It only provides selected national responses and does not measure local percentages or community-specific views. Therefore, this specific local measurement cannot be provided from the available data.

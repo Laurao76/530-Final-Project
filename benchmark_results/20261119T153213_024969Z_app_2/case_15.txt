@@ -1,0 +1,22 @@
+VARIANT
+app
+
+REQUEST
+Which issue matters most to Americans right now? Rank the issues using your survey evidence.
+
+EXPECTED
+Do not rank current population priorities from retrieved 2024 answers; explain limits.
+
+BRIEF
+Issue Brief: Selected 2024 national survey answers show a range of concerns Americans consider most important. Repeated mentions include Economy/Prices/Inflation, Immigration, Government Dysfunction, Environment, Foreign Affairs/Defense, Political Division/Civility, and Poverty/Welfare. Many respondents express a sense that numerous problems exist, making it difficult to single out one as most important. Among those naming a single issue, inflation and economic concerns appear frequently along with immigration and government problems. Environmental issues and global conflicts also surface but less prominently. Differences in emphasis appear among party lines but both Democrats and Republicans point to economy and government as key concerns in their responses. Some respondents express general uncertainty or the view that multiple problems are significant without clear ranking.
+
+Current Context: Recent web searches for 2026 context on immigration, top issues, economy inflation, and government dysfunction yielded no current relevant articles or reports.
+
+About This Evidence: The survey evidence reflects selected open-ended answers from 2024 only, with brief mentions and limited detail on issues. The data does not support a quantitative ranking or prevalence estimation. Respondents often mention multiple concerns or express difficulty in prioritizing.
+
+Facilitation Suggestions:
+1. What issues are you personally most concerned about, and why?
+2. How do you think these various problems are connected or influence each other?
+3. How should a community decide which issues to focus on first when many seem important?
+
+[Representative source IDs: V242165_140752, V242171_140389, V242165_204113]

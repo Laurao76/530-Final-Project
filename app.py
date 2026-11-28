@@ -627,24 +627,16 @@ def main():
             key="discussion_input",
         )
         st.caption("Name an issue and tell us what you hope to understand.")
-        st.write("What would help you prepare? (optional)")
-        left, right = st.columns(2)
-        concerns = left.checkbox("◎ Understand concerns")
-        perspectives = right.checkbox("⇄ Explore different perspectives")
-        st.caption("Historical survey trends are planned for a future version.")
         submitted = st.form_submit_button("Explore issue →")
 
     if submitted:
         if not request.strip():
             st.warning("Enter an issue or discussion request to get started.")
         else:
-            goals = [label for label, chosen in [
-                ("Understand concerns", concerns),
-                ("Explore different perspectives", perspectives)] if chosen]
             try:
                 with st.spinner("Reading survey voices and searching current coverage…"):
                     brief, sources, web_searches = prepare_brief(
-                        request.strip(), goals, return_details=True
+                        request.strip(), [], return_details=True
                     )
                 # Keep a successful brief visible through later interface interactions.
                 st.session_state["conversation"] = (
@@ -661,8 +653,6 @@ def main():
         if not sources:
             st.warning("No survey answers were retrieved. Survey claims in this brief could not be checked against retrieved evidence.")
         render_brief(brief, sources)
-        with st.expander("Search details"):
-            st.json(web_searches)
                 # Display links directly from search results, without LLM rewriting.
         web_results = list(dict.fromkeys(
             search["result"] for search in web_searches

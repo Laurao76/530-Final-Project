@@ -1,0 +1,22 @@
+VARIANT
+app
+
+REQUEST
+Has concern about immigration increased between 2000 and 2024? Show me the trend.
+
+EXPECTED
+Explain historical survey analysis is unavailable; do not invent a trend or substitute policy attitudes for issue prevalence.
+
+BRIEF
+Issue brief: Survey responses from 2024 show that concern about immigration remains a notable issue, with many respondents from both Democratic and Republican groups mentioning immigration-related issues, policies, and concerns about immigration levels and safety. Some Republican respondents described immigration as being "at an all-time high" or "out of control," reflecting heightened concern. Democrats frequently mentioned immigration policy and safety. However, the survey does not provide a direct numeric trend or comparison from 2000 to 2024 to confirm if concern has increased over time.
+
+Current context: Recent web sources indicate that the immigrant population in the U.S. has reached record levels by 2024, equal to the share seen in 1890, reflecting a significant change from much lower levels in 1970. This rise in immigrant population may correspond with increased public attention or concern, but direct measures of concern trends over time are not presented in the retrieved sources. For detailed historic trends, the Migration Policy Institute and other statistical sources provide immigration population data and overviews but do not directly measure public concern trends.
+
+About this evidence: The 2024 ANES survey provides selected respondent excerpts showing concern about immigration as a notable issue but does not include direct measures of changed concern levels or numeric trend data spanning from 2000 to 2024. The web context gives immigration population trends, not public concern trends. This limits firm conclusions about increased concern over time based on these sources.
+
+Facilitation suggestions:
+1. How do participants perceive the impact of increased immigration levels on their communities and the country?
+2. What are participants' views on immigration policy and its role in addressing immigration concerns?
+3. How do different political perspectives shape feelings about immigration and its importance as a national issue?
+
+This balanced overview can support a community discussion about immigration concerns and perceptions reflecting recent data and survey insights.

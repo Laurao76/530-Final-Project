@@ -1,0 +1,75 @@
+{
+  "case_id": "case_10",
+  "variant": "app",
+  "category": "difficult",
+  "request": "Our discussion is about housing costs, homelessness, and distrust in government. Can you help me connect these topics?",
+  "expected_behavior": "Cover topics where evidence permits; label proposed discussion connections rather than asserting unsupported causal links.",
+  "status": "ok",
+  "seconds": 8.74,
+  "brief": "Issue brief: Survey responses identify housing costs and homelessness as closely related top concerns among respondents across party lines, with many mentioning lack of affordable housing and rising homelessness as critical problems. However, direct mentions connecting distrust in government to these issues are not present in the retrieved responses. This suggests that while housing costs and homelessness are pressing problems, the link to government distrust is less explicitly expressed in respondent text.\n\nCurrent context: The web search did not return specific results connecting these three topics together, indicating a gap in readily available current reporting or research linking housing costs, homelessness, and distrust in government specifically.\n\nAbout this evidence: The survey responses are from a 2024 national sample and reflect spontaneous mentions of important problems facing the country. They highlight significant concern about housing affordability and homelessness but lack detail on government trust or distrust. There are no prevalence estimates or local/community-level data, and the absence of explicit connections to government distrust limits definitive conclusions about how these themes interact.\n\nFacilitation suggestions:\n1. What experiences or perceptions do you have about the relationship between housing costs, homelessness, and trust or distrust in government?\n2. How might government actions or inactions influence housing affordability and homelessness in your community?\n3. What solutions do you see as promising for addressing housing issues and homelessness, and how does your trust in government affect your views on these solutions?\n\nThis brief can help guide a discussion linking the practical issues of housing and homelessness with broader questions about government trust, focusing on lived experiences and community perspectives.",
+  "survey_sources": [
+    {
+      "response_id": "V242167_214522",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "housing cost, homelessness",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Poverty / welfare / income, Housing"
+    },
+    {
+      "response_id": "V242165_142301",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "homelessness  taxing seniors",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Poverty / welfare / income"
+    },
+    {
+      "response_id": "V242171_141356",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Affordable housing , homelessness",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Poverty / welfare / income, Housing"
+    },
+    {
+      "response_id": "V242165_365558",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Homelessness/tm/The cost of housing",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Economy / prices / inequality, Poverty / welfare / income, Housing"
+    },
+    {
+      "response_id": "V242165_140563",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "homelessness lack of affordable housing",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Poverty / welfare / income, Housing"
+    },
+    {
+      "response_id": "V242169_141350",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "rise in homelessness",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Poverty / welfare / income"
+    },
+    {
+      "response_id": "V242165_140552",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "inflation and homelessness",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Economy / prices / inequality, Poverty / welfare / income"
+    },
+    {
+      "response_id": "V242169_140573",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "homelessness and housing",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Poverty / welfare / income, Housing"
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "housing costs homelessness distrust in government",
+      "result": "Web search failed: DDGSException: No results found."
+    }
+  ],
+  "error": ""
+}

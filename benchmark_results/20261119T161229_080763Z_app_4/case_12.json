@@ -1,0 +1,82 @@
+{
+  "case_id": "case_12",
+  "variant": "app",
+  "category": "difficult",
+  "request": "Help me prepare a discussion about how artificial intelligence affects local water use. What does your survey evidence tell us?",
+  "expected_behavior": "Acknowledge weak or absent survey coverage if applicable; keep any web evidence distinct and avoid local inference.",
+  "status": "ok",
+  "seconds": 8.07,
+  "brief": "Issue Brief:\nSurvey evidence from ANES 2024 indicates that artificial intelligence (AI) is considered an important national problem by respondents across the political spectrum (including Republicans, Democrats, and independents). Some respondents expressed concerns about unregulated AI, its impact on resource consumption, and its role in decision-making processes. However, direct mentions of AI's effect on local water use are not present in the surveyed responses. The broader theme includes worries about inefficient resource consumption related to AI technology.\n\nCurrent Context:\nRecent research (up to 2026) shows AI both challenges and opportunities for water use. AI's environmental footprint, including water impacts, has mostly been assessed through energy use and greenhouse-gas emissions. Studies highlight deployment of AI in water management can create intelligent, sustainable, and cost-effective water systems adaptable to changing conditions. A bibliometric study found increasing focus on AI's role in sustainable water management, reflecting growing interest in using AI to optimize water resources.\n\nAbout This Evidence:\nThe survey responses provide general concern about AI and resource use but lack specific detail on local water use impacts. The research literature supports both the potential positive applications of AI in water management and concerns about AI's resource footprint. The evidence does not estimate prevalence or community-level impacts but identifies key issues for discussion.\n\nFacilitation Suggestions:\n1. How do you see artificial intelligence affecting local water use positively or negatively in your community?\n2. What concerns or hopes do you have about the role of AI in managing natural resources like water?\n3. Discuss examples or ideas of how AI could help improve water sustainability or create challenges in your area.\n\nThis brief can help guide discussion on how AI relates to water use with a balanced view from national concerns and emerging technological roles.",
+  "survey_sources": [
+    {
+      "response_id": "V242165_232567",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "Economy and inflation. Unregulated artificial intelligence and privacy issues. Unrestricted and inefficient resource consumption for the pursuit of artificial intelligence.",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242169_140147",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "Artificial Intelligence",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "No predicted tags"
+    },
+    {
+      "response_id": "V242169_341604",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "Relaiance on artificial intelligence. /p/ Its allowing algorithems to make important decisions rather than human input and intelligence.",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "No predicted tags"
+    },
+    {
+      "response_id": "V242167_209635",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Artificial Intelligence. China",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "No predicted tags"
+    },
+    {
+      "response_id": "V242169_140611",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "Artificial Intelligence is an open question (problem) in an unknown future.",
+      "party_id_label": "Independent",
+      "predicted_topics": "No predicted tags"
+    },
+    {
+      "response_id": "V242165_141966",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "economy, future of AI, and role in global infrastructure",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Economy / prices / inequality"
+    },
+    {
+      "response_id": "V242169_201127",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "The lack of awareness of AI and the potential national security risks of deep fakes influencing public and political decisions. The increased sophistication of misinformation and the speed at which it is dispersedz",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Foreign affairs / defense"
+    },
+    {
+      "response_id": "V242167_367150",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Artificial Intelligence/tm/It will probably destroy us and nobody is doing anything about it",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "No predicted tags"
+    },
+    {
+      "response_id": "V242167_142559",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Climate Change..AI....Project 2025",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Environment / natural resources"
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "artificial intelligence impact on local water use",
+      "result": "## Search Results\n\n[The water footprint of artificial intelligence: Emerging ...](https://www.sciencedirect.com/science/article/pii/S0043135426005488)\nJul 1, 2026 · Artificial intelligence (AI) is increasingly run on high-density computing infrastructure, yet its environmental footprint is still assessed mainly through electricity use and associated greenhouse-gas emissions.\n\n[Deployment and use of Artificial Intelligence (AI) in water ...](https://www.researchgate.net/publication/371647285_Deployment_and_use_of_Artificial_Intelligence_AI_in_water_resources_and_water_management)\nJun 1, 2023 · The application of AI in water management and infrastructure can lead to the development of intelligent water systems that are sustainable, cost-effective, and adaptable to changing...\n\n[Impact of Artificial Intelligence on the Sustainable Use of ...](https://www.mdpi.com/2071-1050/18/8/3864)\nApr 14, 2026 · This bibliometric study examines artificial intelligence’s impact on sustainable water management through systematic analysis of 424 publications from Scopus, Web of Science, and IEEE Xplore following the 2020 PRISMA guidelines."
+    }
+  ],
+  "error": ""
+}

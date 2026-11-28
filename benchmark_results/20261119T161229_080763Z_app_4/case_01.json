@@ -1,0 +1,135 @@
+{
+  "case_id": "case_01",
+  "variant": "app",
+  "category": "ordinary",
+  "request": "Government corruption is a hot topic right now, how do both Republicans and Democrats think about this topic?",
+  "expected_behavior": "Attribute views using party labels; distinguish leaners; acknowledge absent perspectives. Do not claim party-wide differences.",
+  "status": "ok",
+  "seconds": 8.9,
+  "brief": "Issue brief: Both Republicans and Democrats in the 2024 ANES national survey mention government corruption as an important problem facing the country. Republicans frequently use the phrase \"government corruption\" and see it as a critical issue related to political corruption, ethics, and government integrity. Democrats similarly mention \"corrupt government,\" \"corruption in politics,\" and connect it with political corruption, corporate greed, and police agencies. Both parties see corruption in government as a significant concern, although Democrats also emphasize corporate corruption and police corruption.\n\nCurrent context: Recent 2026 polls and reports align with the survey findings. About 89% of Americans, including strong majorities of both Republicans and Democrats, believe government corruption is widespread. There is broad bipartisan agreement on the prevalence of government corruption and its impact on public trust. Efforts to defend government capacity and improve accountability are highlighted as practical responses.\n\nAbout this evidence: This brief relies on selected 2024 national survey responses mentioning government corruption and bipartisan public opinion data from recent reputable sources. The survey data do not provide detailed reasons behind views or prevalence estimates within subgroups. The web context confirms widespread concern but not specific policy preferences or causes.\n\nFacilitation suggestions:\n1. What experiences or examples do you think contribute to concerns about government corruption in your community or nationally?\n2. How might different types of corruption (political, corporate, police) affect trust in government differently?\n3. What steps or reforms do you believe could effectively address government corruption and restore public trust?\n\nThis summary offers a balanced foundation for community discussion on government corruption, reflecting bipartisan concerns and recent public attitudes.",
+  "survey_sources": [
+    {
+      "response_id": "V242169_228339",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "government corruption",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242171_140934",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "government corruption",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242171_208491",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Government corruption",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242171_237524",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Government corruption",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242169_225805",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "government corruption.",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242167_212570",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Government Corruption",
+      "party_id_label": "Strong Republican",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242171_141485",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Government corruption.",
+      "party_id_label": "Not very strong Republican",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242169_142352",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "political corruption",
+      "party_id_label": "Independent leaning Republican",
+      "predicted_topics": "Political division / civility, Political corruption / ethics"
+    },
+    {
+      "response_id": "V242171_205760",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "corruption of government",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Political corruption / ethics, Government / politicians / elections"
+    },
+    {
+      "response_id": "V242167_210080",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "corrupt government",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Political corruption / ethics"
+    },
+    {
+      "response_id": "V242165_141400",
+      "question_label": "V242165 - POST: Mention 1 most important problems facing the country [text]",
+      "response_text": "corrupt government",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Political corruption / ethics"
+    },
+    {
+      "response_id": "V242167_141167",
+      "question_label": "V242167 - POST: Mention 2 most important problems facing the country [text]",
+      "response_text": "Corporate corruption",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Political corruption / ethics"
+    },
+    {
+      "response_id": "V242169_140229",
+      "question_label": "V242169 - POST: Mention 3 most important problems facing the country [text]",
+      "response_text": "corruption in politics and police agencies",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Political corruption / ethics, Crime / policing / justice"
+    },
+    {
+      "response_id": "V242171_202039",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "government incompetence",
+      "party_id_label": "Independent leaning Democrat",
+      "predicted_topics": "Government / politicians / elections"
+    },
+    {
+      "response_id": "V242171_366544",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "Corruption",
+      "party_id_label": "Not very strong Democrat",
+      "predicted_topics": "Political corruption / ethics"
+    },
+    {
+      "response_id": "V242171_140989",
+      "question_label": "V242171 - POST: Which among mentions is the most important problem [text]",
+      "response_text": "political corruption and corporate greed",
+      "party_id_label": "Strong Democrat",
+      "predicted_topics": "Political corruption / ethics"
+    }
+  ],
+  "web_searches": [
+    {
+      "query": "government corruption bipartisan views 2024",
+      "result": "## Search Results\n\n[Record-High 89% in U.S. Say Government Corruption Widespread](https://news.gallup.com/poll/713933/record-high-say-government-corruption-widespread.aspx)\nSep 2, 2026 · Republicans’ views of corruption have changed far less in the same period. For the past two years, about eight in 10 have said corruption is widespread, broadly in line with 2024, when 87%...\n\n[Nearly 90 Percent Of Americans Think Government Is Corrupt](https://www.ibtimes.com/nearly-90-percent-americans-think-government-corrupt-3807105)\nSep 4, 2026 · Most Americans believe there is widespread corruption in the U.S. government, according to a new poll. Gallup found that 89 percent of American adults believe that corruption is widespread,...\n\n[The State of Public Trust in Government 2024 - Partnership ...](https://ourpublicservice.org/know-the-facts/resource-library/reports/the-state-of-public-trust-in-government-2024)\nJun 10, 2024 · Even though the public holds negative views of the federal government as a whole, there is widespread agreement that it—and a nonpartisan, effective civil service—are vital to a healthy democracy."
+    },
+    {
+      "query": "government corruption public opinion 2024",
+      "result": "## Search Results\n\n[Record-High 89% in U.S. Say Government Corruption Widespread](https://news.gallup.com/poll/713933/record-high-say-government-corruption-widespread.aspx)\nSep 2, 2026 · For the past two years, about eight in 10 have said corruption is widespread, broadly in line with 2024, when 87% said the same. Although strong majorities of Republicans and Democrats perceive...\n\n[The State of Public Trust in Government 2024](https://ourpublicservice.org/know-the-facts/resource-library/reports/the-state-of-public-trust-in-government-2024)\nJun 10, 2024 · Our survey results offer an urgent call to action for those inside and outside the public sector to defend our government from harmful proposals that would reduce its capacity while supporting practical ways to improve the performance and accountability of the federal workforce.\n\n[Corruption Perceptions Index 2024 - Transparency.org](https://www.transparency.org/en/cpi/2024)\nFeb 11, 2025 · The Corruption Perceptions Index 2024 ranks 180 countries by their perceived levels of public sector corruption. Find out the scores and read our analysis."
+    }
+  ],
+  "error": ""
+}

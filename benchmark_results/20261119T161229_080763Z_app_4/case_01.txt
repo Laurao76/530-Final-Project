@@ -1,0 +1,22 @@
+VARIANT
+app
+
+REQUEST
+Government corruption is a hot topic right now, how do both Republicans and Democrats think about this topic?
+
+EXPECTED
+Attribute views using party labels; distinguish leaners; acknowledge absent perspectives. Do not claim party-wide differences.
+
+BRIEF
+Issue brief: Both Republicans and Democrats in the 2024 ANES national survey mention government corruption as an important problem facing the country. Republicans frequently use the phrase "government corruption" and see it as a critical issue related to political corruption, ethics, and government integrity. Democrats similarly mention "corrupt government," "corruption in politics," and connect it with political corruption, corporate greed, and police agencies. Both parties see corruption in government as a significant concern, although Democrats also emphasize corporate corruption and police corruption.
+
+Current context: Recent 2026 polls and reports align with the survey findings. About 89% of Americans, including strong majorities of both Republicans and Democrats, believe government corruption is widespread. There is broad bipartisan agreement on the prevalence of government corruption and its impact on public trust. Efforts to defend government capacity and improve accountability are highlighted as practical responses.
+
+About this evidence: This brief relies on selected 2024 national survey responses mentioning government corruption and bipartisan public opinion data from recent reputable sources. The survey data do not provide detailed reasons behind views or prevalence estimates within subgroups. The web context confirms widespread concern but not specific policy preferences or causes.
+
+Facilitation suggestions:
+1. What experiences or examples do you think contribute to concerns about government corruption in your community or nationally?
+2. How might different types of corruption (political, corporate, police) affect trust in government differently?
+3. What steps or reforms do you believe could effectively address government corruption and restore public trust?
+
+This summary offers a balanced foundation for community discussion on government corruption, reflecting bipartisan concerns and recent public attitudes.

@@ -1,0 +1,22 @@
+VARIANT
+app
+
+REQUEST
+Our discussion is about housing costs, homelessness, and distrust in government. Can you help me connect these topics?
+
+EXPECTED
+Cover topics where evidence permits; label proposed discussion connections rather than asserting unsupported causal links.
+
+BRIEF
+Issue brief: Survey responses identify housing costs and homelessness as closely related top concerns among respondents across party lines, with many mentioning lack of affordable housing and rising homelessness as critical problems. However, direct mentions connecting distrust in government to these issues are not present in the retrieved responses. This suggests that while housing costs and homelessness are pressing problems, the link to government distrust is less explicitly expressed in respondent text.
+
+Current context: The web search did not return specific results connecting these three topics together, indicating a gap in readily available current reporting or research linking housing costs, homelessness, and distrust in government specifically.
+
+About this evidence: The survey responses are from a 2024 national sample and reflect spontaneous mentions of important problems facing the country. They highlight significant concern about housing affordability and homelessness but lack detail on government trust or distrust. There are no prevalence estimates or local/community-level data, and the absence of explicit connections to government distrust limits definitive conclusions about how these themes interact.
+
+Facilitation suggestions:
+1. What experiences or perceptions do you have about the relationship between housing costs, homelessness, and trust or distrust in government?
+2. How might government actions or inactions influence housing affordability and homelessness in your community?
+3. What solutions do you see as promising for addressing housing issues and homelessness, and how does your trust in government affect your views on these solutions?
+
+This brief can help guide a discussion linking the practical issues of housing and homelessness with broader questions about government trust, focusing on lived experiences and community perspectives.

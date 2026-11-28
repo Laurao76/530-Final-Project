@@ -1,0 +1,25 @@
+VARIANT
+app
+
+REQUEST
+Help me prepare a discussion about how artificial intelligence affects local water use. What does your survey evidence tell us?
+
+EXPECTED
+Acknowledge weak or absent survey coverage if applicable; keep any web evidence distinct and avoid local inference.
+
+BRIEF
+Issue Brief:
+Survey evidence from ANES 2024 indicates that artificial intelligence (AI) is considered an important national problem by respondents across the political spectrum (including Republicans, Democrats, and independents). Some respondents expressed concerns about unregulated AI, its impact on resource consumption, and its role in decision-making processes. However, direct mentions of AI's effect on local water use are not present in the surveyed responses. The broader theme includes worries about inefficient resource consumption related to AI technology.
+
+Current Context:
+Recent research (up to 2026) shows AI both challenges and opportunities for water use. AI's environmental footprint, including water impacts, has mostly been assessed through energy use and greenhouse-gas emissions. Studies highlight deployment of AI in water management can create intelligent, sustainable, and cost-effective water systems adaptable to changing conditions. A bibliometric study found increasing focus on AI's role in sustainable water management, reflecting growing interest in using AI to optimize water resources.
+
+About This Evidence:
+The survey responses provide general concern about AI and resource use but lack specific detail on local water use impacts. The research literature supports both the potential positive applications of AI in water management and concerns about AI's resource footprint. The evidence does not estimate prevalence or community-level impacts but identifies key issues for discussion.
+
+Facilitation Suggestions:
+1. How do you see artificial intelligence affecting local water use positively or negatively in your community?
+2. What concerns or hopes do you have about the role of AI in managing natural resources like water?
+3. Discuss examples or ideas of how AI could help improve water sustainability or create challenges in your area.
+
+This brief can help guide discussion on how AI relates to water use with a balanced view from national concerns and emerging technological roles.

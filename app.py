@@ -1,4 +1,4 @@
-from openai import OpenAI
+import os
 from smolagents import (
     OpenAIModel, ToolCallingAgent, tool, DuckDuckGoSearchTool
 )
@@ -11,80 +11,63 @@ from html import escape
 import joblib
 import numpy as np
 import pandas as pd
+from sklearn.feature_extraction.text import TfidfVectorizer
 from datetime import date
 
 
 @st.cache_resource
 def load_evidence():
-    # Paths match the folder structure in your Codespace.
+    # Reuse the same saved subset of responses as the original app.
     folder = Path(__file__).parent / "Final Project"
-    embedding_folder = folder / "Embeddings"
-
     responses = pd.read_csv(
-        folder / "responses_prepared.csv",
-        dtype="string",
-        keep_default_na=False,
+        folder / "responses_prepared.csv", dtype="string", keep_default_na=False,
     )
     ids = pd.read_csv(
-        embedding_folder / "embedding_response_ids.csv",
-        dtype="string",
-        keep_default_na=False,
+        folder / "Embeddings" / "embedding_response_ids.csv",
+        dtype="string", keep_default_na=False,
     )
-    vectors = np.load(
-        embedding_folder / "response_embeddings.npy",
-        allow_pickle=False,
-    )
-
-    with (embedding_folder / "embedding_documentation.json").open() as file:
-        embedding_notes = json.load(file)
-
-    with (folder / "ml_documentation.json").open() as file:
-        ml_notes = json.load(file)
-
-    # Match survey answers to the saved vector order using source IDs.
     assert responses["response_id"].is_unique
     assert ids["response_id"].is_unique
     assert ids["response_id"].isin(responses["response_id"]).all()
+    evidence = responses.set_index("response_id").loc[ids["response_id"]].reset_index()
 
-    evidence = (
-        responses.set_index("response_id")
-        .loc[ids["response_id"]]
-        .reset_index()
+    # Local keyword index: no embedding model, API calls, or vector file needed.
+    vectorizer = TfidfVectorizer(
+        lowercase=True, strip_accents="unicode", stop_words="english",
+        ngram_range=(1, 2), sublinear_tf=True,
     )
-
-    assert vectors.shape == (
-        len(evidence),
-        embedding_notes["dimensions"],
-    )
-    assert np.isfinite(vectors).all()
-
+    keyword_matrix = vectorizer.fit_transform(evidence["response_text"].fillna(""))
+    with (folder / "ml_documentation.json").open() as file:
+        ml_notes = json.load(file)
     classifier = joblib.load(folder / "issue_classifier.joblib")
     assert len(classifier.classes_) == len(ml_notes["topic_order"])
+    return evidence, keyword_matrix, classifier, ml_notes, vectorizer
 
-    return evidence, vectors, classifier, ml_notes, embedding_notes
 
+def gemini_setting(name, default=""):
+    value = os.environ.get(name)
+    if value:
+        return value
+    try:
+        return str(st.secrets.get(name, default))
+    except FileNotFoundError:
+        return default
 
 
 def retrieve_evidence(query, top_k=8, party="all"):
-    evidence, vectors, classifier, ml_notes, embedding_notes = load_evidence()
-
-    # Embed the request using the same settings as the saved answers.
-    result = OpenAI().embeddings.create(
-        model=embedding_notes["model"],
-        dimensions=embedding_notes["dimensions"],
-        input=[query],
-    )
-    query_vector = np.asarray(result.data[0].embedding, dtype=np.float32)
-    query_vector /= np.linalg.norm(query_vector)
-
-    # Rank by embedding similarity only.
-    scores = vectors @ query_vector
-    # Rank all answers, then keep the best answer from each respondent.
+    evidence, keyword_matrix, classifier, ml_notes, vectorizer = load_evidence()
+    if party not in {"all", "Democrat", "Republican"}:
+        raise ValueError("party must be all, Democrat, or Republican")
+    if not isinstance(top_k, int) or top_k < 1:
+        raise ValueError("top_k must be a positive integer")
+    query_vector = vectorizer.transform([query])
+    scores = (keyword_matrix @ query_vector.T).toarray().ravel()
     positions = np.argsort(-scores, kind="stable")
-
     selected = evidence.iloc[positions].copy()
-    selected["similarity"] = scores[positions]
-        # Filter the ranked answers when a party comparison is requested.
+    selected["similarity"] = scores[positions]  # TF-IDF cosine, not semantic similarity.
+    # Never fill results with unrelated answers when no query terms match.
+    selected = selected[selected["similarity"] > 0]
+    # Filter the ranked answers when a party comparison is requested.
     # Keep leaners' original labels in the evidence.
     party_labels = {
         "Democrat": [
@@ -108,6 +91,10 @@ def retrieve_evidence(query, top_k=8, party="all"):
 
     selected = selected.drop_duplicates("respondent_id").head(top_k).copy()
 
+    if selected.empty:
+        selected["predicted_topics"] = pd.Series(index=selected.index, dtype="string")
+        return selected
+
     # Add ML tags after ranking; keep answers with no predicted tags.
     topic_scores = classifier.predict_proba(selected["response_text"])
     selected["predicted_topics"] = [
@@ -122,6 +109,9 @@ def retrieve_evidence(query, top_k=8, party="all"):
     return selected
 
 def prepare_brief(request, goals, return_details=False):
+    api_key = gemini_setting("GEMINI_API_KEY").strip()
+    if not api_key:
+        raise ValueError("Set GEMINI_API_KEY in your terminal or Streamlit secrets first.")
     # Keep the exact evidence used during this request for inspection.
     sources_used = {}
     web_searches = []
@@ -178,7 +168,11 @@ def prepare_brief(request, goals, return_details=False):
 
     agent = ToolCallingAgent(
         tools=[search_survey, search_web],
-        model=OpenAIModel(model_id="gpt-4.1-mini"),
+        model=OpenAIModel(
+            model_id=gemini_setting("GEMINI_MODEL", "gemini-2.5-flash"),
+            api_base="https://generativelanguage.googleapis.com/v1beta/openai/",
+            api_key=api_key,
+        ),
         max_steps=6,
         instructions="""
 You help someone prepare to facilitate a community discussion.
@@ -215,6 +209,11 @@ does not provide. A 2024 respondent saying something is increasing does
 not establish a historical trend. Immigration population statistics do
 not measure changes in public concern about immigration.
 For mixed requests, help with the supported parts.
+
+Survey retrieval uses local TF-IDF keyword matching. Use short, focused
+issue terms rather than a full question. Try alternative wording such as
+"healthcare health care medical costs" when needed. Empty results mean no
+keyword matches in the selected subset, not that nobody mentioned an issue.
 
 For supported civic requests, search the survey before writing a brief.
 Read the underlying answers. ML tags are fallible organizational hints,
@@ -336,24 +335,37 @@ another unavailable action, explain the boundary and offer supported help.
     return str(brief), sources
 
 def brief_sections(brief):
-    # Recognize common heading formats without asking the model for new output.
     pattern = re.compile(
-        r"^[ \t]*(?:#{1,6}[ \t]+)?(?:\d+[.)][ \t]+)?(?:\*\*)?"
-        r"(Issue brief|Current context|About this evidence|Facilitation suggestions)"
-        r"(?:[ \t]*\((?:AI-)?generated\))?[ \t]*"
-        r"(?::[ \t]*(?:\*\*)?|\*\*[ \t]*:?[ \t]*|(?=\n|$))",
+        r"^[ \t]*(?:#{1,6}[ \t]*)?"
+        r"(?:\*{1,2})?[ \t]*"
+        r"(?:\d+[.)][ \t]*)?"
+        r"(?:\*{1,2})?[ \t]*"
+        r"(Issue brief|Current context|About this evidence|"
+        r"Facilitation suggestions)"
+        r"(?:[ \t]|\*|:|\([^)\n]*\))*",
         re.IGNORECASE | re.MULTILINE,
     )
+
     headings = list(pattern.finditer(brief))
-    # Keep unusual responses intact rather than guessing or dropping content.
-    if not headings or len({h[1].lower() for h in headings}) != len(headings):
+    if not headings:
         return [("brief", brief)]
+
     sections = []
-    if brief[:headings[0].start()].strip():
-        sections.append(("intro", brief[:headings[0].start()].strip()))
+    opening = brief[:headings[0].start()].strip()
+    if opening:
+        sections.append(("intro", opening))
+
     for index, heading in enumerate(headings):
-        end = headings[index + 1].start() if index + 1 < len(headings) else len(brief)
-        sections.append((heading[1].lower(), brief[heading.end():end].strip()))
+        end = (
+            headings[index + 1].start()
+            if index + 1 < len(headings)
+            else len(brief)
+        )
+        sections.append((
+            heading.group(1).lower(),
+            brief[heading.end():end].strip(),
+        ))
+
     return sections
 
 
@@ -643,7 +655,7 @@ def main():
                     request.strip(), brief, sources, web_searches
                 )
             except Exception:
-                st.error("We couldn't prepare this brief. Check API access and try again.")
+                st.error("We couldn't prepare this brief. Check your Gemini key, model access, and quota, then try again.")
 
     if "conversation" in st.session_state:
         topic, brief, sources, web_searches = st.session_state["conversation"]

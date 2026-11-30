@@ -1,0 +1,20 @@
+{
+  "model": "text-embedding-3-small",
+  "dimensions": 256,
+  "batch_size": 100,
+  "input_field": "response_text",
+  "question_codes": [
+    "V242165",
+    "V242167",
+    "V242169",
+    "V242171"
+  ],
+  "source_csv_sha256": "5f47d8b39cb6b91b6e59448625b7f55e8f1687d23e01f33f2da206dc06142d22",
+  "row_count": 17817,
+  "created_utc": "20261115T164341_259910Z",
+  "source_response_checkpoint": "responses_checkpoint_20261106T162300_832054Z",
+  "normalized": true,
+  "dtype": "float32",
+  "total_input_tokens": 250683,
+  "row_alignment": "Vector row i matches response_id row i in embedding_response_ids.csv. Join IDs to the verified source CSV for text and question context."
+}

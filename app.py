@@ -1,4 +1,5 @@
 import os
+from openai import OpenAI
 from smolagents import (
     OpenAIModel, ToolCallingAgent, tool, DuckDuckGoSearchTool
 )
@@ -11,40 +12,61 @@ from html import escape
 import joblib
 import numpy as np
 import pandas as pd
-from sklearn.feature_extraction.text import TfidfVectorizer
 from datetime import date
 
 
 @st.cache_resource
 def load_evidence():
-    # Reuse the same saved subset of responses as the original app.
+    # Paths match the folder structure in your Codespace.
     folder = Path(__file__).parent / "Final Project"
+    embedding_folder = folder / "Embeddings"
+
     responses = pd.read_csv(
-        folder / "responses_prepared.csv", dtype="string", keep_default_na=False,
+        folder / "responses_prepared.csv",
+        dtype="string",
+        keep_default_na=False,
     )
     ids = pd.read_csv(
-        folder / "Embeddings" / "embedding_response_ids.csv",
-        dtype="string", keep_default_na=False,
+        embedding_folder / "embedding_response_ids.csv",
+        dtype="string",
+        keep_default_na=False,
     )
+    vectors = np.load(
+        embedding_folder / "response_embeddings.npy",
+        allow_pickle=False,
+    )
+
+    with (embedding_folder / "embedding_documentation.json").open() as file:
+        embedding_notes = json.load(file)
+
+    with (folder / "ml_documentation.json").open() as file:
+        ml_notes = json.load(file)
+
+    # Match survey answers to the saved vector order using source IDs.
     assert responses["response_id"].is_unique
     assert ids["response_id"].is_unique
     assert ids["response_id"].isin(responses["response_id"]).all()
-    evidence = responses.set_index("response_id").loc[ids["response_id"]].reset_index()
 
-    # Local keyword index: no embedding model, API calls, or vector file needed.
-    vectorizer = TfidfVectorizer(
-        lowercase=True, strip_accents="unicode", stop_words="english",
-        ngram_range=(1, 2), sublinear_tf=True,
+    evidence = (
+        responses.set_index("response_id")
+        .loc[ids["response_id"]]
+        .reset_index()
     )
-    keyword_matrix = vectorizer.fit_transform(evidence["response_text"].fillna(""))
-    with (folder / "ml_documentation.json").open() as file:
-        ml_notes = json.load(file)
+
+    assert vectors.shape == (
+        len(evidence),
+        embedding_notes["dimensions"],
+    )
+    assert np.isfinite(vectors).all()
+
     classifier = joblib.load(folder / "issue_classifier.joblib")
     assert len(classifier.classes_) == len(ml_notes["topic_order"])
-    return evidence, keyword_matrix, classifier, ml_notes, vectorizer
+
+    return evidence, vectors, classifier, ml_notes, embedding_notes
 
 
-def gemini_setting(name, default=""):
+
+def app_setting(name, default=""):
     value = os.environ.get(name)
     if value:
         return value
@@ -54,19 +76,40 @@ def gemini_setting(name, default=""):
         return default
 
 
+def openai_api_key():
+    api_key = app_setting("OPENAI_API_KEY").strip()
+    if not api_key:
+        raise ValueError("Set OPENAI_API_KEY in your terminal or Streamlit secrets first.")
+    return api_key
+
+
+def openai_client():
+    return OpenAI(api_key=openai_api_key(), base_url="https://api.openai.com/v1")
+
+
 def retrieve_evidence(query, top_k=8, party="all"):
-    evidence, keyword_matrix, classifier, ml_notes, vectorizer = load_evidence()
+    evidence, vectors, classifier, ml_notes, embedding_notes = load_evidence()
     if party not in {"all", "Democrat", "Republican"}:
         raise ValueError("party must be all, Democrat, or Republican")
     if not isinstance(top_k, int) or top_k < 1:
         raise ValueError("top_k must be a positive integer")
-    query_vector = vectorizer.transform([query])
-    scores = (keyword_matrix @ query_vector.T).toarray().ravel()
+
+    # Embed only the search query; never regenerate the saved survey vectors.
+    result = openai_client().embeddings.create(
+        model=embedding_notes["model"],
+        dimensions=embedding_notes["dimensions"],
+        input=[query],
+    )
+    query_vector = np.asarray(result.data[0].embedding, dtype=np.float32)
+    norm = np.linalg.norm(query_vector)
+    if (query_vector.shape != (vectors.shape[1],)
+            or not np.isfinite(query_vector).all() or norm == 0):
+        raise ValueError("The query embedding does not match the saved vectors.")
+    query_vector /= norm
+    scores = vectors @ query_vector
     positions = np.argsort(-scores, kind="stable")
     selected = evidence.iloc[positions].copy()
-    selected["similarity"] = scores[positions]  # TF-IDF cosine, not semantic similarity.
-    # Never fill results with unrelated answers when no query terms match.
-    selected = selected[selected["similarity"] > 0]
+    selected["similarity"] = scores[positions]
     # Filter the ranked answers when a party comparison is requested.
     # Keep leaners' original labels in the evidence.
     party_labels = {
@@ -109,9 +152,7 @@ def retrieve_evidence(query, top_k=8, party="all"):
     return selected
 
 def prepare_brief(request, goals, return_details=False):
-    api_key = gemini_setting("GEMINI_API_KEY").strip()
-    if not api_key:
-        raise ValueError("Set GEMINI_API_KEY in your terminal or Streamlit secrets first.")
+    api_key = openai_api_key()
     # Keep the exact evidence used during this request for inspection.
     sources_used = {}
     web_searches = []
@@ -124,7 +165,7 @@ def prepare_brief(request, goals, return_details=False):
         Args:
             query: Search terms for relevant current reporting or research.
         """
-                # Retry once after a brief pause if the search raises an error.
+        # Retry once after a brief pause if the search raises an error.
         for attempt in range(2):
             try:
                 result = str(web_tool(query))
@@ -169,8 +210,8 @@ def prepare_brief(request, goals, return_details=False):
     agent = ToolCallingAgent(
         tools=[search_survey, search_web],
         model=OpenAIModel(
-            model_id=gemini_setting("GEMINI_MODEL", "gemini-2.5-flash"),
-            api_base="https://generativelanguage.googleapis.com/v1beta/openai/",
+            model_id=app_setting("OPENAI_MODEL", "gpt-4.1-mini"),
+            api_base="https://api.openai.com/v1",
             api_key=api_key,
         ),
         max_steps=6,
@@ -209,11 +250,6 @@ does not provide. A 2024 respondent saying something is increasing does
 not establish a historical trend. Immigration population statistics do
 not measure changes in public concern about immigration.
 For mixed requests, help with the supported parts.
-
-Survey retrieval uses local TF-IDF keyword matching. Use short, focused
-issue terms rather than a full question. Try alternative wording such as
-"healthcare health care medical costs" when needed. Empty results mean no
-keyword matches in the selected subset, not that nobody mentioned an issue.
 
 For supported civic requests, search the survey before writing a brief.
 Read the underlying answers. ML tags are fallible organizational hints,
@@ -655,7 +691,7 @@ def main():
                     request.strip(), brief, sources, web_searches
                 )
             except Exception:
-                st.error("We couldn't prepare this brief. Check your Gemini key, model access, and quota, then try again.")
+                st.error("We couldn't prepare this brief. Check your OpenAI key, model access, and quota, then try again.")
 
     if "conversation" in st.session_state:
         topic, brief, sources, web_searches = st.session_state["conversation"]

@@ -1,0 +1,207 @@
+{
+  "created_utc": "20261107T184635_985174Z",
+  "source_checkpoint": "/content/drive/MyDrive/DTI Stuff/Design Technology/Before_We_Gather/prepared_data/responses_checkpoint_20261106T162300_832054Z",
+  "source_csv_sha256": "5f47d8b39cb6b91b6e59448625b7f55e8f1687d23e01f33f2da206dc06142d22",
+  "method": "TF-IDF + one-vs-rest logistic regression",
+  "features": {
+    "input": "response_text only",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "sublinear_tf": true
+  },
+  "classifier": {
+    "solver": "liblinear",
+    "max_iter": 1000,
+    "random_state": 42
+  },
+  "topic_order": [
+    "Economy / prices / inequality",
+    "Immigration",
+    "Political division / civility",
+    "Poverty / welfare / income",
+    "Healthcare",
+    "Race relations",
+    "Education",
+    "Environment / natural resources",
+    "Abortion",
+    "Housing",
+    "Guns",
+    "Political corruption / ethics",
+    "Employment / protection of US jobs",
+    "Sexism / gender issues",
+    "Sexual identity / LGBT+ issues",
+    "Government / politicians / elections",
+    "Crime / policing / justice",
+    "Government budget / taxes / size",
+    "Foreign affairs / defense",
+    "Media"
+  ],
+  "topic_code_groups": {
+    "Economy / prices / inequality": [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "Immigration": [
+      41
+    ],
+    "Political division / civility": [
+      47,
+      80,
+      81
+    ],
+    "Poverty / welfare / income": [
+      25,
+      26,
+      30
+    ],
+    "Healthcare": [
+      22,
+      23,
+      24,
+      82
+    ],
+    "Race relations": [
+      32
+    ],
+    "Education": [
+      19,
+      20,
+      21
+    ],
+    "Environment / natural resources": [
+      17,
+      18
+    ],
+    "Abortion": [
+      61
+    ],
+    "Housing": [
+      28
+    ],
+    "Guns": [
+      35
+    ],
+    "Political corruption / ethics": [
+      42,
+      43,
+      44
+    ],
+    "Employment / protection of US jobs": [
+      10,
+      27
+    ],
+    "Sexism / gender issues": [
+      75
+    ],
+    "Sexual identity / LGBT+ issues": [
+      68
+    ],
+    "Government / politicians / elections": [
+      45,
+      48,
+      49,
+      78
+    ],
+    "Crime / policing / justice": [
+      31,
+      33,
+      34,
+      37,
+      65
+    ],
+    "Government budget / taxes / size": [
+      38,
+      39,
+      40,
+      46
+    ],
+    "Foreign affairs / defense": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      76,
+      77
+    ],
+    "Media": [
+      69
+    ]
+  },
+  "prediction_threshold": 0.2,
+  "threshold_selection": "Highest validation micro and macro F1 among 0.2, 0.3, 0.4, 0.5",
+  "split": {
+    "unit": "respondent",
+    "proportions": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "random_state": 42
+  },
+  "eligibility": "Prepared matched national-problem responses with at least one named ANES issue code. Unmatched respondents remain excluded because linkage is unresolved. Other preserved answers are not deleted or automatically excluded from future retrieval.",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "retrieval_experiment": {
+    "cases": [
+      {
+        "case_id": "housing",
+        "query": "Concerns about rising rent and finding affordable housing.",
+        "topics": [
+          "Housing"
+        ]
+      },
+      {
+        "case_id": "immigration",
+        "query": "Concerns about immigration, border management, and how immigrants are treated.",
+        "topics": [
+          "Immigration"
+        ]
+      },
+      {
+        "case_id": "division",
+        "query": "Concerns about political hostility and people's difficulty working together across party lines.",
+        "topics": [
+          "Political division / civility"
+        ]
+      }
+    ],
+    "settings": {
+      "top_k": 8,
+      "embedding_weight": 0.8,
+      "classifier_weight": 0.2
+    },
+    "reviewer_count": 1,
+    "decision": "Use embedding-only ranking. Classifier-assisted ranking scored lower on all three reviewed validation requests."
+  },
+  "product_role": "Predicted tags accompany embedding-retrieved evidence to help the agent organize concerns. Tags do not filter or rank answers. The agent must inspect source text before describing themes.",
+  "limitations": [
+    "ANES reference codes may be incomplete.",
+    "Topic performance varies; missing tags do not establish absence.",
+    "Scores are not calibrated confidence estimates.",
+    "Party/candidate-answer tagging has not been validated.",
+    "Retrieval comparison covers three requests and one reviewer.",
+    "Tagging benefit to generated briefs has not yet been evaluated.",
+    "Counts and tags are not population estimates."
+  ],
+  "package_versions": {
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "joblib": "1.6.0",
+    "sentence-transformers": "5.7.0"
+  }
+}

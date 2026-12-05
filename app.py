@@ -87,7 +87,59 @@ def openai_client():
     return OpenAI(api_key=openai_api_key(), base_url="https://api.openai.com/v1")
 
 
-def retrieve_evidence(query, top_k=8, party="all"):
+def answer_has_detail(source):
+    text = source.get("response_text", "").strip()
+    words = re.findall(r"\b[\w’'-]+\b", text)
+    # This is a detail hint, not a relevance or truth score. A longer
+    # list of issue names alone should not qualify as explanatory detail.
+    return 8 <= len(words) <= 90 and bool(re.search(
+        r"\b(?:because|need|needs|should|must|cannot|can't|can’t|"
+        r"don’t|don't|doesn't|doesn’t|lack|lacking|access|"
+        r"afford|affordable|expensive|costs|pay|protect|provide|"
+        r"allow|concerned|worry|worried|feel|believe|think|"
+        r"unable|enough|improve|help|hurts|causing|makes)\b",
+        text, flags=re.IGNORECASE,
+    ))
+
+
+def select_evidence_answers(ranked, top_k=16, pool_size=60, max_similarity_drop=.15):
+    """Keep strongest matches; reserve up to two slots for nearby detailed answers."""
+    original = ranked.head(top_k)
+    detail_slots = min(2, top_k // 3)
+    if len(original) < top_k or not detail_slots:
+        return original.copy()
+    if sum(answer_has_detail(row) for _, row in original.iterrows()) >= detail_slots:
+        return original.copy()
+
+    # The drop guard limits how far below the original cutoff we will look.
+    # This is a starting heuristic, not a universal relevance threshold.
+    cutoff = float(original.iloc[-1]["similarity"]) - max_similarity_drop
+    chosen = list(original.index[:top_k - detail_slots])
+    detail_count = sum(answer_has_detail(ranked.loc[index]) for index in chosen)
+    seen_text = {str(ranked.loc[index, "response_text"]).strip().casefold()
+                 for index in chosen}
+    for index, row in ranked.head(max(top_k, pool_size)).iterrows():
+        text = row["response_text"].strip().casefold()
+        if (index in chosen or text in seen_text
+                or float(row["similarity"]) < cutoff - 1e-9
+                or not answer_has_detail(row)):
+            continue
+        if detail_count >= detail_slots:
+            break
+        chosen.append(index)
+        seen_text.add(text)
+        detail_count += 1
+
+    # Fill unused detail slots with the original highest-ranking answers.
+    for index in original.index:
+        if len(chosen) >= top_k:
+            break
+        if index not in chosen:
+            chosen.append(index)
+    return ranked.loc[ranked.index.isin(chosen)].head(top_k).copy()
+
+
+def retrieve_evidence(query, top_k=16, party="all"):
     evidence, vectors, classifier, ml_notes, embedding_notes = load_evidence()
     if party not in {"all", "Democrat", "Republican"}:
         raise ValueError("party must be all, Democrat, or Republican")
@@ -132,7 +184,43 @@ def retrieve_evidence(query, top_k=8, party="all"):
             selected["party_id_label"].isin(party_labels[party])
         ]
 
-    selected = selected.drop_duplicates("respondent_id").head(top_k).copy()
+    # Log actual similarity ranks before the bounded detail-aware selection.
+    # Longer does not necessarily mean more relevant.
+    ranked = selected.drop_duplicates("respondent_id").copy()
+    word_counts = ranked["response_text"].str.split().str.len()
+    diagnostic_candidates = []
+    for rank, (_, row) in enumerate(ranked.iterrows(), start=1):
+        words = len(row["response_text"].split())
+        if 8 <= words <= 90:
+            diagnostic_candidates.append({
+                "rank": rank,
+                "response_id": row["response_id"],
+                "similarity": round(float(row["similarity"]), 4),
+                "response_text": row["response_text"],
+                "party_id_label": row["party_id_label"],
+            })
+            if len(diagnostic_candidates) == 3:
+                break
+    print("QUOTE RANKING DETAILS: " + json.dumps({
+        "query": query,
+        "party": party,
+        "top_k_word_counts": [int(value) for value in word_counts.head(top_k)],
+        "longer_candidates_in_similarity_order": diagnostic_candidates,
+    }, ensure_ascii=False), flush=True)
+    selected = select_evidence_answers(ranked, top_k=top_k)
+    print("QUOTE SELECTION DETAILS: " + json.dumps({
+        "query": query,
+        "party": party,
+        "candidate_pool": 60,
+        "maximum_similarity_drop_from_original_cutoff": .15,
+        "selected": [
+            {"response_id": row["response_id"],
+             "rank": int(ranked.index.get_loc(index)) + 1,
+             "similarity": round(float(row["similarity"]), 4),
+             "words": len(row["response_text"].split())}
+            for index, row in selected.iterrows()
+        ],
+    }, ensure_ascii=False), flush=True)
 
     if selected.empty:
         selected["predicted_topics"] = pd.Series(index=selected.index, dtype="string")
@@ -206,6 +294,77 @@ def prepare_brief(request, goals, return_details=False):
             sources_used[record["response_id"]] = record
 
         return json.dumps(records, ensure_ascii=False)
+    
+    def brief_problems(text):
+        # Preserve limitation-only answers for unsupported requests.
+        if text.lstrip().startswith("Preparation limitation:"):
+            return []
+
+        problems = []
+        sections = dict(brief_sections(text))
+        required = [
+            "issue brief",
+            "current context",
+            "about this evidence",
+            "facilitation suggestions",
+        ]
+
+        for name in required:
+            if not sections.get(name, "").strip():
+                problems.append(f"Include a nonempty '{name}' section.")
+
+        if not sources_used:
+            problems.append(
+                "Attempt search_survey before completing a supported brief."
+            )
+
+        issue = sections.get("issue brief", "")
+        if sources_used and issue:
+            paragraphs = re.split(r"\n\s*\n", issue.strip())
+            for paragraph in paragraphs:
+                if not any(
+                    re.search(
+                        rf"\b{re.escape(source_id)}\b",
+                        paragraph,
+                    )
+                    for source_id in sources_used
+                ):
+                    problems.append(
+                        "Cite complete retrieved IDs in every issue-brief "
+                        "paragraph. State evidence gaps rather than inventing claims."
+                    )
+                    break
+
+        suggestions = sections.get("facilitation suggestions", "")
+        if discussion_items(suggestions) is None:
+            problems.append(
+                "Provide exactly three suggestions numbered 1., 2., and 3."
+            )
+
+        context = sections.get("current context", "")
+        unavailable = (
+            "Current web context could not be retrieved for this brief."
+        )
+
+        if not web_searches:
+            problems.append(
+                "Call search_web: no web search has been attempted."
+            )
+        elif all(
+            search["result"].startswith("Web search failed:")
+            for search in web_searches
+        ):
+            if (
+                unavailable not in context
+                or "fail" not in context.lower()
+            ):
+                problems.append(
+                    f"In Current context, say '{unavailable}' and explain "
+                    "that the search failed technically. Do not supply "
+                    "current factual claims."
+                )
+
+        return problems
 
     agent = ToolCallingAgent(
         tools=[search_survey, search_web],
@@ -271,8 +430,9 @@ topic tags. Place one or two complete retrieved response IDs beside
 each survey-summary paragraph, such as [V242165_123456]. Never use
 question codes alone as citations.
 
-In Current context, link substantive findings to their returned URLs
-using [source title](URL), with publication dates when available.
+In Current context, name the source organizations or article titles and
+include publication dates when available. Clickable source links are
+displayed separately below the brief; links inside the summary are optional.
 Summarize only what the returned source text supports.
 
 Connections not established by either source belong in generated
@@ -310,8 +470,8 @@ not an absence of reporting.
 If useful context remains unavailable, say:
 "Current web context could not be retrieved for this brief."
 Do not infer that relevant reporting or evidence does not exist.
-Summarize useful findings in "Current context" with clickable source
-links and publication dates when available. Explain how they relate
+Summarize useful findings in "Current context" with source names
+and publication dates when available. Source links appear below the brief. Explain how they relate
 to the survey themes without implying they explain respondents' answers.
 If search fails, distinguish a tool failure from finding no relevant results.
 
@@ -323,16 +483,50 @@ not establish that it addresses the question. Preserve leaner labels.
 These selected answers cannot establish party-wide positions or how
 common a concern is.
 
+Completion requirements:
+For a supported discussion-preparation request, attempt both survey
+retrieval and web search before returning the final brief.
+A failed web search does not prevent completing the other sections.
+
+Use exactly the four section headings listed below.
+Number the generated facilitation suggestions 1., 2., and 3.
+Every paragraph summarizing survey responses must include complete
+retrieved response IDs. Describe these as 2024 responses, not current views.
+Name the sources used for current reporting. Clickable links are displayed
+below the brief and are not required inside the summary.
+Do not expand search snippets into claims they do not support.
+
+For a wholly unsupported request, start with "Preparation limitation:"
+and explain the boundary without the four-section format.
+Do not use that exception for a supported topic with sparse evidence
+or failed web search. Complete the supported brief and explain its limits.
+
+Issue-brief length and evidence limits:
+Use no more than two short paragraphs, about 100–140 words total.
+Keep complete retrieved response IDs in the generated text for internal
+verification; the interface hides them in narrative paragraphs.
+Prefer a few specific observations to an exhaustive party comparison.
+A response that says only "immigration policy" does not establish support
+for fairer laws, humane treatment, or any particular policy.
+An answer naming "immigration and economy" does not explain an economic
+burden or benefit. An "open borders" mention does not establish a preferred
+policy solution. Do not infer a viewpoint beyond the response text.
+Keep an individual respondent's detailed view attributed to that respondent;
+do not generalize it to their party or to all retrieved answers.
+
 Return:
-1. Issue brief: concise supported concerns and related themes.
-2. Current context: relevant web findings with clickable source links
-   and dates when available. If unavailable, explain whether search
+1. Issue brief: two short paragraphs of supported concerns and limits.
+2. Current context: relevant web findings with source names
+   and dates when available. Clickable sources appear below the brief. If unavailable, explain whether search
    failed or returned no useful results.
 3. About this evidence: topic-specific limits, selected 2024 national
    responses, missing detail or perspectives, and no prevalence estimates.
 4. Facilitation suggestions: three neutral, open-ended questions or
    activities, clearly labeled as generated suggestions. Invite
    participants' experiences without assuming their beliefs.
+
+End immediately after the third facilitation suggestion. Do not add a
+concluding summary, review, reassurance, or explanation of what the brief does.
 
 If evidence is insufficient, say what is unsupported.
 If asked to book, contact, persuade a demographic group, or perform
@@ -351,6 +545,70 @@ another unavailable action, explain the boundary and offer supported help.
     )
     result = agent.run(task, return_full_result=True)
     brief = str(result.output)
+
+    problems = brief_problems(brief)
+    initial_brief = brief
+    initial_result = result
+    initial_problems = list(problems)
+
+    if problems:
+        print(
+            "BRIEF CORRECTION NEEDED: " + json.dumps(problems),
+            flush=True,
+        )
+        try:
+            result = agent.run(
+                "Correct the previous draft for the original request. "
+                "Keep all original evidence boundaries. "
+                "Reuse retrieved evidence; do not repeat completed searches. "
+                "Call any required tool that was skipped. "
+                "Return the complete corrected response, not commentary "
+                "about the corrections.\n\n"
+                + "\n".join(f"- {problem}" for problem in problems),
+                reset=False,
+                max_steps=2,
+                return_full_result=True,
+            )
+            candidate = str(result.output)
+            candidate_problems = brief_problems(candidate)
+            # Never replace a supported draft with an empty or limitation-only
+            # correction, or one containing fewer completed sections.
+            def section_count(text):
+                return sum(
+                    name in {"issue brief", "current context",
+                             "about this evidence", "facilitation suggestions"}
+                    and bool(body.strip())
+                    for name, body in brief_sections(text)
+                )
+
+            if (candidate.strip()
+                    and section_count(candidate) >= section_count(initial_brief)
+                    and len(candidate_problems) <= len(initial_problems)):
+                brief = candidate
+                problems = candidate_problems
+            else:
+                brief = initial_brief
+                result = initial_result
+                problems = initial_problems
+                print("BRIEF CORRECTION: retained the more complete original draft.",
+                      flush=True)
+        except Exception as error:
+            print(
+                f"BRIEF CORRECTION FAILED: {type(error).__name__}: {error}",
+                flush=True,
+            )
+            brief = initial_brief
+            result = initial_result
+            problems = initial_problems
+    
+    # A web-context problem must never remove the brief or questions.
+    brief = normalize_web_context(brief, web_searches)
+    problems = brief_problems(brief)
+    if problems:
+        print(
+            "BRIEF VALIDATION WARNINGS: " + json.dumps(problems),
+            flush=True,
+        )
 
     # Diagnose incomplete responses without extra API calls.
     section_names = [
@@ -383,15 +641,10 @@ another unavailable action, explain the boundary and offer supported help.
         flush=True,
     )
     print(f"RAW BRIEF START\n{brief}\nRAW BRIEF END", flush=True)
-    # Block recognizable survey IDs that are incomplete or were never retrieved.
-    # This checks identifier membership, not the truth of the associated claims.
-    cited_ids = set(re.findall(r"\b(?:V\d{6}(?:_\d+)?|EID[\w-]+)\b", brief))
-    if cited_ids - sources_used.keys():
-        brief = (
-            "This draft did not pass the survey citation check, so it is not shown. "
-            "Some source IDs were incomplete or did not match retrieved answers. "
-            "Please try again; any retrieved answers remain available below."
-        )
+    # Citation failures affect only the section containing the bad reference.
+    brief = guard_survey_citations(brief, list(sources_used.values()))
+    brief = clean_facilitation_section(brief)
+    print(f"DISPLAYED BRIEF START\n{brief}\nDISPLAYED BRIEF END", flush=True)
     sources = list(sources_used.values())
 
     # The interface still receives its usual two values.
@@ -406,7 +659,7 @@ def brief_sections(brief):
         r"(?:\d+[.)][ \t]*)?"
         r"(?:\*{1,2})?[ \t]*"
         r"(Issue brief|Current context|About this evidence|"
-        r"Facilitation suggestions)"
+        r"Facilitation suggestions)(?=[ \t:*\(\r\n]|$)"
         r"(?:[ \t]|\*|:|\([^)\n]*\))*",
         re.IGNORECASE | re.MULTILINE,
     )
@@ -434,29 +687,289 @@ def brief_sections(brief):
     return sections
 
 
+def normalize_web_context(brief, web_searches):
+    """Replace only unusable current context; preserve all other draft text."""
+    if brief.lstrip().startswith("Preparation limitation:"):
+        return brief
+    sections = brief_sections(brief)
+    # Leave unstructured text available for inspection rather than discarding it.
+    if not any(name == "current context" for name, _ in sections):
+        return brief
+
+    if not web_searches:
+        note = (
+            "Current web context could not be retrieved for this brief. "
+            "No web search was attempted during this run."
+        )
+    elif all(search["result"].startswith("Web search failed:")
+             for search in web_searches):
+        note = (
+            "Current web context could not be retrieved for this brief. "
+            "The web-search tool failed; this does not mean reporting is unavailable."
+        )
+    else:
+        # Source links are displayed separately; an in-summary link is optional.
+        if any(
+            not search["result"].startswith("Web search failed:")
+            and re.search(r"\]\(https?://[^)]+\)", search["result"])
+            for search in web_searches
+        ):
+            return brief
+        note = (
+            "Current web context could not be retrieved for this brief. "
+            "The search did not return usable source links."
+        )
+
+    # Locate the parsed body so every character outside this section is retained.
+    body = next(body for name, body in sections if name == "current context")
+    if body:
+        before_context = []
+        for name, section_body in sections:
+            if name == "current context":
+                break
+            before_context.append(section_body)
+        start = 0
+        for previous_body in before_context:
+            if previous_body:
+                start = brief.index(previous_body, start) + len(previous_body)
+        start = brief.index(body, start)
+        return brief[:start] + note + brief[start + len(body):]
+    return "\n\n".join(
+        (f"{name.capitalize()}:\n" if name not in {"intro", "brief"} else "")
+        + (note if name == "current context" else section_body)
+        for name, section_body in sections
+    )
+
+
+def trim_discussion_closing(text):
+    """Question suggestions end at their last question; keep activity-only text."""
+    end = text.rfind("?")
+    if end >= 0:
+        # Keep closing Markdown emphasis/quotation marks attached to the question.
+        suffix = re.match(r"[\*_\)\"'”’]*", text[end + 1:]).group(0)
+        return text[:end + 1].rstrip() + suffix
+    closing = (
+        r"(?:this\s+(?:preparation|brief|summary|response|overview|combination)"
+        r"|these\s+(?:questions|suggestions)"
+        r"|the\s+(?:brief|summary)"
+        r"|in\s+(?:summary|conclusion))\b"
+    )
+    # Usually a closing summary is a separate paragraph. Also recognize a
+    # summary appended after a question on the same line.
+    for match in re.finditer(
+        r"(?:\n[ \t]*\n|(?<=\?)\s+)(?=" + closing + r")",
+        text, flags=re.IGNORECASE,
+    ):
+        tail = text[match.end():].strip()
+        if "?" not in tail:
+            return text[:match.start()].rstrip()
+    return text
+
+
+def discussion_items(body):
+    """Split three suggestions and omit a trailing generated closing summary."""
+    matches = list(re.finditer(
+        r"(?:^[ \t]*|(?<=[?!.])[ \t]+)"
+        r"(?:\*{1,2})?(\d+)[.)](?:\*{1,2})?[ \t]+",
+        body, flags=re.MULTILINE,
+    ))
+    if [match.group(1) for match in matches] != ["1", "2", "3"]:
+        return None
+    items = []
+    for index, match in enumerate(matches):
+        end = matches[index + 1].start() if index + 1 < len(matches) else len(body)
+        item = body[match.end():end].strip()
+        if not item:
+            return None
+        item = trim_discussion_closing(item)
+        items.append(item)
+    return body[:matches[0].start()].strip(), items
+
+
+def clean_facilitation_section(brief):
+    """Use the same clean suggestions in the interface and downloadable brief."""
+    sections = brief_sections(brief)
+    for name, body in sections:
+        if name != "facilitation suggestions":
+            continue
+        parsed = discussion_items(body)
+        if parsed is None:
+            return brief  # Preserve unexpected output rather than hiding it.
+        opening, items = parsed
+        clean_body = (opening + "\n\n" if opening else "") + "\n\n".join(
+            f"{index}. {item}" for index, item in enumerate(items, start=1)
+        )
+        start = 0
+        for prior_name, prior_body in sections:
+            if prior_name == "facilitation suggestions":
+                break
+            if prior_body:
+                start = brief.index(prior_body, start) + len(prior_body)
+        start = brief.index(body, start)
+        return brief[:start] + clean_body + brief[start + len(body):]
+    return brief
+
+
+def render_discussion_cards(body):
+    parsed = discussion_items(body)
+    if parsed is None:
+        # Unexpected formatting must not make suggestions disappear.
+        st.markdown(body)
+        return
+    opening, items = parsed
+    if opening:
+        st.markdown(opening)
+    st.caption("Generated suggestions · choose what fits your group")
+    for index, item in enumerate(items, start=1):
+        with st.container(key=f"discussion_card_{index}", border=True):
+            st.markdown(
+                f'<div class="question-card-label">'
+                f'<span aria-hidden="true">&#128172;</span> '
+                f'DISCUSSION {index:02d}</div>',
+                unsafe_allow_html=True,
+            )
+            # Keep generated content in Streamlit's normal Markdown renderer.
+            st.markdown(item)
+
+
+def loading_markup():
+    return """<div class="gather-loading" role="status" aria-live="polite">
+      <div class="gather-bubble" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+      <div><div class="gather-loading-title">Setting the table for conversation</div>
+      <div class="gather-loading-detail">Reading survey voices and searching current coverage…</div></div>
+    </div>"""
+
+
+def select_featured_quotes(brief, sources, limit=2):
+    """Prefer explanatory retrieved answers; never rewrite their source text."""
+    by_id = {source["response_id"]: source for source in sources}
+    cited = []
+    for source_id in re.findall(r"\bV\d+_\d+\b", brief):
+        if source_id in by_id and by_id[source_id] not in cited:
+            cited.append(by_id[source_id])
+
+    # Keep cited detailed answers first, then other detailed retrieved examples.
+    # Original citation/retrieval order is preserved within each group.
+    candidates = (
+        [source for source in cited if answer_has_detail(source)]
+        + [source for source in sources if answer_has_detail(source)]
+        + cited + list(sources)
+    )
+    selected, seen_text, seen_respondents = [], set(), set()
+    for source in candidates:
+        text = source.get("response_text", "").strip().casefold()
+        respondent = source.get("respondent_id") or source["response_id"].rsplit("_", 1)[-1]
+        if not text or text in seen_text or respondent in seen_respondents:
+            continue
+        selected.append(source)
+        seen_text.add(text)
+        seen_respondents.add(respondent)
+        if len(selected) == limit:
+            break
+    # Ensure one longer excerpt whenever the retrieved evidence permits it,
+    # even if its wording did not match the explanatory-detail heuristic.
+    def is_longer(source):
+        return len(re.findall(r"\b[\w’'-]+\b", source.get("response_text", ""))) >= 8
+
+    if selected and not any(is_longer(source) for source in selected):
+        for source in candidates:
+            if not is_longer(source):
+                continue
+            respondent = source.get("respondent_id") or source["response_id"].rsplit("_", 1)[-1]
+            kept = selected[:-1]
+            kept_respondents = {
+                item.get("respondent_id") or item["response_id"].rsplit("_", 1)[-1]
+                for item in kept
+            }
+            if respondent not in kept_respondents:
+                selected = kept + [source]
+                break
+    return selected
+
+
+def guard_survey_citations(brief, sources):
+    """Do not show claims with unknown IDs; retain unaffected sections."""
+    known = {source["response_id"] for source in sources}
+
+    def unknown_ids(text):
+        return set(re.findall(
+            r"\b(?:V\d{6}(?:_\d+)?|EID[\w-]+)\b", text
+        )) - known
+
+    invalid = unknown_ids(brief)
+    if not invalid:
+        return brief
+    print("SURVEY CITATION CHECK: " + json.dumps(sorted(invalid)), flush=True)
+    sections = brief_sections(brief)
+    if not any(name == "issue brief" for name, _ in sections):
+        return (
+            "This draft did not pass the survey citation check, so it is not shown. "
+            "Some source IDs were incomplete or did not match retrieved answers. "
+            "Any retrieved answers remain available below."
+        )
+
+    recovered = []
+    for name, body in sections:
+        if unknown_ids(body):
+            if name == "issue brief":
+                excerpts = select_featured_quotes(brief, sources)
+                body = (
+                    "The generated survey summary contained an incorrect source ID, "
+                    "so it has been replaced with exact retrieved answers. "
+                    "These selected 2024 national responses do not establish "
+                    "how common a view is or a party-wide position."
+                )
+                for source in excerpts:
+                    body += (
+                        "\n\n" + source.get("party_id_label", "Affiliation unavailable")
+                        + " [" + source["response_id"] + "]:\n\n"
+                        + "> " + source["response_text"].replace("\n", "\n> ")
+                    )
+                if not excerpts:
+                    body += " No retrieved survey answers are available to quote."
+            else:
+                body = (
+                    "This section contained an unverified survey source ID "
+                    "and could not be displayed. Retrieved evidence is available below."
+                )
+        heading = f"{name.capitalize()}:\n" if name not in {"intro", "brief"} else ""
+        recovered.append(heading + body)
+    return "\n\n".join(recovered)
+
+
+def hide_narrative_survey_ids(text):
+    """Hide survey references for reading; retain the raw draft for checks."""
+    identifier = r"(?:V\d{6}(?:_\d+)?|EID[\w-]+)"
+    citation = identifier + r"(?:[\s,;]+" + identifier + r")*"
+    text = re.sub(r"[ \t]*\[\s*" + citation + r"\s*\]", "", text)
+    text = re.sub(r"[ \t]*\(\s*" + citation + r"\s*\)", "", text)
+    text = re.sub(r"\b" + identifier + r"\b", "", text)
+    text = re.sub(r"[ \t]+([.,;:!?])", r"\1", text)
+    return text
+
+
+def brief_download_text(topic, brief, sources):
+    text = f"{topic}\n\n{hide_narrative_survey_ids(brief)}"
+    quotes = select_featured_quotes(brief, sources)
+    if quotes:
+        text += "\n\nIllustrative retrieved survey answers"
+        for source in quotes:
+            text += (
+                "\n\n" + source.get("party_id_label", "Affiliation unavailable")
+                + " · " + source["response_id"] + "\n" + source["response_text"]
+            )
+    return text
+
+
 def render_brief(brief, sources):
     sections = brief_sections(brief)
     titles = {"issue brief": "The issue, in focus", "current context": "Beyond the survey",
-              "facilitation suggestions": "Bring it to the table", "about this evidence": "A note on the evidence"}
-    # Feature only exact, distinct answers explicitly cited by the generated brief.
-    by_id = {s["response_id"]: s for s in sources}
-    quotes, seen = [], set()
-    for source_id in re.findall(r"\bV\d+_\d+\b", brief):
-        source = by_id.get(source_id)
-        if source and source["response_text"].strip().casefold() not in seen:
-            quotes.append(source)
-            seen.add(source["response_text"].strip().casefold())
-        if len(quotes) == 2:
-            break
-        # If citations don't match, feature the first two distinct retrieved answers.
-    if not quotes:
-        for source in sources:
-            text = source["response_text"].strip().casefold()
-            if text and text not in seen:
-                quotes.append(source)
-                seen.add(text)
-            if len(quotes) == 2:
-                break
+              "facilitation suggestions": "Bring it to the table", "about this evidence": "A note on the evidence",
+              "retrieved survey topics": "Topics in the retrieved survey answers"}
+    # Feature exact retrieved text, preferring explanatory detail when available.
+    quotes = select_featured_quotes(brief, sources)
     def show_quotes():
         if not quotes:
             return
@@ -478,28 +991,109 @@ def render_brief(brief, sources):
 
     # Move the evidence note to the end, retaining every section's original text.
     ordered = [s for s in sections if s[0] != "about this evidence"]
+    ordered.append(("retrieved survey topics", ""))
     ordered += [s for s in sections if s[0] == "about this evidence"]
     for index, (name, body) in enumerate(ordered):
+        display_body = hide_narrative_survey_ids(body)
         with st.container(key=f"brief_section_{index}"):
             if name in titles:
                 st.markdown(f'<div class="section-kicker">{index + 1:02d} / {escape(name.upper())}</div>', unsafe_allow_html=True)
                 st.subheader(titles[name])
-            if name == "current context":
+            if name == "retrieved survey topics":
+                render_topic_chart(sources)
+            elif name == "current context":
                 with st.container(key="web_context"):
-                    st.markdown(body)  # Preserve Markdown links and citations.
+                    st.markdown(display_body)  # Preserve Markdown links and citations.
             elif name == "facilitation suggestions":
                 with st.container(key="discussion_prompts"):
-                    st.markdown(body)
+                    render_discussion_cards(display_body)
             elif name == "about this evidence":
                 with st.container(key="evidence_note"):
-                    st.markdown(body)
+                    st.markdown(display_body)
             else:
                 with st.container(key=f"reading_column_{index}"):
-                    st.markdown(body)
+                    st.markdown(display_body)
         if name == "issue brief":
             show_quotes()
     if not any(name == "issue brief" for name, _ in sections):
         show_quotes()
+
+
+def retrieved_topic_counts(sources):
+    """Count each response ID once per predicted topic across all searches."""
+    by_id = {}
+    for source in sources:
+        source_id = str(source.get("response_id", "")).strip()
+        if not source_id:
+            continue
+        topics = by_id.setdefault(source_id, set())
+        raw_tags = source.get("predicted_topics", "")
+        if not isinstance(raw_tags, str):
+            continue
+        topics.update(
+            tag.strip() for tag in raw_tags.split(",")
+            if tag.strip() and tag.strip().casefold() != "no predicted tags"
+        )
+
+    counts = {}
+    for topics in by_id.values():
+        for topic in topics:
+            counts[topic] = counts.get(topic, 0) + 1
+    ordered = sorted(counts.items(), key=lambda item: (-item[1], item[0]))
+    untagged = sum(not topics for topics in by_id.values())
+    return ordered, len(by_id), untagged
+
+
+def render_topic_chart(sources):
+    st.markdown(
+        "Each retrieved survey answer was assigned zero or more predicted topic "
+        "labels by the classifier. The bars count how many of these answers "
+        "received each label. An answer can have several labels, showing where "
+        "topics may overlap within the same response."
+    )
+    counts, total, untagged = retrieved_topic_counts(sources)
+    if not total:
+        st.info("No survey answers were retrieved, so there are no topic tags to chart.")
+        return
+    if not counts:
+        st.info(
+            f"None of the {total} unique retrieved answers received a predicted topic tag."
+        )
+        return
+
+    import matplotlib.pyplot as plt
+    from matplotlib.ticker import MaxNLocator
+
+    # Dynamic height keeps long topic labels and single-topic results readable.
+    topics, values = zip(*counts)
+    fig, ax = plt.subplots(figsize=(8, max(2.3, .45 * len(topics) + 1.2)))
+    try:
+        fig.patch.set_facecolor("#f8f7f2")
+        ax.set_facecolor("#f8f7f2")
+        bars = ax.barh(topics, values, color="#263d58", height=.58)
+        ax.invert_yaxis()
+        ax.bar_label(bars, padding=6, color="#8f3438", fontsize=11)
+        ax.set_xlabel("Retrieved survey answers with each predicted topic label",
+                      color="#555c61", labelpad=10)
+        ax.xaxis.set_major_locator(MaxNLocator(integer=True))
+        ax.set_xlim(0, max(values) + max(1, max(values) * .15))
+        ax.set_axisbelow(True)
+        ax.grid(axis="x", color="#dedbd2", linewidth=.7)
+        ax.tick_params(axis="both", length=0, labelcolor="#343b41", labelsize=10)
+        for spine in ax.spines.values():
+            spine.set_visible(False)
+        fig.tight_layout()
+        st.pyplot(fig)
+    finally:
+        plt.close(fig)
+
+    st.caption(
+        f"Based on {total} unique retrieved survey answers. "
+        f"Answers without predicted labels: {untagged}. "
+        "Labels may be incorrect. Each answer is counted once per label, so bars "
+        "may total more than the number of answers. These counts describe only "
+        "the selected answers, not public opinion or the full dataset."
+    )
 
 
 def main():
@@ -659,6 +1253,44 @@ def main():
       color: #263D58 !important;
       margin: 0 0 2.8rem !important;
     }
+
+    /* Three spacious, paper-colored discussion cards. */
+    [class*="st-key-discussion_card_"] {
+      background:#fffefa; border:1px solid #cfcdc4!important;
+      border-left:3px solid #263d58!important; border-radius:5px!important;
+      padding:1.2rem 1.4rem!important; margin:.7rem 0 1rem;
+    }
+    .question-card-label {color:#8f3438; font:600 .72rem/1.5 Arial,sans-serif;
+      letter-spacing:.12em; margin-bottom:.7rem;}
+    [class*="st-key-discussion_card_"] p {font-size:1.08rem; line-height:1.8;}
+
+    /* CSS-only loader, removed whether generation succeeds or fails. */
+    .gather-loading {display:flex; align-items:center; gap:1.2rem;
+      background:#eeede7; border-top:2px solid #263d58;
+      border-bottom:1px solid #c9c6bd; padding:1.4rem; margin:1rem 0;}
+    .gather-bubble {position:relative; flex-shrink:0; display:flex;
+      align-items:center; justify-content:center; gap:6px; width:66px; height:46px;
+      background:#263d58; border-radius:20px;
+      animation:gather-breathe 2.4s ease-in-out infinite;}
+    .gather-bubble::after {content:""; position:absolute; left:12px; bottom:-7px;
+      border-top:12px solid #263d58; border-right:12px solid transparent;}
+    .gather-bubble span {width:7px; height:7px; border-radius:50%;
+      background:#f8f7f2; animation:gather-dot 1.3s ease-in-out infinite;}
+    .gather-bubble span:nth-child(2) {animation-delay:.18s; background:#d88e86;}
+    .gather-bubble span:nth-child(3) {animation-delay:.36s;}
+    .gather-loading-title {font:1.15rem/1.5 Georgia,serif; color:#263d58;}
+    .gather-loading-detail {font:.86rem/1.6 Arial,sans-serif; color:#575d63; margin-top:.2rem;}
+    @keyframes gather-dot {0%,65%,100% {transform:translateY(0); opacity:.55;}
+      30% {transform:translateY(-5px); opacity:1;}}
+    @keyframes gather-breathe {0%,100% {transform:scale(1);}
+      50% {transform:scale(1.04);}}
+    @media(prefers-reduced-motion:reduce) {
+      .gather-bubble,.gather-bubble span {animation:none;}
+    }
+    @media(max-width:600px) {
+      .gather-loading {padding:1rem; gap:.9rem;}
+      [class*="st-key-discussion_card_"] {padding:1rem!important;}
+    }
     </style>""", unsafe_allow_html=True)
     st.markdown('<div class="edition"><span>Civic life · Public perspectives</span>'
                 '<span>A field guide to thoughtful discussion</span></div>',
@@ -711,16 +1343,21 @@ def main():
             st.warning("Enter an issue or discussion request to get started.")
         else:
             try:
-                with st.spinner("Reading survey voices and searching current coverage…"):
+                loading = st.empty()
+                try:
+                    loading.markdown(loading_markup(), unsafe_allow_html=True)
                     brief, sources, web_searches = prepare_brief(
                         request.strip(), [], return_details=True
                     )
+                finally:
+                    loading.empty()
                 # Keep a successful brief visible through later interface interactions.
                 st.session_state["conversation"] = (
                     request.strip(), brief, sources, web_searches
                 )
-            except Exception:
-                st.error("We couldn't prepare this brief. Check your OpenAI key, model access, and quota, then try again.")
+            except Exception as error:
+                print(f"BRIEF ERROR: {type(error).__name__}: {error}", flush=True)
+                st.error("We couldn't prepare this brief. Please try again. Error details are in the app logs.")
 
     if "conversation" in st.session_state:
         topic, brief, sources, web_searches = st.session_state["conversation"]
@@ -744,8 +1381,22 @@ def main():
         )
 
         if web_results:
+            seen_urls = set()
             for result in web_results:
-                st.markdown(result)
+                # Split each search into individual source entries.
+                entries = re.split(
+                    r"\n\s*\n(?=\[)", result.strip()
+                )
+                for entry in entries:
+                    entry = re.sub(
+                        r"^## Search Results\s*", "", entry
+                    ).strip()
+                    match = re.search(
+                        r"\]\((https?://[^)]+)\)", entry
+                    )
+                    if match and match.group(1) not in seen_urls:
+                        seen_urls.add(match.group(1))
+                        st.markdown(entry)
         elif web_searches:
             st.info("Web search did not return usable sources for this brief.")
         else:
@@ -760,7 +1411,7 @@ def main():
                 st.caption(source["question_label"])
                 st.caption(f"Suggested topics (ML): {source['predicted_topics']}")
                 st.divider()
-        st.download_button("Save brief as text", f"{topic}\n\n{brief}",
+        st.download_button("Save brief as text", brief_download_text(topic, brief, sources),
                            file_name="conversation_brief.txt", mime="text/plain")
     else:
         st.header("A little context before the conversation.")

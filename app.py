@@ -350,10 +350,34 @@ another unavailable action, explain the boundary and offer supported help.
         ensure_ascii=False,
     )
     result = agent.run(task, return_full_result=True)
-    print(f"Agent completion: {result.state}", flush=True)
-    brief = result.output
+    brief = str(result.output)
 
-    brief = str(brief)
+    # Diagnose incomplete responses without extra API calls.
+    section_names = [
+        name for name, body in brief_sections(brief)
+        if body.strip()
+    ]
+    required_sections = [
+        "issue brief",
+        "current context",
+        "about this evidence",
+        "facilitation suggestions",
+    ]
+
+    print(
+        "BRIEF DIAGNOSTICS: " + json.dumps({
+            "completion_state": str(result.state),
+            "sections_found": section_names,
+            "sections_missing": [
+                name for name in required_sections
+                if name not in section_names
+            ],
+            "survey_answers_retrieved": len(sources_used),
+            "web_searches_attempted": len(web_searches),
+        }),
+        flush=True,
+    )
+    print(f"RAW BRIEF START\n{brief}\nRAW BRIEF END", flush=True)
     # Block recognizable survey IDs that are incomplete or were never retrieved.
     # This checks identifier membership, not the truth of the associated claims.
     cited_ids = set(re.findall(r"\b(?:V\d{6}(?:_\d+)?|EID[\w-]+)\b", brief))

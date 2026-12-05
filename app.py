@@ -377,6 +377,11 @@ another unavailable action, explain the boundary and offer supported help.
         }),
         flush=True,
     )
+    print(
+        "WEB SEARCH DETAILS: "
+        + json.dumps(web_searches, ensure_ascii=False),
+        flush=True,
+    )
     print(f"RAW BRIEF START\n{brief}\nRAW BRIEF END", flush=True)
     # Block recognizable survey IDs that are incomplete or were never retrieved.
     # This checks identifier membership, not the truth of the associated claims.
